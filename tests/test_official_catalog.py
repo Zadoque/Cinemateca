@@ -60,3 +60,24 @@ class OfficialCatalogTest(unittest.TestCase):
             return row
         with patch('official_catalog.tmdb_api',side_effect=ambiguous):
             self.assertIsNone(tmdb_match('Test Film',2000,91,'token'))
+
+    def test_marketing_cast_and_alias_matching(self):
+        from unittest.mock import patch
+        from official_catalog import marketing_title,tmdb_match
+        self.assertEqual(marketing_title('Perdido em Londres com WOODY HARRELSON - Filme Completo Dublado','Filmelier TV BR'),('Perdido em Londres',('WOODY HARRELSON',)))
+        self.assertEqual(marketing_title('Rosamund Pike e Ana de Armas em: O Informante • Filme Dublado Completo','Channel'),('O Informante',('Rosamund Pike','Ana de Armas')))
+        def api(path,**kwargs):
+            if path=='search/movie':return {'results':[{'id':1,'title':'Lost in London','release_date':'2017-01-01'}]}
+            return {'id':1,'title':'Lost in London','original_title':'Lost in London','release_date':'2017-01-01','runtime':100,'genres':[],'credits':{'cast':[{'name':'Woody Harrelson'}]},'alternative_titles':{'titles':[{'title':'Perdido em Londres'}]}}
+        with patch('official_catalog.tmdb_api',side_effect=api):
+            self.assertEqual(tmdb_match('Perdido em Londres',2017,100,'token',actors=('Woody Harrelson',))['tmdb_id'],1)
+            reasons=[]
+            self.assertIsNone(tmdb_match('Perdido em Londres',2017,100,'token',actors=('Other Actor',),diagnostics=reasons))
+            self.assertIn('CAST_MISMATCH',reasons)
+            self.assertIsNone(tmdb_match('Unrelated',2017,100,'token'))
+            self.assertIsNone(tmdb_match('Perdido em Londres',2017,150,'token'))
+    def test_expanded_scan_limits(self):
+        from official_catalog import scan_page_limit,RECOVERY_LIMIT
+        self.assertEqual(RECOVERY_LIMIT,2500)
+        self.assertEqual(scan_page_limit('New Channel',{'scan_pages':6}),18)
+        self.assertEqual(scan_page_limit('New Channel',{'scan_pages':100}),30)

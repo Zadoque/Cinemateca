@@ -166,3 +166,23 @@ class ScaleTests(unittest.TestCase):
         self.assertFalse(accept(c,row))
         row['snippet']['title']='Studio A'
         self.assertTrue(accept(c,row))
+
+    def test_search_rate_limit_does_not_discard_approved_channels(self):
+        from unittest.mock import patch
+        from channel_discovery import resolve_candidates
+        candidates=[{'name':'Studio','group':'test','discovery_url':'https://example.org','channel_id':'id'}]
+        candidates.extend({'name':'Pending '+str(i),'group':'test','discovery_url':'https://example.org'} for i in range(3))
+        calls=[]
+        def yt(api,key,**kw):
+            calls.append(api)
+            if api=='search':raise RuntimeError('YouTube Data API HTTP 429 (rateLimitExceeded)')
+            return {'items':[{'id':'id','snippet':{'title':'Studio','description':'All movies legally licensed'},'contentDetails':{'relatedPlaylists':{'uploads':'up'}}}]}
+        metrics={}
+        with patch('channel_discovery.CANDIDATES',candidates):
+            approved,registry=resolve_candidates('key',yt,{},set(),metrics)
+        self.assertIn('Studio',approved)
+        self.assertEqual(calls,['channels','search'])
+        self.assertEqual(registry['Pending 0']['status'],'API_ERROR')
+        self.assertEqual(registry['Pending 1']['status'],'PENDING_RATE_LIMIT')
+        self.assertEqual(metrics['deferred_search'],2)
+        self.assertFalse(registry['Pending 1']['attempted_this_run'])
