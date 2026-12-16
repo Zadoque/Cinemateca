@@ -186,3 +186,9 @@ class ScaleTests(unittest.TestCase):
         self.assertEqual(registry['Pending 1']['status'],'PENDING_RATE_LIMIT')
         self.assertEqual(metrics['deferred_search'],2)
         self.assertFalse(registry['Pending 1']['attempted_this_run'])
+
+    def test_content_rocket_contractual_declaration(self):
+        from channel_discovery import rights_signal
+        self.assertTrue(rights_signal('Este canal é propriedade da CONTENT ROCKET LTD. Todo o nosso conteúdo possui as licenças necessárias e dispomos de contratos que comprovam isso.'))
+        self.assertFalse(rights_signal('Este canal é propriedade da CONTENT ROCKET LTD. Filmes grátis.'))
+        self.assertFalse(rights_signal('Filmes completos dublados em português.'))

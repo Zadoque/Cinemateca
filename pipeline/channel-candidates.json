@@ -12,11 +12,26 @@
     "group": "Brasil e português",
     "discovery_url": "https://www.youtube.com/channel/UCQDVoD6MryrEDIJoRndD25Q/about",
     "channel_id": "UCQDVoD6MryrEDIJoRndD25Q",
-    "handle": null,
+    "handle": "@noitedefilmesbrasil",
     "status": "CANDIDATE",
     "language_hint": "pt",
     "priority": 0,
-    "scan_pages": 30
+    "scan_pages": 30,
+    "owner": "Content Rocket Ltd",
+    "research_source": "gemini-2026-12-16-followup-web-checked",
+    "research_confidence": "HIGH",
+    "rights_evidence": {
+      "url": "https://www.youtube.com/channel/UCQDVoD6MryrEDIJoRndD25Q/about",
+      "type": "official_distributor",
+      "excerpt": "Canal declara propriedade da Content Rocket Ltd e licenças contratuais de todo o conteúdo."
+    },
+    "language_evidence": {
+      "url": "https://www.youtube.com/channel/UCQDVoD6MryrEDIJoRndD25Q/videos",
+      "description": "Filmes completos em português anunciados pelo canal; verificar cada upload."
+    },
+    "limitations": [
+      "Sobreposição de títulos e colaborações com canais da Content Rocket; deduplicação por vídeo e TMDB."
+    ]
   },
   {
     "name": "Sato Company",
@@ -1468,13 +1483,28 @@
     "group": "Brasil e português",
     "discovery_url": "https://www.youtube.com/channel/UCxUJvaPx_ljD6DWQtpW57wQ/about",
     "channel_id": "UCxUJvaPx_ljD6DWQtpW57wQ",
-    "handle": null,
+    "handle": "@sofilmesdubladosptbr",
     "language_hint": "pt",
-    "priority": 1,
+    "priority": 0,
     "status": "CANDIDATE",
-    "owner": null,
-    "estimated_uploads": null,
-    "scan_pages": 30
+    "owner": "Content Rocket Ltd",
+    "estimated_uploads": 85,
+    "scan_pages": 30,
+    "research_source": "gemini-2026-12-16-followup-web-checked",
+    "research_confidence": "HIGH",
+    "rights_evidence": {
+      "url": "https://www.youtube.com/channel/UCxUJvaPx_ljD6DWQtpW57wQ/about",
+      "type": "official_distributor",
+      "excerpt": "Canal declara propriedade da Content Rocket Ltd e licenças contratuais de todo o conteúdo."
+    },
+    "language_evidence": {
+      "url": "https://www.youtube.com/channel/UCxUJvaPx_ljD6DWQtpW57wQ/videos",
+      "description": "Filmes completos em português anunciados pelo canal; verificar cada upload."
+    },
+    "limitations": [
+      "Sobreposição de títulos e colaborações com canais da Content Rocket; deduplicação por vídeo e TMDB."
+    ],
+    "estimated_eligible_movies": 75
   },
   {
     "name": "Pelix | Películas al Límite",
@@ -1976,14 +2006,28 @@
   {
     "name": "Filmes para Assistir",
     "group": "Brasil e português",
-    "channel_id": null,
-    "handle": null,
-    "discovery_url": "https://socialdiscovery.app/pt/youtube/channel/filmes-para-assistir",
+    "channel_id": "UCotImOBoeKFxKpRsZULzxag",
+    "handle": "@FilmesParaAssistirBR",
+    "discovery_url": "https://www.youtube.com/channel/UCotImOBoeKFxKpRsZULzxag/about",
     "language_hint": "pt",
-    "owner": null,
-    "priority": 1,
+    "owner": "Content Rocket Ltd",
+    "priority": 0,
     "status": "CANDIDATE",
-    "scan_pages": 30
+    "scan_pages": 30,
+    "research_source": "gemini-2026-12-16-followup-web-checked",
+    "research_confidence": "HIGH",
+    "rights_evidence": {
+      "url": "https://www.youtube.com/channel/UCotImOBoeKFxKpRsZULzxag/about",
+      "type": "official_distributor",
+      "excerpt": "Canal declara propriedade da Content Rocket Ltd e licenças contratuais de todo o conteúdo."
+    },
+    "language_evidence": {
+      "url": "https://www.youtube.com/channel/UCotImOBoeKFxKpRsZULzxag/videos",
+      "description": "Filmes completos em português anunciados pelo canal; verificar cada upload."
+    },
+    "limitations": [
+      "Sobreposição de títulos e colaborações com canais da Content Rocket; deduplicação por vídeo e TMDB."
+    ]
   },
   {
     "name": "CineSol",
@@ -9366,5 +9410,34 @@
     "limitations": [
       "Verificar volume de longas elegíveis e deduplicação na rede Primefilms."
     ]
+  },
+  {
+    "name": "Cine Filme - Filmes Completos em Português",
+    "group": "Brasil e português",
+    "channel_id": "UCAURPtvzEGydGsM9JU61GVw",
+    "handle": "@CineFilmesCompletosemPortugues",
+    "owner": "Zylo",
+    "discovery_url": "https://www.youtube.com/channel/UCAURPtvzEGydGsM9JU61GVw/about",
+    "language_hint": "pt",
+    "priority": 0,
+    "status": "CANDIDATE",
+    "scan_pages": 30,
+    "research_source": "gemini-2026-12-16-followup-web-checked",
+    "research_confidence": "MEDIUM",
+    "rights_evidence": {
+      "url": "https://www.youtube.com/watch?v=p70NQC4g5eE",
+      "type": "uploader_video_declaration",
+      "excerpt": "Descrição de vídeo indexada declara licenciamento e contato legal@zylo.net; validar diretamente na API."
+    },
+    "language_evidence": {
+      "url": "https://www.youtube.com/channel/UCAURPtvzEGydGsM9JU61GVw/videos",
+      "description": "Filmes completos em português anunciados pelo canal; verificar cada upload."
+    },
+    "limitations": [
+      "Estimativas fornecidas pelo Gemini; inclui séries e possíveis janelas exclusivas para membros.",
+      "Declaração de licenciamento por vídeo não substitui a validação do canal."
+    ],
+    "estimated_uploads": 293,
+    "estimated_eligible_movies": 240
   }
 ]

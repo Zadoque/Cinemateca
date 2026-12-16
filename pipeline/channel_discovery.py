@@ -12,7 +12,9 @@ LICENSE=re.compile(r'\b(?:legally licensed|under legal license|under licence|lic
 OWNER=re.compile(r'\b(?:film production (?:company|studio|house)|film distributor|production house|movie production company|official channel of (?:the )?(?:film|movie) (?:studio|distributor|production)|produtora de filmes|distribuidora de filmes|produtora de conte[uú]dos? para cinema|produzir e distribuir filmes|distribui[cç][aã]o\s*\|\s*produ[cç][aã]o\s*\|\s*licenciamento|canal de Minerva Pictures|produtora de conte[uú]do audiovisual|parte (?:del grupo|de) V Channels|parte (?:de|da|del grupo) Greater Fool (?:Media|Network)|productora cinematogr[aá]fica|distribuidora cinematogr[aá]fica|distribuidora de pel[ií]culas|productora de pel[ií]culas)\b',re.I)
 def rights_signal(description):
     description=unicodedata.normalize('NFKC',description or '')
-    return bool(LICENSE.search(description) or OWNER.search(description))
+    # Explicit contractual licensing declaration used by Content Rocket.
+    contractual=re.search(r'\btodo (?:o )?(?:nosso )?conte[uú]do (?:deste canal )?possui as licen[cç]as necess[aá]rias\b.{0,180}\bcontratos\b',description,re.I|re.S)
+    return bool(LICENSE.search(description) or OWNER.search(description) or contractual)
 def exact_name(candidate,row):
     return norm(candidate['name'])==norm(row.get('snippet',{}).get('title',''))
 def accept(candidate,row):
