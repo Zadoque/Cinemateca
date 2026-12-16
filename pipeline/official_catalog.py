@@ -6,6 +6,8 @@ from urllib.parse import urlencode,urlsplit,parse_qs,urljoin
 from urllib.request import Request,urlopen
 from urllib.error import HTTPError,URLError
 from catalog_policy import eligible_movie,MIN_RUNTIME_SECONDS
+from tmdb_client import api as tmdb_api, client as tmdb_client, BudgetExceeded
+from channel_discovery import resolve_candidates
 ROOT=Path(__file__).resolve().parents[1]
 DATA=ROOT/'site/data'
 CHANNELS=json.loads((ROOT/'pipeline/official-channels.json').read_text())
@@ -16,7 +18,7 @@ def blocked_br(video):return video in BLOCKED_BR
 UA='CinematecaOfficialCatalog/1.0 (https://github.com/Zadoque/Cinemateca)'
 FILMELIER=BY_NAME['Filmelier TV BR']['evidence']
 ID=re.compile(r'^[A-Za-z0-9_-]{11}$')
-FULL=re.compile(r'\b(?:full movie|full film|filme completo|longa completo|pel[ií]cula completa|filme na [ií]ntegra|filme brasileiro completo)\b',re.I)
+FULL=re.compile(r'\b(?:full(?:\s+[\w-]+){0,4}\s+(?:movie|film|documentary)|(?:filme|pel[ií]cula|film)(?:\s+[\w-]+){0,3}\s+complet[oa]|longa completo|filme na [ií]ntegra|full length|filme dublado completo)\b',re.I)
 EXCLUDE=re.compile(r'\b(?:trailer|teaser|clip|clipe|making.of|episode|epis[oó]dio|part[ea]?\s+\d+|part (?:one|two|three|four)|temporada|season|shorts|commentary|entrevista|interview|compilation|compila[cç][aã]o)\b',re.I)
 def norm(s):
     return ' '.join(re.sub(r'[^\w]+',' ',unicodedata.normalize('NFKD',s or '').encode('ascii','ignore').decode().casefold()).split())
@@ -159,7 +161,7 @@ def tmdb_match(title,year_hint,runtime,token,original=None):
     headers={'Authorization':'Bearer '+token}
     query=original or title
     try:
-        data=read_url('https://api.themoviedb.org/3/search/movie',{'query':query,'language':'pt-BR','include_adult':'false'},headers=headers)
+        data=tmdb_api('search/movie',query=query,language='pt-BR',include_adult='false')
         keys={norm(title),norm(query)}
         matches=[]
         for row in data.get('results',[]):
@@ -169,16 +171,17 @@ def tmdb_match(title,year_hint,runtime,token,original=None):
             if year<1965 or (year_hint and abs(year-year_hint)>1):continue
             matches.append(row)
         if len(matches)!=1:return None
-        d=read_url('https://api.themoviedb.org/3/movie/'+str(matches[0]['id']),{'language':'pt-BR'},headers=headers)
+        d=tmdb_api('movie/'+str(matches[0]['id']),language='pt-BR',append_to_response='credits,keywords,images',include_image_language='pt,en,null')
         minutes=d.get('runtime') or 0
         if minutes<40 or abs(minutes-runtime)>max(8,minutes*.12):return None
         return {'title':d.get('title') or title,'original_title':d.get('original_title') or query,'year':int(d['release_date'][:4]),'runtime':runtime,'genres':[g['name'] for g in d.get('genres',[])],'tmdb_id':d['id'],'poster':'https://image.tmdb.org/t/p/w342'+d['poster_path'] if d.get('poster_path') else None}
     except (HTTPError,URLError,TimeoutError,ValueError,KeyError):return None
 def discover_api(key,token,resolved):
     results=[]
+    seen_video=set()
     for name,c in resolved.items():
         ids=[]; page=None
-        for _ in range(30):
+        for _ in range(30 if name in BY_NAME else 6):
             params={'part':'contentDetails','playlistId':c['uploads'],'maxResults':50}
             if page:params['pageToken']=page
             p=yt('playlistItems',key,**params)
@@ -188,7 +191,8 @@ def discover_api(key,token,resolved):
         for start in range(0,len(ids),50):
             videos=yt('videos',key,part='snippet,contentDetails,status',id=','.join(ids[start:start+50])).get('items',[])
             for v in videos:
-                if not available_video(v,c['channel_id']):continue
+                if v['id'] in seen_video or not available_video(v,c['channel_id']):continue
+                seen_video.add(v['id'])
                 s=v['snippet']
                 t=clean_video_title(s.get('title',''),name)
                 if not t:continue
@@ -201,13 +205,33 @@ def discover_api(key,token,resolved):
         print('Channel scanned:',name,len(ids),flush=True)
     def match(x):
         v,c,title,year,seconds=x
-        data=tmdb_match(title,year,seconds/60,token)
+        # Marketing titles often put the actual film after a pipe.
+        options=[title]+[p.strip() for p in v['snippet'].get('title','').split('|') if not FULL.search(p) and 2<len(p.strip())<100]
+        data=None
+        for option in list(dict.fromkeys(options))[:3]:
+            data=tmdb_match(option,year,seconds/60,token)
+            if data:break
         if not data:return None
         d=candidate_record({**data,'video_id':v['id'],'channel':c['name'],'evidence':c['evidence']},seconds,'YOUTUBE_API_EMBEDDABLE_BR',data.get('poster') or v['snippet'].get('thumbnails',{}).get('high',{}).get('url'))
         if d:d['tmdb_id']=data['tmdb_id']
         return d
-    with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
-        return [x for x in pool.map(match,results) if x]
+    # Round-robin across channels, so one large channel cannot exhaust TMDB.
+    buckets={}
+    for x in results:buckets.setdefault(x[1]['name'],[]).append(x)
+    ordered=[]
+    while buckets:
+        for name in list(buckets):
+            ordered.append(buckets[name].pop(0))
+            if not buckets[name]:del buckets[name]
+    output=[]
+    for x in ordered:
+        try:
+            m=match(x)
+            if m:output.append(m)
+        except BudgetExceeded:
+            print('TMDB budget/cooldown reached; preserving completed matches',flush=True)
+            break
+    return output
 def main():
     token=os.getenv('TMDB_READ_TOKEN','').strip()
     key=os.getenv('YOUTUBE_API_KEY','').strip() or os.getenv('GOOGLE_DRIVE_API_KEY','').strip()
@@ -237,6 +261,14 @@ def main():
     if key:
         try:
             resolved=resolve_channels(key)
+            prior={}
+            report_path=DATA/'official-report.json'
+            if report_path.exists():prior=json.loads(report_path.read_text()).get('candidate_registry',{})
+            additional,registry=resolve_candidates(key,yt,prior,{c['channel_id'] for c in resolved.values()})
+            resolved.update(additional)
+            report['candidate_registry']=registry
+            report['candidate_sources']=len(registry)
+            report['candidate_sources_approved']=len(additional)
             for start in range(0,len(curated),50):
                 items=yt('videos',key,part='snippet,contentDetails,status',id=','.join(list(curated)[start:start+50])).get('items',[])
                 api_records.update({v['id']:v for v in items})
@@ -294,6 +326,7 @@ def main():
     report['catalog']=len(result)
     report['by_source']={name:sum(m['source'].get('collection')==name for m in result) for name in sorted({m['source'].get('collection','') for m in result})}
     report['playback_verified']=0
+    report['tmdb_discovery_requests']=tmdb_client().stats() if token else {}
     report['blocked_br_excluded']=len(BLOCKED_BR)
     report['youtube_api_available_br']=sum(m.get('source',{}).get('region_status')=='API_AVAILABLE_BR' for m in result)
     report['youtube_region_unverified']=sum(m.get('source',{}).get('region_status')=='UNVERIFIED_BR' for m in result)

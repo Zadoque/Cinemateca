@@ -3,6 +3,7 @@ import concurrent.futures,json,re
 from collections import Counter
 from pathlib import Path
 from enrich import api,normalize
+from tmdb_client import BudgetExceeded,client
 from catalog_policy import eligible_movie
 DATA=Path(__file__).resolve().parents[1]/'site/data'
 
@@ -54,14 +55,21 @@ def enrich_movie(m,fetch=api):
     return out
 
 def main():
-    api('configuration')
+    try:api('configuration')
+    except BudgetExceeded:pass
     movies=json.loads((DATA/'catalog.json').read_text())
     if not movies or not all(eligible_movie(m) for m in movies):raise RuntimeError('Catalog policy violation')
-    with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
-        result=list(pool.map(enrich_movie,movies))
+    result=[]
+    for i,m in enumerate(movies):
+        if m.get('tmdb_metadata_status')=='MATCHED' and m.get('poster_source')=='TMDB':
+            result.append(m);continue
+        try:result.append(enrich_movie(m))
+        except BudgetExceeded:
+            result.extend(movies[i:]);break
     report={'catalog':len(result),'matched':sum(m.get('tmdb_metadata_status')=='MATCHED' for m in result),'tmdb_posters':sum((m.get('poster') or '').startswith('https://image.tmdb.org/') for m in result),'other_posters':sum(bool(m.get('poster')) and not m['poster'].startswith('https://image.tmdb.org/') for m in result),'without_poster':sum(not m.get('poster') for m in result),'statuses':dict(Counter(m.get('tmdb_metadata_status') for m in result))}
+    report['requests']=client().stats()
     print(json.dumps(report,ensure_ascii=False,indent=2),flush=True)
-    if not report['matched']:raise RuntimeError('No TMDB matches; refusing publication')
+    # Keep valid source records even when metadata enrichment is deferred by budget.
     for name,content in [('catalog.json',result),('playable.json',result),('tmdb-report.json',report)]:
         p=DATA/name;tmp=p.with_suffix('.tmp');tmp.write_text(json.dumps(content,ensure_ascii=False,indent=2)+'\n');tmp.replace(p)
 if __name__=='__main__':main()

@@ -16,24 +16,7 @@ CATALOG = Path(__file__).resolve().parents[1] / "site/data/catalog.json"
 def normalize(s):
     return " ".join(re.sub(r"[^\w]+", " ", "".join(c for c in unicodedata.normalize("NFKD", s.casefold()) if not unicodedata.combining(c))).split())
 
-def api(path, **params):
-    token = os.environ.get("TMDB_READ_TOKEN")
-    if not token:
-        raise RuntimeError("TMDB_READ_TOKEN not configured")
-    req = urllib.request.Request("https://api.themoviedb.org/3/" + path + "?" + urllib.parse.urlencode(params), headers={"Authorization":"Bearer " + token,"Accept":"application/json"})
-    for attempt in range(4):
-        try:
-            with urllib.request.urlopen(req, timeout=25) as response:
-                return json.load(response)
-        except urllib.error.HTTPError as e:
-            if e.code not in (429,500,502,503,504) or attempt == 3:
-                raise
-            delay = e.headers.get("Retry-After","")
-            time.sleep(min(60,int(delay)) if delay.isdigit() else 2**attempt)
-        except (urllib.error.URLError, TimeoutError):
-            if attempt == 3:
-                raise
-            time.sleep(2**attempt)
+from tmdb_client import api
 
 def match(movie):
     title = movie["title"]

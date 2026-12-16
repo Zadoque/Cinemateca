@@ -1,0 +1,1130 @@
+[
+  {
+    "name": "Adrenalina Pura TV",
+    "group": "Brasil e português",
+    "discovery_url": "https://www.xtor.com.br/",
+    "channel_id": null,
+    "handle": "@AdrenalinaPuraTVBR",
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Noite de Filmes",
+    "group": "Brasil e português",
+    "discovery_url": "https://www.xtor.com.br/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Sato Company",
+    "group": "Brasil e português",
+    "discovery_url": "https://www.xtor.com.br/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Film&Clips",
+    "group": "Brasil e português",
+    "discovery_url": "https://www.xtor.com.br/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Canal Brasil",
+    "group": "Brasil e português",
+    "discovery_url": "https://popcinenow.com/filmes-completos-gratis-youtube/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Cine Clássico",
+    "group": "Brasil e português",
+    "discovery_url": "https://www.youtube.com/channel/UC6fND6pMH0l4y6jRDFwfrOA",
+    "channel_id": "UC6fND6pMH0l4y6jRDFwfrOA",
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "V Movies",
+    "group": "Distribuição internacional",
+    "discovery_url": "https://cinetimes.org/sources/",
+    "channel_id": "UCPPPrnT5080hPMxK1N4QSjA",
+    "handle": "@V_Movies",
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Cinma Cinmas",
+    "group": "Distribuição internacional",
+    "discovery_url": "https://cinetimes.org/sources/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Grjngo - Pelculas Del Oeste",
+    "group": "Distribuição internacional",
+    "discovery_url": "https://cinetimes.org/sources/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "PizzaFlix",
+    "group": "Distribuição internacional",
+    "discovery_url": "https://cinetimes.org/sources/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Sci-Fi Central",
+    "group": "Distribuição internacional",
+    "discovery_url": "https://cinetimes.org/sources/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Grjngo - Western Movies",
+    "group": "Distribuição internacional",
+    "discovery_url": "https://cinetimes.org/sources/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Boxoffice | Nouveauts & Films Complets",
+    "group": "Distribuição internacional",
+    "discovery_url": "https://cinetimes.org/sources/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "V Horror",
+    "group": "Distribuição internacional",
+    "discovery_url": "https://cinetimes.org/sources/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Artflix - Movie Classics",
+    "group": "Distribuição internacional",
+    "discovery_url": "https://cinetimes.org/sources/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Disaster Zone Movies",
+    "group": "Distribuição internacional",
+    "discovery_url": "https://cinetimes.org/sources/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Allocin Films Complets by Boxoffice",
+    "group": "Distribuição internacional",
+    "discovery_url": "https://cinetimes.org/sources/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "V Wild West",
+    "group": "Distribuição internacional",
+    "discovery_url": "https://cinetimes.org/sources/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "CINETEL MULTIMEDIA",
+    "group": "Distribuição internacional",
+    "discovery_url": "https://cinetimes.org/sources/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "V Espaol - Peliculas Completas En Espaol Latino",
+    "group": "Distribuição internacional",
+    "discovery_url": "https://cinetimes.org/sources/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Peliculas+ | Peliculas Completas En Espanol Latino",
+    "group": "Distribuição internacional",
+    "discovery_url": "https://cinetimes.org/sources/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "imineo",
+    "group": "Distribuição internacional",
+    "discovery_url": "https://cinetimes.org/sources/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Artflix - Pelculas Clsicas",
+    "group": "Distribuição internacional",
+    "discovery_url": "https://cinetimes.org/sources/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "My Digital Channel _ Films Complets",
+    "group": "Distribuição internacional",
+    "discovery_url": "https://cinetimes.org/sources/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Myt Espanol - Peliculas Completas En Espanol",
+    "group": "Distribuição internacional",
+    "discovery_url": "https://cinetimes.org/sources/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "TheArchiveMovies",
+    "group": "Distribuição internacional",
+    "discovery_url": "https://cinetimes.org/sources/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "FEATURE FILM",
+    "group": "Distribuição internacional",
+    "discovery_url": "https://cinetimes.org/sources/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Grjngo - Films de western",
+    "group": "Distribuição internacional",
+    "discovery_url": "https://cinetimes.org/sources/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Cinema Pour Toi",
+    "group": "Distribuição internacional",
+    "discovery_url": "https://cinetimes.org/sources/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "RPLAY - Pelculas Completas En Espaol",
+    "group": "Distribuição internacional",
+    "discovery_url": "https://cinetimes.org/sources/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Films 4 You",
+    "group": "Distribuição internacional",
+    "discovery_url": "https://cinetimes.org/sources/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Pelis para Ti",
+    "group": "Distribuição internacional",
+    "discovery_url": "https://cinetimes.org/sources/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "ElArchivo",
+    "group": "Distribuição internacional",
+    "discovery_url": "https://cinetimes.org/sources/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Butaca",
+    "group": "Distribuição internacional",
+    "discovery_url": "https://cinetimes.org/sources/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Boxoffice Animation | Film Complets",
+    "group": "Distribuição internacional",
+    "discovery_url": "https://cinetimes.org/sources/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Standart",
+    "group": "Distribuição internacional",
+    "discovery_url": "https://cinetimes.org/sources/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "ONF",
+    "group": "Distribuição internacional",
+    "discovery_url": "https://cinetimes.org/sources/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Artflix - Films Classiques",
+    "group": "Distribuição internacional",
+    "discovery_url": "https://cinetimes.org/sources/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "FREE MOVIES",
+    "group": "Distribuição internacional",
+    "discovery_url": "https://cinetimes.org/sources/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Movie Central",
+    "group": "Distribuição internacional",
+    "discovery_url": "https://www.youtube.com/channel/UCGBzBkV-MinlBvHBzZawfLQ",
+    "channel_id": "UCGBzBkV-MinlBvHBzZawfLQ",
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "V Sci-Fi",
+    "group": "Distribuição internacional",
+    "discovery_url": "https://www.youtube.com/channel/UCwjchqe4hXdefYaDN2yHZgA",
+    "channel_id": "UCwjchqe4hXdefYaDN2yHZgA",
+    "handle": "@VSciFi",
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "V Super 80's",
+    "group": "Distribuição internacional",
+    "discovery_url": "https://www.youtube.com/channel/UCPPPrnT5080hPMxK1N4QSjA",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "V Crime+",
+    "group": "Distribuição internacional",
+    "discovery_url": "https://www.youtube.com/channel/UCPPPrnT5080hPMxK1N4QSjA",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Samuel Goldwyn Films",
+    "group": "Distribuição internacional",
+    "discovery_url": "https://youtubemovies.org/companies/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "FilmRise Movies",
+    "group": "Distribuição internacional",
+    "discovery_url": "https://youtubemovies.org/companies/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Small Town Monsters",
+    "group": "Distribuição internacional",
+    "discovery_url": "https://youtubemovies.org/companies/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Troma Entertainment",
+    "group": "Distribuição internacional",
+    "discovery_url": "https://youtubemovies.org/companies/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Gravitas Ventures",
+    "group": "Distribuição internacional",
+    "discovery_url": "https://youtubemovies.org/companies/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Millspictures Studios",
+    "group": "Distribuição internacional",
+    "discovery_url": "https://youtubemovies.org/companies/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Maverick Movies",
+    "group": "Distribuição internacional",
+    "discovery_url": "https://youtubemovies.org/companies/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Popcornflix",
+    "group": "Distribuição internacional",
+    "discovery_url": "https://youtubemovies.org/companies/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "National Film Board of Canada",
+    "group": "Distribuição internacional",
+    "discovery_url": "https://youtubemovies.org/companies/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Full Moon Features",
+    "group": "Distribuição internacional",
+    "discovery_url": "https://youtubemovies.org/companies/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Gravitas Adrenaline",
+    "group": "Distribuição internacional",
+    "discovery_url": "https://youtubemovies.org/companies/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Gravitas Documentaries",
+    "group": "Distribuição internacional",
+    "discovery_url": "https://youtubemovies.org/companies/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Gravitas Unexplained",
+    "group": "Distribuição internacional",
+    "discovery_url": "https://youtubemovies.org/companies/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "California Balloon Films",
+    "group": "Distribuição internacional",
+    "discovery_url": "https://youtubemovies.org/companies/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Tromaville Theaters",
+    "group": "Distribuição internacional",
+    "discovery_url": "https://youtubemovies.org/companies/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Patagonia",
+    "group": "Distribuição internacional",
+    "discovery_url": "https://youtubemovies.org/companies/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Black Mandala Films",
+    "group": "Distribuição internacional",
+    "discovery_url": "https://youtubemovies.org/companies/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Cinemavault",
+    "group": "Distribuição internacional",
+    "discovery_url": "https://youtubemovies.org/companies/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "FRONTLINE PBS",
+    "group": "Distribuição internacional",
+    "discovery_url": "https://youtubemovies.org/companies/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "DW Documentary",
+    "group": "Distribuição internacional",
+    "discovery_url": "https://youtubemovies.org/companies/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Blue Harbor Entertainment",
+    "group": "Distribuição internacional",
+    "discovery_url": "https://youtubemovies.org/companies/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Gravitas Beyond Limits",
+    "group": "Distribuição internacional",
+    "discovery_url": "https://youtubemovies.org/companies/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Life in a Day",
+    "group": "Distribuição internacional",
+    "discovery_url": "https://youtubemovies.org/companies/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Official Wakaliwood",
+    "group": "Distribuição internacional",
+    "discovery_url": "https://youtubemovies.org/companies/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Zombie Orpheus Entertainment",
+    "group": "Distribuição internacional",
+    "discovery_url": "https://youtubemovies.org/companies/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Reality Entertainment",
+    "group": "Distribuição internacional",
+    "discovery_url": "https://youtubemovies.org/companies/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "HUMAN the movie",
+    "group": "Distribuição internacional",
+    "discovery_url": "https://youtubemovies.org/companies/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "The Midnight Screening",
+    "group": "Distribuição internacional",
+    "discovery_url": "https://www.xtor.com.br/",
+    "channel_id": null,
+    "handle": "@TheMidnightScreening",
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Shemaroo Movies",
+    "group": "Índia",
+    "discovery_url": "https://indianmoviehour.com/about/",
+    "channel_id": null,
+    "handle": "@shemaroomovies",
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Ultra Movie Parlour",
+    "group": "Índia",
+    "discovery_url": "https://indianmoviehour.com/about/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Goldmines",
+    "group": "Índia",
+    "discovery_url": "https://indianmoviehour.com/about/",
+    "channel_id": null,
+    "handle": "@goldminestelefilms",
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "NH Studioz",
+    "group": "Índia",
+    "discovery_url": "https://indianmoviehour.com/about/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "B4U Movies",
+    "group": "Índia",
+    "discovery_url": "https://indianmoviehour.com/about/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Ultra Filmy",
+    "group": "Índia",
+    "discovery_url": "https://indianmoviehour.com/about/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Goldmines Bollywood",
+    "group": "Índia",
+    "discovery_url": "https://indianmoviehour.com/about/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Ultra 4K Movies",
+    "group": "Índia",
+    "discovery_url": "https://indianmoviehour.com/about/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Ultra Talkies",
+    "group": "Índia",
+    "discovery_url": "https://indianmoviehour.com/about/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Marathi MoviePlex",
+    "group": "Índia",
+    "discovery_url": "https://indianmoviehour.com/about/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "RDC Movie",
+    "group": "Índia",
+    "discovery_url": "https://indianmoviehour.com/about/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Ultra Bollywood",
+    "group": "Índia",
+    "discovery_url": "https://indianmoviehour.com/about/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "NH Marathi",
+    "group": "Índia",
+    "discovery_url": "https://indianmoviehour.com/about/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Shemaroo MarathiBana",
+    "group": "Índia",
+    "discovery_url": "https://indianmoviehour.com/about/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Pen Movies",
+    "group": "Índia",
+    "discovery_url": "https://indianmoviehour.com/about/",
+    "channel_id": null,
+    "handle": "@penmovies",
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Rajshri",
+    "group": "Índia",
+    "discovery_url": "https://indianmoviehour.com/about/",
+    "channel_id": null,
+    "handle": "@rajshri",
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Venus Movies",
+    "group": "Índia",
+    "discovery_url": "https://indianmoviehour.com/about/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "RDC Bollywood Dhamal",
+    "group": "Índia",
+    "discovery_url": "https://indianmoviehour.com/about/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Eros Universe Big Picture",
+    "group": "Índia",
+    "discovery_url": "https://indianmoviehour.com/about/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Bolly Kick",
+    "group": "Índia",
+    "discovery_url": "https://indianmoviehour.com/about/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Fakt Marathi Tv",
+    "group": "Índia",
+    "discovery_url": "https://indianmoviehour.com/about/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Aditya Movies",
+    "group": "Índia",
+    "discovery_url": "https://indianmoviehour.com/about/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Rajshri Marathi",
+    "group": "Índia",
+    "discovery_url": "https://indianmoviehour.com/about/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Zee Movies Marathi",
+    "group": "Índia",
+    "discovery_url": "https://indianmoviehour.com/about/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "MarathiTalkies",
+    "group": "Índia",
+    "discovery_url": "https://indianmoviehour.com/about/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Star Studios Premiere",
+    "group": "Índia",
+    "discovery_url": "https://indianmoviehour.com/about/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Marathi Movie Hub",
+    "group": "Índia",
+    "discovery_url": "https://indianmoviehour.com/about/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Gseams",
+    "group": "Índia",
+    "discovery_url": "https://indianmoviehour.com/about/",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Uche Nancy tv",
+    "group": "África",
+    "discovery_url": "https://mynigeriaguide.com/entertainment/youtube/channels",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Nollywoodpicturestv",
+    "group": "África",
+    "discovery_url": "https://mynigeriaguide.com/entertainment/youtube/channels",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Uchenna Mbunabo TV",
+    "group": "África",
+    "discovery_url": "https://mynigeriaguide.com/entertainment/youtube/channels",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Divine Touch TV",
+    "group": "África",
+    "discovery_url": "https://mynigeriaguide.com/entertainment/youtube/channels",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "SUNYRICHYTEK MOVIES",
+    "group": "África",
+    "discovery_url": "https://mynigeriaguide.com/entertainment/youtube/channels",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "OrjiTv",
+    "group": "África",
+    "discovery_url": "https://mynigeriaguide.com/entertainment/youtube/channels",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Omoni Oboli TV",
+    "group": "África",
+    "discovery_url": "https://mynigeriaguide.com/entertainment/youtube/channels",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Maurice Sam TV",
+    "group": "África",
+    "discovery_url": "https://mynigeriaguide.com/entertainment/youtube/channels",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "RuthKadiri247",
+    "group": "África",
+    "discovery_url": "https://mynigeriaguide.com/entertainment/youtube/channels",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Royal Arts TV",
+    "group": "África",
+    "discovery_url": "https://mynigeriaguide.com/entertainment/youtube/channels",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Chizzyflix",
+    "group": "África",
+    "discovery_url": "https://mynigeriaguide.com/entertainment/youtube/channels",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Uduak Isong TV",
+    "group": "África",
+    "discovery_url": "https://mynigeriaguide.com/entertainment/youtube/channels",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Oluchi Afundu TV",
+    "group": "África",
+    "discovery_url": "https://mynigeriaguide.com/entertainment/youtube/channels",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Sonia Uche TV",
+    "group": "África",
+    "discovery_url": "https://mynigeriaguide.com/entertainment/youtube/channels",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "LizzyGold Tv",
+    "group": "África",
+    "discovery_url": "https://mynigeriaguide.com/entertainment/youtube/channels",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Sandra Okunzuwa TV",
+    "group": "África",
+    "discovery_url": "https://mynigeriaguide.com/entertainment/youtube/channels",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "ChinneyLoveEze Tv",
+    "group": "África",
+    "discovery_url": "https://mynigeriaguide.com/entertainment/youtube/channels",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Kanayo O Kanayo Tv",
+    "group": "África",
+    "discovery_url": "https://mynigeriaguide.com/entertainment/youtube/channels",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Chukwudubem TV",
+    "group": "África",
+    "discovery_url": "https://mynigeriaguide.com/entertainment/youtube/channels",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "One And Two Films Tv",
+    "group": "África",
+    "discovery_url": "https://mynigeriaguide.com/entertainment/youtube/channels",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Sarian Martin TV",
+    "group": "África",
+    "discovery_url": "https://mynigeriaguide.com/entertainment/youtube/channels",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Three TV",
+    "group": "África",
+    "discovery_url": "https://mynigeriaguide.com/entertainment/youtube/channels",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "BIODUNSTEPHEN TV",
+    "group": "África",
+    "discovery_url": "https://mynigeriaguide.com/entertainment/youtube/channels",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Mercyjohnsonokojie TV",
+    "group": "África",
+    "discovery_url": "https://mynigeriaguide.com/entertainment/youtube/channels",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Wumitoriolatv",
+    "group": "África",
+    "discovery_url": "https://mynigeriaguide.com/entertainment/youtube/channels",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Uche Jombo TV",
+    "group": "África",
+    "discovery_url": "https://mynigeriaguide.com/entertainment/youtube/channels",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Eddie Watson TV",
+    "group": "África",
+    "discovery_url": "https://mynigeriaguide.com/entertainment/youtube/channels",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Global Crown TV",
+    "group": "África",
+    "discovery_url": "https://mynigeriaguide.com/entertainment/youtube/channels",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "IfyEze Nolly tv",
+    "group": "África",
+    "discovery_url": "https://mynigeriaguide.com/entertainment/youtube/channels",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Onyiialextv",
+    "group": "África",
+    "discovery_url": "https://mynigeriaguide.com/entertainment/youtube/channels",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Uche Montana TV",
+    "group": "África",
+    "discovery_url": "https://mynigeriaguide.com/entertainment/youtube/channels",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Blessing Obasi TV",
+    "group": "África",
+    "discovery_url": "https://mynigeriaguide.com/entertainment/youtube/channels",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Chinedu Benjamin TV",
+    "group": "África",
+    "discovery_url": "https://mynigeriaguide.com/entertainment/youtube/channels",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Adekaz Premium TV",
+    "group": "África",
+    "discovery_url": "https://mynigeriaguide.com/entertainment/youtube/channels",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "ENYINNA JONAS TV",
+    "group": "África",
+    "discovery_url": "https://mynigeriaguide.com/entertainment/youtube/channels",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Frederick Leonard TV",
+    "group": "África",
+    "discovery_url": "https://mynigeriaguide.com/entertainment/youtube/channels",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "MUN MEDIA ENTERTAINMENT",
+    "group": "África",
+    "discovery_url": "https://mynigeriaguide.com/entertainment/youtube/channels",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Toyin Abraham TV",
+    "group": "África",
+    "discovery_url": "https://mynigeriaguide.com/entertainment/youtube/channels",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Chika Ike TV",
+    "group": "África",
+    "discovery_url": "https://mynigeriaguide.com/entertainment/youtube/channels",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Bimbo Ademoye TV",
+    "group": "África",
+    "discovery_url": "https://mynigeriaguide.com/entertainment/youtube/channels",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Dashing Films",
+    "group": "África",
+    "discovery_url": "https://mynigeriaguide.com/entertainment/youtube/channels",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  },
+  {
+    "name": "Tana Adelana TV",
+    "group": "África",
+    "discovery_url": "https://mynigeriaguide.com/entertainment/youtube/channels",
+    "channel_id": null,
+    "handle": null,
+    "status": "CANDIDATE"
+  }
+]

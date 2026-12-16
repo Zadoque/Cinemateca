@@ -16,6 +16,10 @@ on:
       - 'pipeline/open_catalog.py'
       - 'pipeline/open-seed.json'
       - 'pipeline/official_catalog.py'
+      - 'pipeline/channel-candidates.json'
+      - 'pipeline/channel_discovery.py'
+      - 'pipeline/tmdb_client.py'
+      - 'pipeline/enrich.py'
       - 'pipeline/tmdb_metadata.py'
       - 'pipeline/official-candidates.json'
       - 'pipeline/official-channels.json'
@@ -29,12 +33,21 @@ concurrency:
 jobs:
   expand:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 90
+    env:
+      TMDB_RPS: '3'
+      TMDB_REQUEST_BUDGET: '3600'
+      TMDB_CACHE_PATH: .cache/tmdb.sqlite3
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - uses: actions/cache@v4
+        with:
+          path: .cache/tmdb.sqlite3
+          key: tmdb-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: tmdb-v1-
       - run: pip install beautifulsoup4
       - if: ${{ inputs.refresh_commons == true }}
         run: python pipeline/open_catalog.py
