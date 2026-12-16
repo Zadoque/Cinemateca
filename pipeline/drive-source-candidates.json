@@ -1,0 +1,468 @@
+{
+  "research": "Gemini — CSV 2026-12-16; classifications are claims, not approvals",
+  "input_counts": {
+    "A": 12,
+    "B": 21,
+    "C": 13,
+    "D": 4,
+    "E": 50
+  },
+  "sources": [
+    {
+      "id": "SRC-001",
+      "name": "UFPB — Memórias de Mataraca",
+      "origin": "https://repositorio.ufpb.br/jspui/handle/123456789/29459",
+      "gemini_class": "A",
+      "assets": [
+        {
+          "kind": "folder",
+          "id": "1dee5GLOZqoYRK0PXkWCp3uT4n8Zenn4b"
+        }
+      ],
+      "note": "Licença CC no registro do TCC; verificar se abrange o vídeo."
+    },
+    {
+      "id": "SRC-002",
+      "name": "UFPA — No tempo do pega",
+      "origin": "https://repositorio.ufpa.br/items/48a4eec4-2669-46fb-a75a-f46125c0ff56",
+      "gemini_class": "A",
+      "assets": [
+        {
+          "kind": "file",
+          "id": "1ssj9_XLUNm9qkCQO3a-a-84wk9JwCIl2"
+        }
+      ],
+      "note": "Link original confirmado; licença do produto audiovisual e duração a verificar."
+    },
+    {
+      "id": "SRC-003",
+      "name": "IFTM — Memórias Históricas do Curso Normal",
+      "origin": "https://iftm.edu.br/cursos/uberaba/mestrado/educacao-tecnologica/?arq=44b25c8e6ebb1d73868827e8dfe85e44",
+      "gemini_class": "A",
+      "assets": [
+        {
+          "kind": "file",
+          "id": "1xeq1Iqshrbf6p6i4kmqwV6zzwLiz0v95"
+        }
+      ],
+      "note": "Ficha da autora confirma filme completo de 75 min (2023) e link; verificar idioma da versão e condições de incorporação."
+    },
+    {
+      "id": "SRC-004",
+      "name": "UFAM — Doenças negligenciadas",
+      "origin": "https://www.ufam.edu.br/ultimas-noticias/2966-discentes-da-fcf-produzem-documentario-sobre-doencas-negligenciadas-e-desconhecidas-pela-populacao.html",
+      "gemini_class": "A",
+      "assets": [
+        {
+          "kind": "file",
+          "id": "14VP8bIcxNTOwLhNi2bFlYkmx2EpBHxzb"
+        },
+        {
+          "kind": "file",
+          "id": "1BGuQzRBPko4iQeruXtanq4Bh9hq7ljSS"
+        }
+      ],
+      "note": "Publicação institucional confirma produção discente; duração e autorização individual pendentes."
+    },
+    {
+      "id": "SRC-005",
+      "name": "UNIRIO — Festival do Minuto",
+      "origin": "https://www.unirio.br/cch/pda/eventos",
+      "gemini_class": "A",
+      "assets": [],
+      "note": "Curtas de até 1 minuto.",
+      "excluded": "BELOW_MINIMUM"
+    },
+    {
+      "id": "SRC-006",
+      "name": "Universidad de Sevilla — 68 escalones",
+      "origin": "https://idus.us.es/items/cbf4fc13-5cb8-4365-bf28-67677476f3dd",
+      "gemini_class": "A",
+      "assets": [
+        {
+          "kind": "file",
+          "id": "1qa3hJac5_zZT_-ctJ84B2vtS8XoG1CZJ"
+        }
+      ],
+      "note": "Verificar duração e licença do vídeo, não apenas do trabalho."
+    },
+    {
+      "id": "SRC-007",
+      "name": "PDLI — Copiad, malditos",
+      "origin": "http://copyright.libertadinformacion.cc/copiad-malditos-un-documental-vigente-8-anos-tras-su-estreno/",
+      "gemini_class": "A",
+      "assets": [],
+      "note": "Pasta de campanha; URL de filme individual não identificada."
+    },
+    {
+      "id": "SRC-008",
+      "name": "Gobierno de San Juan — Áreas Protegidas",
+      "origin": "https://sisanjuan.gob.ar/ambiente-y-desarrollo-sustentable/2023-09-07/51415-fue-presentada-una-serie-documental-sobre-areas-protegidas-de-san-juan",
+      "gemini_class": "A",
+      "assets": [
+        {
+          "kind": "folder",
+          "id": "1Zizp26pRaNnQSTWudRj38i6KKR2odFBM"
+        }
+      ],
+      "note": "Série; distinguir episódios de filmes autônomos."
+    },
+    {
+      "id": "SRC-009",
+      "name": "UNAL — Gestores Culturales",
+      "origin": "https://agenciadenoticias.unal.edu.co/detalle/gestores-culturales-empiricos-construyen-paz-y-memoria-en-el-cesar",
+      "gemini_class": "A",
+      "assets": [
+        {
+          "kind": "file",
+          "id": "1QnqO1E2T11_sSIc3hHwWJ0DdSqmgnoHe"
+        }
+      ],
+      "note": "Produção institucional; duração, idioma da versão e direitos a verificar."
+    },
+    {
+      "id": "SRC-010",
+      "name": "UNCUYO — Liceo Agrícola y Enológico",
+      "origin": "https://lae.uncuyo.edu.ar/una-invitacion-a-visitar-nuestro-museo",
+      "gemini_class": "A",
+      "assets": [],
+      "note": "Sem recomendação de embed no levantamento; produção escolar.",
+      "excluded": "EMBED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "SRC-011",
+      "name": "FICVAC Ojo al Sancocho",
+      "origin": "https://www.ojoalsancocho.org/2016-2/",
+      "gemini_class": "A",
+      "assets": [
+        {
+          "kind": "folder",
+          "id": "0B1CnDKZ8K0-LSElvZzVWN25KY1k"
+        }
+      ],
+      "note": "Cápsulas de festival; verificar escopo e duração."
+    },
+    {
+      "id": "SRC-012",
+      "name": "UNAD — Repositorio de Eventos",
+      "origin": "https://eventos.unad.edu.co/repositorio-de-eventos/conexion-transformadora-experiencias-de-innovacion-social-o-emprendimiento-en-comunicacion-social",
+      "gemini_class": "A",
+      "assets": [],
+      "note": "Sem recomendação de embed; escopo institucional.",
+      "excluded": "EMBED_REVIEW_REQUIRED"
+    },
+    {
+      "id": "SRC-013",
+      "name": "CAT-ES — Funcultura",
+      "origin": "https://mapa.cultura.es.gov.br/projeto/1736/",
+      "gemini_class": "B",
+      "assets": [
+        {
+          "kind": "folder",
+          "id": "1jwyoehWYob4euMZv68HChN1xoSpfBjDu"
+        }
+      ],
+      "note": "Catálogo misto; nunca aprovar a pasta inteira."
+    },
+    {
+      "id": "SRC-014",
+      "name": "Cacica Jaqueline Haywã",
+      "origin": "https://rededasartes.cultura.gov.br/files/agent/28881790/projeto-cacica-jaqueline-haywa-documentario-longa-metragem.pdf",
+      "gemini_class": "B",
+      "assets": [],
+      "note": "Link de portfólio/projeto não demonstra autorização pública de exibição.",
+      "excluded": "RIGHTS_REVIEW_REQUIRED"
+    },
+    {
+      "id": "SRC-015",
+      "name": "MAPFilmes — Marco Antônio Poubel",
+      "origin": "https://mapa.cultura.es.gov.br/agente/3274550/",
+      "gemini_class": "B",
+      "assets": [
+        {
+          "kind": "file",
+          "id": "1ctyP41RA0oX9usuqXAgSTIquQlV_o3co"
+        },
+        {
+          "kind": "file",
+          "id": "1pYflap4S2kblWkoAEolHX3gXud186O2A"
+        },
+        {
+          "kind": "file",
+          "id": "1chtdaFxHqh8bzdLU0RSGI1-fe6p0Lwi4"
+        },
+        {
+          "kind": "file",
+          "id": "1Bz2nbXV95i1Ur6jyKqhyZN9itKTqbloW"
+        },
+        {
+          "kind": "file",
+          "id": "19Mye-W_XT5C5PCVPfsHI-BUYeqhQzn5W"
+        }
+      ],
+      "note": "Mesmo ID aparece em dois títulos (Fora da Caixa e Argentina); exigir resolução individual."
+    },
+    {
+      "id": "SRC-016",
+      "name": "Projeto Portinari",
+      "origin": "https://www.portinari.org.br/acervo/audiovisual/34985/portinari-drama-e-poesia",
+      "gemini_class": "B",
+      "assets": [
+        {
+          "kind": "folder",
+          "id": "1n5LYc-fLfIYuAyN92auym5GLJJVU9lTg"
+        },
+        {
+          "kind": "folder",
+          "id": "1sWggi5qjgql-ATKIUShrMougWROdg7lT"
+        },
+        {
+          "kind": "folder",
+          "id": "1cdY9a7AxbC42f-OTdAk_LKgTBOBX8DJt"
+        }
+      ],
+      "note": "Verificar direitos e arquivo integral por obra."
+    },
+    {
+      "id": "SRC-017",
+      "name": "Ecotopia Activa",
+      "origin": "https://www.agroportal.pt/os-documentarios-o-poder-das-hortas-e-mil-variedades-a-dieta-mediterranica-mora-aqui-da-ecotopia-activa-ja-estao-disponiveis-online/",
+      "gemini_class": "B",
+      "assets": [
+        {
+          "kind": "folder",
+          "id": "1H8s5s2dW8wL2gtlQtE1pJ2digLD0E_8H"
+        },
+        {
+          "kind": "folder",
+          "id": "1zNUzOj8-TOO32BFYeR1kJGl80LW_JNy5"
+        }
+      ],
+      "note": "Verificar direitos por filme e duração."
+    },
+    {
+      "id": "SRC-018",
+      "name": "UFPA — Caminhos que alimentam",
+      "origin": "https://www.numa.ufpa.br/index.php/component/content/article/29-publicacoes/566-gedaf-produtos-tecnicos",
+      "gemini_class": "B",
+      "assets": [
+        {
+          "kind": "file",
+          "id": "1M1wUPSj6D2yj_5O6sEallCe9pxIDWpt1"
+        }
+      ],
+      "note": "Revisão individual."
+    },
+    {
+      "id": "SRC-019",
+      "name": "Fundação Conscienciarte — Vozes de Paracatu",
+      "origin": "https://www.conscienciarte.org.br/2026/11/09/alunos-do-projeto-negras-raizes-conquistam-premio-na-2a-mostra-educativa-de-paracatu/",
+      "gemini_class": "B",
+      "assets": [
+        {
+          "kind": "file",
+          "id": "126iidMG3DP5Rtw7kLLoehfpOE2z4Rv_T"
+        }
+      ],
+      "note": "Revisão individual."
+    },
+    {
+      "id": "SRC-020",
+      "name": "UFPB — Secretariado Executivo",
+      "origin": "https://www.ccae.ufpb.br/noticias/documentario-produzido-por-estudantes-resgata-a-historia-e-apresenta-as-multiplas-faces-do-secretariado-executivo-na-ufpb/",
+      "gemini_class": "B",
+      "assets": [
+        {
+          "kind": "file",
+          "id": "1e2YooRxA-nO3CJqngCDpxDlxkCcXwN3q"
+        }
+      ],
+      "note": "Revisão individual."
+    },
+    {
+      "id": "SRC-021",
+      "name": "IFPR — Replay",
+      "origin": "https://ifpr.edu.br/curitiba/curso-tecnico-em-producao-de-audio-e-video-lanca-filme-sobre-os-bastidores-de-producoes-realizadas-pelos-alunos/",
+      "gemini_class": "B",
+      "assets": [
+        {
+          "kind": "file",
+          "id": "1d287I4pV1sNu4eAqw1qzNW6IPoHcIS-2"
+        },
+        {
+          "kind": "file",
+          "id": "1W_qGwhXurrh-BMSW-vPc_tnRoYj4LfIA"
+        },
+        {
+          "kind": "file",
+          "id": "1NPyllAQYGzFX1e59DpoINTwqq47zcbr4"
+        }
+      ],
+      "note": "Filme e making ofs; distinguir arquivo integral."
+    },
+    {
+      "id": "SRC-022",
+      "name": "PUC Minas — Do seu para sempre o mesmo",
+      "origin": "https://blogfca.pucminas.br/colab/neta-conta-a-historia-dos-avos-em-documentario-sobre-cartas-de-amor/",
+      "gemini_class": "B",
+      "assets": [],
+      "note": "15 minutos segundo levantamento.",
+      "excluded": "BELOW_MINIMUM"
+    },
+    {
+      "id": "SRC-023",
+      "name": "Saúva/Jataí — A Sombra da Água",
+      "origin": "https://sauvajatai.com/es/a-sombra-da-agua-filme-apoiado-pela-sauva-e-jatai-e-reconhecido-pela-onu/",
+      "gemini_class": "B",
+      "assets": [],
+      "note": "4 minutos segundo levantamento.",
+      "excluded": "BELOW_MINIMUM"
+    },
+    {
+      "id": "SRC-024",
+      "name": "Javeriana — Fihizca uac",
+      "origin": "https://perfilesycapacidades.javeriana.edu.co/es/publications/fihizca-uac-alma-libre/",
+      "gemini_class": "B",
+      "assets": [],
+      "note": "Curta; duração exata e direitos ainda pendentes.",
+      "excluded": "DURATION_REVIEW_REQUIRED"
+    },
+    {
+      "id": "SRC-025",
+      "name": "Universidad Colegio Mayor — SONIVILANDIA",
+      "origin": "https://repositorio.universidadmayor.edu.co/entities/publication/e098aeff-1440-462f-b94f-2e096e603a5f/full",
+      "gemini_class": "B",
+      "assets": [
+        {
+          "kind": "file",
+          "id": "1IuiqGBPZZlg6pKCr5gl9WN2V1lzGWgTR"
+        },
+        {
+          "kind": "file",
+          "id": "1XmYZJZw6W2xx8GBi4Mpbe_RV9BLl9CRh"
+        }
+      ],
+      "note": "Um arquivo pode ser catálogo, não filme."
+    },
+    {
+      "id": "SRC-026",
+      "name": "ADN Argentina",
+      "origin": "https://www.anred.org/la-solidaridad-del-entretenimiento-link-y-sitio-para-ver-peliculas/",
+      "gemini_class": "B",
+      "assets": [],
+      "note": "Documento de links de 2020, não arquivo audiovisual; confirmar vigência.",
+      "excluded": "NOT_DIRECT_FILM"
+    },
+    {
+      "id": "SRC-027",
+      "name": "Chirapaq CENDOC",
+      "origin": "https://cendoc.chirapaq.org.pe/items/show/8673",
+      "gemini_class": "B",
+      "assets": [
+        {
+          "kind": "file",
+          "id": "1Q798_M_gx0jIciT-IF6AsJSukbyq9yuC"
+        },
+        {
+          "kind": "file",
+          "id": "1Iaiuy7k1KURMEl-6ndaL-iEKhhJWPzYI"
+        },
+        {
+          "kind": "file",
+          "id": "1tgABwv4Y_cw1Q2W43FNESRvdzwqDMJ6g"
+        },
+        {
+          "kind": "file",
+          "id": "1DA07lo-2fYQHezGELoP65l2HibHiuK-_"
+        },
+        {
+          "kind": "file",
+          "id": "1l9vZkQVuLsXoAkLwyJjmxvaSbI_WiFis"
+        }
+      ],
+      "note": "Catálogo: idioma e licença por versão."
+    },
+    {
+      "id": "SRC-028",
+      "name": "UNIMA Argentina — SARAH",
+      "origin": "https://unima-argentina.org/bibliovirtual/items/browse?collection=10&output=dcmes-xml",
+      "gemini_class": "B",
+      "assets": [
+        {
+          "kind": "file",
+          "id": "1LX8mQot0UBdS-kANVbqJORjdwpyGEW5C"
+        }
+      ],
+      "note": "Titularidade, ano, duração e idioma pendentes."
+    },
+    {
+      "id": "SRC-029",
+      "name": "Jorge Fierro — La caída de las campanas",
+      "origin": "https://www.youtube.com/watch?v=MsAxpncH-Gg",
+      "gemini_class": "B",
+      "assets": [
+        {
+          "kind": "file",
+          "id": "1KjO5gp-eEGhFOVd55hObeSr3i3H_7i2n"
+        }
+      ],
+      "note": "Diretor e filme confirmados em festival; publicação do ID e vigência ainda pendentes."
+    },
+    {
+      "id": "SRC-030",
+      "name": "UNRN — El Turbio",
+      "origin": "https://rid.unrn.edu.ar/bitstream/20.500.12049/13545/1/Realizaci%C3%B3n%20integral%20de%20Largometraje%20Documental%20de%20bajo%20presupuesto-El%20Turbio_Ruiz%2C%20Bruno%20Damian.pdf.pdf",
+      "gemini_class": "B",
+      "assets": [
+        {
+          "kind": "folder",
+          "id": "140HpxNdXo3zxEj-3R-1c6UqicRBMEBiZ"
+        }
+      ],
+      "note": "Pasta de projeto; identificar arquivo final."
+    },
+    {
+      "id": "SRC-031",
+      "name": "Universidad de Sevilla — Cuestión de mirada",
+      "origin": "https://idus.us.es/bitstreams/eaf9ef94-d1d7-4ab7-a9f2-cdb7bf9cb1af/download",
+      "gemini_class": "B",
+      "assets": [
+        {
+          "kind": "file",
+          "id": "1eH7kGJbH4scKl7IsVq2pKNtisQuv9-VO"
+        }
+      ],
+      "note": "Revisão individual."
+    },
+    {
+      "id": "SRC-032",
+      "name": "Ayuntamiento de Longás",
+      "origin": "https://www.bandomovil.com/longas/1629944/0",
+      "gemini_class": "B",
+      "assets": [
+        {
+          "kind": "folder",
+          "id": "1U0ORoZISVG7Tq_IeChZe0mNVpPHyUPkG"
+        }
+      ],
+      "note": "Revisão individual."
+    },
+    {
+      "id": "SRC-033",
+      "name": "Museo de Bellas Artes de Valencia",
+      "origin": "https://amigosmubav.es/tag/feam/",
+      "gemini_class": "B",
+      "assets": [
+        {
+          "kind": "file",
+          "id": "1Y_Ek10qYwrmRk09QuqhJhH0BieOBaP8p"
+        },
+        {
+          "kind": "file",
+          "id": "1hlwPn-sS_9DHwbeplw8-5KEwrIjfNeon"
+        }
+      ],
+      "note": "Distinguir versão integral de resumida."
+    }
+  ]
+}

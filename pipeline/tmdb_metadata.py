@@ -6,6 +6,7 @@ from enrich import api,normalize
 from tmdb_client import BudgetExceeded,RetryLater,BadResponse,client
 from retry_queue import run_queue
 from catalog_policy import eligible_public_movie
+from drive_catalog import deduplicate_drive
 DATA=Path(__file__).resolve().parents[1]/'site/data'
 
 def compatible(m,d):
@@ -64,7 +65,7 @@ def main():
     updated={m['id']:out for m,out in done}
     for failure in q['bad']:
         updated[failure['id']]={**next(m for m in tasks if m['id']==failure['id']),'tmdb_metadata_status':'BAD_RESPONSE'}
-    result=[updated.get(m['id'],m) for m in movies]
+    result=deduplicate_drive([updated.get(m['id'],m) for m in movies])
     report={'catalog':len(result),'matched':sum(m.get('tmdb_metadata_status')=='MATCHED' for m in result),'tmdb_posters':sum((m.get('poster') or '').startswith('https://image.tmdb.org/') for m in result),'other_posters':sum(bool(m.get('poster')) and not m['poster'].startswith('https://image.tmdb.org/') for m in result),'without_poster':sum(not m.get('poster') for m in result),'statuses':dict(Counter(m.get('tmdb_metadata_status') for m in result))}
     report['requests']=client().stats()
     report['queue']=q

@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "reviews": [
+    {
+      "source_id": "SRC-003",
+      "drive_id": "1xeq1Iqshrbf6p6i4kmqwV6zzwLiz0v95",
+      "status": "PENDING",
+      "title": "Memórias Históricas do Curso Normal: Brasil, Minas Gerais e Uberaba",
+      "year": 2023,
+      "expected_seconds": 4500,
+      "credit": "Cláudia Martins Carvalho Marques",
+      "rights_evidence": "https://iftm.edu.br/cursos/uberaba/mestrado/educacao-tecnologica/?arq=44b25c8e6ebb1d73868827e8dfe85e44",
+      "additional_evidence": [
+        "https://biblioteca.iftm.edu.br/acervo/detalhe/39777"
+      ],
+      "review_note": "Publicação original da autora confirmada, com duração e ficha técnica. A ficha do repositório descreve o documento em português, mas não comprova isoladamente a faixa do vídeo. Falta confirmar condições de incorporação, versão e reprodução pública no Brasil."
+    }
+  ]
+}

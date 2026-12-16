@@ -14,6 +14,10 @@ on:
     branches: [main]
     paths:
       - 'pipeline/open_catalog.py'
+      - 'pipeline/drive_catalog.py'
+      - 'pipeline/drive-source-candidates.json'
+      - 'pipeline/drive-reviews.json'
+      - 'tests/test_drive_catalog.py'
       - 'pipeline/open-seed.json'
       - 'pipeline/official_catalog.py'
       - 'pipeline/video_languages.py'
@@ -69,6 +73,11 @@ jobs:
           TMDB_READ_TOKEN: ${{ secrets.TMDB_READ_TOKEN }}
           TMDB_REQUEST_BUDGET: '8000'
         run: python pipeline/official_catalog.py
+      - name: Discover and validate reviewed Google Drive sources
+        if: ${{ inputs.metadata_only != true }}
+        env:
+          GOOGLE_DRIVE_API_KEY: ${{ secrets.GOOGLE_DRIVE_API_KEY }}
+        run: python pipeline/drive_catalog.py
       - name: Restore TMDB covers and metadata
         env:
           TMDB_READ_TOKEN: ${{ secrets.TMDB_READ_TOKEN }}
@@ -78,6 +87,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add site/data/catalog.json site/data/playable.json site/data/official-report.json site/data/tmdb-report.json
+          if [ -f site/data/drive-report.json ]; then git add site/data/drive-report.json; fi
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "data: expand official film catalog"
           git pull --rebase origin main
