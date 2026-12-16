@@ -1,0 +1,44 @@
+name: Drive source audit
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'pipeline/drive_catalog.py'
+      - 'pipeline/drive-source-candidates.json'
+      - 'pipeline/drive-reviews.json'
+      - '.github/workflows/drive-audit.yml'
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GOOGLE_DRIVE_API_KEY: ${{ secrets.GOOGLE_DRIVE_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Scan public file metadata without publishing
+        env:
+          PYTHONPATH: pipeline
+        run: |
+          python - <<'PY'
+          import json,os
+          from pathlib import Path
+          from drive_catalog import REGISTRY,REVIEWS,discover,write_json
+          registry=json.loads(REGISTRY.read_text())
+          reviews=json.loads(REVIEWS.read_text())['reviews']
+          _,report=discover(registry,reviews,[],os.getenv('GOOGLE_DRIVE_API_KEY','').strip())
+          write_json(Path('drive-audit-report.json'),report)
+          summary={k:v for k,v in report.items() if k!='sources'}
+          print(json.dumps(summary,ensure_ascii=False,indent=2))
+          with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as f:
+              f.write('## Drive metadata audit (no publication)\n\n```json\n'+json.dumps(summary,ensure_ascii=False,indent=2)+'\n```\n')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: drive-audit-report
+          path: drive-audit-report.json
