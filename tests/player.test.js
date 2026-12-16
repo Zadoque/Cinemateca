@@ -1,9 +1,11 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
-import {attachSources,canPlay} from '../site/player.js';
+import {attachSources,canPlay,commonsMedia} from '../site/player.js';
 import {filterMovies} from '../site/search.js';
 const a={id:'open',title:'Open',year:2008,source:{authorized:true,license:'CC BY 3.0',credit:'Creator',rights_evidence:'https://example.org/license',status:'AUTHORIZED_EMBED',type:'youtube',video_id:'YE7VzlLtp-4'}};
 test('approved sources only',()=>{assert.equal(canPlay(a),true);assert.equal(canPlay({...a,source:{...a.source,authorized:false}}),false);assert.equal(canPlay({...a,source:{...a.source,video_id:'https://evil.invalid'}}),false);});
 test('provider listing is not playable',()=>assert.equal(canPlay({providers:{free:['x']}}),false));
 test('filter internally playable titles',()=>assert.deepEqual(filterMovies([a,{title:'Other'}],{availability:'internal'}),[a]));
 test('attach existing title without duplicate',()=>assert.equal(attachSources([{id:'x',title:'Open',year:2008}],[a]).length,1));
+
+test('Commons native video accepts only known media origins',()=>{assert.equal(commonsMedia('https://upload.wikimedia.org/wikipedia/commons/a/ab/Film.webm'),true);assert.equal(commonsMedia('https://commons.wikimedia.org/wiki/Special:Redirect/file/Film.webm'),true);assert.equal(commonsMedia('https://evil.example/Film.webm'),false);assert.equal(commonsMedia('https://commons.wikimedia.org/wiki/Film.webm'),false);});

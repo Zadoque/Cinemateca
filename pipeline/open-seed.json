@@ -1,0 +1,318 @@
+[
+  {
+    "id": "open-big-buck-bunny",
+    "title": "Big Buck Bunny",
+    "original_title": "Big Buck Bunny",
+    "year": 2008,
+    "runtime": 10,
+    "genres": [
+      "Animação",
+      "Comédia"
+    ],
+    "directors": [
+      "Sacha Goedegebure"
+    ],
+    "overview": "Um coelho gentil enfrenta três animais que perturbam a tranquilidade da floresta.",
+    "source": {
+      "type": "youtube",
+      "video_id": "YE7VzlLtp-4",
+      "authorized": true,
+      "license": "CC BY 3.0",
+      "credit": "Blender Foundation / www.bigbuckbunny.org",
+      "rights_evidence": "https://peach.blender.org/about/",
+      "status": "AUTHORIZED_EMBED",
+      "collection": "Blender Foundation"
+    },
+    "metadata_status": "matched"
+  },
+  {
+    "id": "open-tears-of-steel",
+    "title": "Tears of Steel",
+    "original_title": "Tears of Steel",
+    "year": 2012,
+    "runtime": 12,
+    "genres": [
+      "Ficção científica",
+      "Ação"
+    ],
+    "overview": "Em um futuro distópico, um grupo tenta impedir uma ameaça robótica.",
+    "source": {
+      "type": "youtube",
+      "video_id": "R6MlUcmOul8",
+      "authorized": true,
+      "license": "CC BY 3.0",
+      "credit": "Blender Foundation / Tears of Steel",
+      "rights_evidence": "https://www.youtube.com/watch?v=R6MlUcmOul8",
+      "status": "AUTHORIZED_EMBED",
+      "collection": "Blender Foundation"
+    },
+    "metadata_status": "matched"
+  },
+  {
+    "id": "open-kid",
+    "title": "O Garoto",
+    "original_title": "The Kid",
+    "year": 1921,
+    "runtime": 68,
+    "genres": [
+      "Comédia",
+      "Drama",
+      "Cinema mudo"
+    ],
+    "directors": [
+      "Charlie Chaplin"
+    ],
+    "overview": "Um vagabundo acolhe uma criança abandonada.",
+    "metadata_status": "matched",
+    "source": {
+      "type": "commons",
+      "media_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/The_Kid_(1921).webm",
+      "authorized": true,
+      "license": "Domínio público",
+      "credit": "Charlie Chaplin / Wikimedia Commons",
+      "rights_evidence": "https://commons.wikimedia.org/wiki/File:The_Kid_(1921).webm",
+      "status": "AUTHORIZED_EMBED",
+      "collection": "Wikimedia Commons"
+    }
+  },
+  {
+    "id": "open-general",
+    "title": "A General",
+    "original_title": "The General",
+    "year": 1926,
+    "runtime": 76,
+    "genres": [
+      "Comédia",
+      "Aventura",
+      "Cinema mudo"
+    ],
+    "directors": [
+      "Buster Keaton",
+      "Clyde Bruckman"
+    ],
+    "overview": "Um maquinista parte em busca de sua locomotiva durante a Guerra Civil Americana.",
+    "metadata_status": "matched",
+    "source": {
+      "type": "commons",
+      "media_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/The_General_(1926).webm",
+      "authorized": true,
+      "license": "Domínio público",
+      "credit": "Buster Keaton; Clyde Bruckman / Wikimedia Commons",
+      "rights_evidence": "https://commons.wikimedia.org/wiki/File:The_General_(1926).webm",
+      "status": "AUTHORIZED_EMBED",
+      "collection": "Wikimedia Commons"
+    }
+  },
+  {
+    "id": "open-gold-rush",
+    "title": "Em Busca do Ouro",
+    "original_title": "The Gold Rush",
+    "year": 1925,
+    "runtime": 95,
+    "genres": [
+      "Comédia",
+      "Aventura",
+      "Cinema mudo"
+    ],
+    "directors": [
+      "Charlie Chaplin"
+    ],
+    "overview": "Um aventureiro tenta a sorte na corrida do ouro.",
+    "metadata_status": "matched",
+    "source": {
+      "type": "commons",
+      "media_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/The_Gold_Rush_(1925).webm",
+      "authorized": true,
+      "license": "Domínio público",
+      "credit": "Charlie Chaplin / Wikimedia Commons",
+      "rights_evidence": "https://commons.wikimedia.org/wiki/File:The_Gold_Rush_(1925).webm",
+      "status": "AUTHORIZED_EMBED",
+      "collection": "Wikimedia Commons"
+    }
+  },
+  {
+    "id": "open-sherlock",
+    "title": "Sherlock Jr.",
+    "original_title": "Sherlock Jr.",
+    "year": 1924,
+    "runtime": 45,
+    "genres": [
+      "Comédia",
+      "Fantasia",
+      "Cinema mudo"
+    ],
+    "directors": [
+      "Buster Keaton"
+    ],
+    "overview": "Um projecionista sonha em ser detetive.",
+    "metadata_status": "matched",
+    "source": {
+      "type": "commons",
+      "media_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Sherlock_Jr._(1924).webm",
+      "authorized": true,
+      "license": "Domínio público",
+      "credit": "Buster Keaton / Wikimedia Commons",
+      "rights_evidence": "https://commons.wikimedia.org/wiki/File:Sherlock_Jr._(1924).webm",
+      "status": "AUTHORIZED_EMBED",
+      "collection": "Wikimedia Commons"
+    }
+  },
+  {
+    "id": "open-moon",
+    "title": "Viagem à Lua",
+    "original_title": "Le Voyage dans la Lune",
+    "year": 1902,
+    "runtime": 13,
+    "genres": [
+      "Ficção científica",
+      "Fantasia",
+      "Cinema mudo"
+    ],
+    "directors": [
+      "Georges Méliès"
+    ],
+    "overview": "Cientistas embarcam em uma viagem fantástica à Lua.",
+    "metadata_status": "matched",
+    "source": {
+      "type": "commons",
+      "media_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Le_Voyage_dans_la_Lune_(1902).webm",
+      "authorized": true,
+      "license": "Domínio público",
+      "credit": "Georges Méliès / Wikimedia Commons",
+      "rights_evidence": "https://commons.wikimedia.org/wiki/File:Le_Voyage_dans_la_Lune_(1902).webm",
+      "status": "AUTHORIZED_EMBED",
+      "collection": "Wikimedia Commons"
+    }
+  },
+  {
+    "id": "open-nosferatu",
+    "title": "Nosferatu",
+    "original_title": "Nosferatu",
+    "year": 1922,
+    "runtime": 61,
+    "genres": [
+      "Terror",
+      "Cinema mudo"
+    ],
+    "directors": [
+      "F. W. Murnau"
+    ],
+    "overview": "Um agente imobiliário encontra uma figura misteriosa em um castelo.",
+    "metadata_status": "matched",
+    "source": {
+      "type": "commons",
+      "media_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Nosferatu_le_vampire-Film_Murnau_1922.webm",
+      "authorized": true,
+      "license": "CC0",
+      "credit": "F. W. Murnau / Wikimedia Commons",
+      "rights_evidence": "https://commons.wikimedia.org/wiki/File:Nosferatu_le_vampire-Film_Murnau_1922.webm",
+      "status": "AUTHORIZED_EMBED",
+      "collection": "Wikimedia Commons"
+    }
+  },
+  {
+    "id": "open-caligari",
+    "title": "O Gabinete do Dr. Caligari",
+    "original_title": "Das Cabinet des Dr. Caligari",
+    "year": 1920,
+    "runtime": 75,
+    "genres": [
+      "Terror",
+      "Mistério",
+      "Cinema mudo"
+    ],
+    "directors": [
+      "Robert Wiene"
+    ],
+    "overview": "Um sonâmbulo e um misterioso médico estão envolvidos em uma série de crimes.",
+    "metadata_status": "matched",
+    "source": {
+      "type": "commons",
+      "media_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/The_Cabinet_of_Dr._Caligari_(1920).webm",
+      "authorized": true,
+      "license": "Domínio público",
+      "credit": "Robert Wiene / Wikimedia Commons",
+      "rights_evidence": "https://commons.wikimedia.org/wiki/File:The_Cabinet_of_Dr._Caligari_(1920).webm",
+      "status": "AUTHORIZED_EMBED",
+      "collection": "Wikimedia Commons"
+    }
+  },
+  {
+    "id": "open-elephants",
+    "title": "Elephants Dream",
+    "original_title": "Elephants Dream",
+    "year": 2006,
+    "runtime": 11,
+    "genres": [
+      "Animação",
+      "Ficção científica"
+    ],
+    "directors": [
+      "Bassam Kurdali"
+    ],
+    "overview": "Dois personagens exploram uma máquina surreal.",
+    "metadata_status": "matched",
+    "source": {
+      "type": "commons",
+      "media_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Elephants_Dream_(2006).webm",
+      "authorized": true,
+      "license": "CC BY 2.5",
+      "credit": "Blender Foundation / Bassam Kurdali",
+      "rights_evidence": "https://commons.wikimedia.org/wiki/File:Elephants_Dream_(2006).webm",
+      "status": "AUTHORIZED_EMBED",
+      "collection": "Blender Foundation"
+    }
+  },
+  {
+    "id": "open-spring",
+    "title": "Spring",
+    "original_title": "Spring",
+    "year": 2019,
+    "runtime": 8,
+    "genres": [
+      "Animação",
+      "Fantasia"
+    ],
+    "directors": [
+      "Andy Goralczyk"
+    ],
+    "overview": "Uma jovem pastora e seu cão participam de uma transformação da natureza.",
+    "metadata_status": "matched",
+    "source": {
+      "type": "commons",
+      "media_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Spring_-_Blender_Open_Movie.webm",
+      "authorized": true,
+      "license": "CC BY 4.0",
+      "credit": "Blender Foundation / Andy Goralczyk",
+      "rights_evidence": "https://commons.wikimedia.org/wiki/File:Spring_-_Blender_Open_Movie.webm",
+      "status": "AUTHORIZED_EMBED",
+      "collection": "Blender Foundation"
+    }
+  },
+  {
+    "id": "open-cosmos",
+    "title": "Cosmos Laundromat: First Cycle",
+    "original_title": "Cosmos Laundromat",
+    "year": 2015,
+    "runtime": 12,
+    "genres": [
+      "Animação",
+      "Fantasia"
+    ],
+    "directors": [
+      "Mathieu Auvray"
+    ],
+    "overview": "Uma ovelha encontra uma oportunidade inesperada de mudar sua existência.",
+    "metadata_status": "matched",
+    "source": {
+      "type": "commons",
+      "media_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Cosmos_Laundromat_-_First_Cycle_-_Official_Blender_Foundation_release.webm",
+      "authorized": true,
+      "license": "CC BY-SA 3.0",
+      "credit": "Blender Foundation / Mathieu Auvray",
+      "rights_evidence": "https://commons.wikimedia.org/wiki/File:Cosmos_Laundromat_-_First_Cycle_-_Official_Blender_Foundation_release.webm",
+      "status": "AUTHORIZED_EMBED",
+      "collection": "Blender Foundation"
+    }
+  }
+]

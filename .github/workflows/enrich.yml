@@ -1,52 +1,32 @@
-name: Enrich movie catalog
+name: Expand open film catalog
 on:
   workflow_dispatch:
   push:
     branches: [main]
     paths:
+      - 'pipeline/open_catalog.py'
+      - 'pipeline/open-seed.json'
       - '.github/workflows/enrich.yml'
-      - 'pipeline/expand.py'
 permissions:
   contents: write
 concurrency:
-  group: catalog-enrichment
+  group: open-catalog
   cancel-in-progress: false
 jobs:
-  enrich:
+  open:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Resolve imported titles
-        env:
-          TMDB_READ_TOKEN: ${{ secrets.TMDB_READ_TOKEN }}
-        run: python pipeline/enrich.py --limit 2500 --workers 8
-      - name: Expand and enrich
-        env:
-          TMDB_READ_TOKEN: ${{ secrets.TMDB_READ_TOKEN }}
-        run: |
-          python pipeline/deduplicate.py
-          python pipeline/expand.py --target 2500
-          python pipeline/enrich.py --limit 2500 --workers 8
-          python pipeline/deduplicate.py
-      - name: Check authorized sources
-        env:
-          GOOGLE_DRIVE_API_KEY: ${{ secrets.GOOGLE_DRIVE_API_KEY }}
-        run: python pipeline/check_sources.py
-      - name: Save catalog for review
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: enriched-catalog
-          path: site/data/catalog.json
-      - name: Publish catalog data
-        run: |
+      - run: python pipeline/open_catalog.py
+      - run: python -m unittest discover -s tests
+      - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add site/data/catalog.json
+          git add site/data/catalog.json site/data/playable.json
           if git diff --cached --quiet; then exit 0; fi
-          git commit -m "data: enrich and expand movie catalog"
+          git commit -m "data: expand verified open film catalog"
           git push

@@ -75,11 +75,11 @@ def browser_smoke():
         driver.find_element(By.ID,'watch-here').click()
         wait.until(EC.presence_of_element_located((By.CSS_SELECTOR,'.watch-button')))
         driver.find_element(By.CSS_SELECTOR,'.watch-button').click()
-        frame=wait.until(EC.presence_of_element_located((By.CSS_SELECTOR,'dialog iframe.player-frame')))
+        frame=wait.until(EC.presence_of_element_located((By.CSS_SELECTOR,'dialog .player-frame')))
         result['approved_player_iframe']=bool(frame.get_attribute('src'))
         # A valid iframe is not proof of media playback.
         driver.find_element(By.ID,'close').click()
-        wait.until(EC.invisibility_of_element_located((By.CSS_SELECTOR,'dialog iframe')))
+        wait.until(EC.invisibility_of_element_located((By.CSS_SELECTOR,'dialog .player-frame')))
         result['player_removed_on_close']=True
         driver.get(base+'/local-preview.html')
         wait.until(EC.presence_of_element_located((By.CSS_SELECTOR,'#rows section')))

@@ -36,7 +36,7 @@ MANIFEST=Path(__file__).resolve().parents[1]/"site/data/playable.json"
 def build_manifest(entries,catalog,existing,validate=check):
     movies={m["id"]:m for m in catalog}
     # Preserve reviewed official embeds, but revalidate all approved Drive sources.
-    output=[m for m in existing if m.get("source",{}).get("type")=="youtube"]
+    output=[m for m in existing if m.get("source",{}).get("type")in ("youtube","commons")]
     report=[]
     for e in entries:
         mid=e.get("movie_id")
