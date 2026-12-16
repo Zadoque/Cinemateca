@@ -1,11 +1,11 @@
 {
-  "before": 153,
+  "before": 173,
   "curated_candidates": 16,
   "api": "AVAILABLE",
   "official_page_discovered": 22,
   "filmelier_queue": {
-    "total": 8,
-    "completed": 8,
+    "total": 10,
+    "completed": 10,
     "bad": [],
     "deferred": [],
     "requeues": 0
@@ -14,56 +14,58 @@
     "Adrenalina Pura TV": {
       "group": "Brasil e português",
       "discovery_url": "https://www.xtor.com.br/",
-      "attempts": 1,
+      "attempts": 2,
       "status": "RIGHTS_OR_IDENTITY_REVIEW"
     },
     "Noite de Filmes": {
       "group": "Brasil e português",
       "discovery_url": "https://www.xtor.com.br/",
-      "attempts": 1,
+      "attempts": 2,
       "status": "RIGHTS_OR_IDENTITY_REVIEW"
     },
     "Sato Company": {
       "group": "Brasil e português",
       "discovery_url": "https://www.xtor.com.br/",
-      "attempts": 1,
+      "attempts": 2,
       "channel_id": "UCTOaq4HfNMstuJfZxHszxgw",
       "status": "APPROVED_CHANNEL_SIGNAL"
     },
     "Film&Clips": {
       "group": "Brasil e português",
       "discovery_url": "https://www.xtor.com.br/",
-      "attempts": 1,
+      "attempts": 2,
       "status": "RIGHTS_OR_IDENTITY_REVIEW"
     },
     "Canal Brasil": {
       "group": "Brasil e português",
       "discovery_url": "https://popcinenow.com/filmes-completos-gratis-youtube/",
       "attempts": 1,
-      "status": "RIGHTS_OR_IDENTITY_REVIEW"
+      "status": "API_ERROR"
     },
     "Cine Clássico": {
       "group": "Brasil e português",
       "discovery_url": "https://www.youtube.com/channel/UC6fND6pMH0l4y6jRDFwfrOA",
-      "attempts": 1,
+      "attempts": 2,
       "status": "RIGHTS_OR_IDENTITY_REVIEW"
     },
     "V Movies": {
       "group": "Distribuição internacional",
       "discovery_url": "https://cinetimes.org/sources/",
-      "attempts": 1,
+      "attempts": 2,
       "channel_id": "UCPPPrnT5080hPMxK1N4QSjA",
       "status": "APPROVED_CHANNEL_SIGNAL"
     },
     "Cinma Cinmas": {
       "group": "Distribuição internacional",
       "discovery_url": "https://cinetimes.org/sources/",
-      "status": "API_ERROR"
+      "status": "NOT_RESOLVED",
+      "attempts": 1
     },
     "Grjngo - Pelculas Del Oeste": {
       "group": "Distribuição internacional",
       "discovery_url": "https://cinetimes.org/sources/",
-      "status": "API_ERROR"
+      "status": "NOT_RESOLVED",
+      "attempts": 1
     },
     "PizzaFlix": {
       "group": "Distribuição internacional",
@@ -74,7 +76,7 @@
     "Sci-Fi Central": {
       "group": "Distribuição internacional",
       "discovery_url": "https://cinetimes.org/sources/",
-      "attempts": 1,
+      "attempts": 2,
       "channel_id": "UCOpzwVUNsep7FpN5687XYEA",
       "status": "APPROVED_CHANNEL_SIGNAL"
     },
@@ -91,14 +93,14 @@
     "V Horror": {
       "group": "Distribuição internacional",
       "discovery_url": "https://cinetimes.org/sources/",
-      "attempts": 1,
+      "attempts": 2,
       "channel_id": "UChKvLAa0i8fe0ASFThnyGUw",
       "status": "APPROVED_CHANNEL_SIGNAL"
     },
     "Artflix - Movie Classics": {
       "group": "Distribuição internacional",
       "discovery_url": "https://cinetimes.org/sources/",
-      "attempts": 1,
+      "attempts": 2,
       "channel_id": "UCNcUc5v0Kt5afE_jcbbZUBQ",
       "status": "APPROVED_CHANNEL_SIGNAL"
     },
@@ -126,7 +128,8 @@
     "V Espaol - Peliculas Completas En Espaol Latino": {
       "group": "Distribuição internacional",
       "discovery_url": "https://cinetimes.org/sources/",
-      "status": "API_ERROR"
+      "status": "NOT_RESOLVED",
+      "attempts": 1
     },
     "Peliculas+ | Peliculas Completas En Espanol Latino": {
       "group": "Distribuição internacional",
@@ -177,7 +180,8 @@
     "RPLAY - Pelculas Completas En Espaol": {
       "group": "Distribuição internacional",
       "discovery_url": "https://cinetimes.org/sources/",
-      "status": "API_ERROR"
+      "status": "NOT_RESOLVED",
+      "attempts": 1
     },
     "Films 4 You": {
       "group": "Distribuição internacional",
@@ -187,7 +191,7 @@
     "Pelis para Ti": {
       "group": "Distribuição internacional",
       "discovery_url": "https://cinetimes.org/sources/",
-      "attempts": 1,
+      "attempts": 2,
       "channel_id": "UCJoN_7ShFUfuVh1OXXJcQgA",
       "status": "APPROVED_CHANNEL_SIGNAL"
     },
@@ -215,7 +219,8 @@
     "ONF": {
       "group": "Distribuição internacional",
       "discovery_url": "https://cinetimes.org/sources/",
-      "status": "API_ERROR"
+      "status": "RIGHTS_OR_IDENTITY_REVIEW",
+      "attempts": 1
     },
     "Artflix - Films Classiques": {
       "group": "Distribuição internacional",
@@ -230,14 +235,14 @@
     "Movie Central": {
       "group": "Distribuição internacional",
       "discovery_url": "https://www.youtube.com/channel/UCGBzBkV-MinlBvHBzZawfLQ",
-      "attempts": 1,
+      "attempts": 2,
       "channel_id": "UCGBzBkV-MinlBvHBzZawfLQ",
       "status": "APPROVED_CHANNEL_SIGNAL"
     },
     "V Sci-Fi": {
       "group": "Distribuição internacional",
       "discovery_url": "https://www.youtube.com/channel/UCwjchqe4hXdefYaDN2yHZgA",
-      "attempts": 1,
+      "attempts": 2,
       "channel_id": "UCwjchqe4hXdefYaDN2yHZgA",
       "status": "APPROVED_CHANNEL_SIGNAL"
     },
@@ -269,7 +274,8 @@
     "Troma Entertainment": {
       "group": "Distribuição internacional",
       "discovery_url": "https://youtubemovies.org/companies/",
-      "status": "API_ERROR"
+      "status": "RIGHTS_OR_IDENTITY_REVIEW",
+      "attempts": 1
     },
     "Gravitas Ventures": {
       "group": "Distribuição internacional",
@@ -290,52 +296,54 @@
     "Popcornflix": {
       "group": "Distribuição internacional",
       "discovery_url": "https://youtubemovies.org/companies/",
-      "status": "PENDING_QUOTA"
+      "status": "API_ERROR"
     },
     "National Film Board of Canada": {
       "group": "Distribuição internacional",
       "discovery_url": "https://youtubemovies.org/companies/",
-      "status": "PENDING_QUOTA"
+      "status": "API_ERROR"
     },
     "Full Moon Features": {
       "group": "Distribuição internacional",
       "discovery_url": "https://youtubemovies.org/companies/",
-      "status": "PENDING_QUOTA"
+      "status": "API_ERROR"
     },
     "Gravitas Adrenaline": {
       "group": "Distribuição internacional",
       "discovery_url": "https://youtubemovies.org/companies/",
-      "status": "PENDING_QUOTA"
+      "status": "NOT_RESOLVED",
+      "attempts": 1
     },
     "Gravitas Documentaries": {
       "group": "Distribuição internacional",
       "discovery_url": "https://youtubemovies.org/companies/",
-      "status": "PENDING_QUOTA"
+      "status": "API_ERROR"
     },
     "Gravitas Unexplained": {
       "group": "Distribuição internacional",
       "discovery_url": "https://youtubemovies.org/companies/",
-      "status": "PENDING_QUOTA"
+      "status": "API_ERROR"
     },
     "California Balloon Films": {
       "group": "Distribuição internacional",
       "discovery_url": "https://youtubemovies.org/companies/",
-      "status": "PENDING_QUOTA"
+      "status": "API_ERROR"
     },
     "Tromaville Theaters": {
       "group": "Distribuição internacional",
       "discovery_url": "https://youtubemovies.org/companies/",
-      "status": "PENDING_QUOTA"
+      "status": "RIGHTS_OR_IDENTITY_REVIEW",
+      "attempts": 1
     },
     "Patagonia": {
       "group": "Distribuição internacional",
       "discovery_url": "https://youtubemovies.org/companies/",
-      "status": "PENDING_QUOTA"
+      "status": "API_ERROR"
     },
     "Black Mandala Films": {
       "group": "Distribuição internacional",
       "discovery_url": "https://youtubemovies.org/companies/",
-      "status": "PENDING_QUOTA"
+      "status": "API_ERROR"
     },
     "Cinemavault": {
       "group": "Distribuição internacional",
@@ -390,14 +398,14 @@
     "The Midnight Screening": {
       "group": "Distribuição internacional",
       "discovery_url": "https://www.xtor.com.br/",
-      "attempts": 1,
+      "attempts": 2,
       "channel_id": "UC6A_LC-A5NVJ2vw9A0OjCug",
       "status": "APPROVED_CHANNEL_SIGNAL"
     },
     "Shemaroo Movies": {
       "group": "Índia",
       "discovery_url": "https://indianmoviehour.com/about/",
-      "attempts": 1,
+      "attempts": 2,
       "status": "RIGHTS_OR_IDENTITY_REVIEW"
     },
     "Ultra Movie Parlour": {
@@ -408,7 +416,7 @@
     "Goldmines": {
       "group": "Índia",
       "discovery_url": "https://indianmoviehour.com/about/",
-      "attempts": 1,
+      "attempts": 2,
       "status": "RIGHTS_OR_IDENTITY_REVIEW"
     },
     "NH Studioz": {
@@ -469,13 +477,13 @@
     "Pen Movies": {
       "group": "Índia",
       "discovery_url": "https://indianmoviehour.com/about/",
-      "attempts": 1,
+      "attempts": 2,
       "status": "RIGHTS_OR_IDENTITY_REVIEW"
     },
     "Rajshri": {
       "group": "Índia",
       "discovery_url": "https://indianmoviehour.com/about/",
-      "attempts": 1,
+      "attempts": 2,
       "status": "RIGHTS_OR_IDENTITY_REVIEW"
     },
     "Venus Movies": {
@@ -751,12 +759,27 @@
   },
   "candidate_sources": 141,
   "candidate_sources_approved": 9,
-  "curated_validated": 146,
+  "curated_validated": 172,
   "rejected_candidates": [
     {
       "id": "l-M1cW4R3mk",
       "title": "Viajantes Destemidos",
       "reason": "UNAVAILABLE_OR_REGION_OR_CHANNEL_OR_DURATION"
+    },
+    {
+      "id": "h7WY9a9WLvE",
+      "title": "Adeus, Idiotas",
+      "reason": "NO_DOCUMENTED_PT_ES"
+    },
+    {
+      "id": "Q3hBLv-HLEc",
+      "title": "Stalker",
+      "reason": "NO_DOCUMENTED_PT_ES"
+    },
+    {
+      "id": "NTWA_7-ld_U",
+      "title": "Moscou Não Acredita em Lágrimas",
+      "reason": "NO_DOCUMENTED_PT_ES"
     },
     {
       "id": "kZ53x1pQIjQ",
@@ -774,9 +797,124 @@
       "reason": "UNAVAILABLE_OR_REGION_OR_CHANNEL_OR_DURATION"
     },
     {
-      "id": "5WyX5fwmutc",
-      "title": "O Defensor: A História de Bert Trautmann",
-      "reason": "UNAVAILABLE_OR_REGION_OR_CHANNEL_OR_DURATION"
+      "id": "Uoo-g4orCgU",
+      "title": "Portaria 243",
+      "reason": "NO_DOCUMENTED_PT_ES"
+    },
+    {
+      "id": "PDVu2iBcHjI",
+      "title": "10 Coisas Que Deveríamos Fazer Antes de Nos Separar",
+      "reason": "NO_DOCUMENTED_PT_ES"
+    },
+    {
+      "id": "S1FwT-9eSS4",
+      "title": "438 Dias",
+      "reason": "NO_DOCUMENTED_PT_ES"
+    },
+    {
+      "id": "MPyx_DvMyDA",
+      "title": "A Felicidade é de Matar",
+      "reason": "NO_DOCUMENTED_PT_ES"
+    },
+    {
+      "id": "3vGXCPGJKC4",
+      "title": "A Menina e o Leão",
+      "reason": "NO_DOCUMENTED_PT_ES"
+    },
+    {
+      "id": "UTzv393MPU8",
+      "title": "Alex Rider Contra o Tempo",
+      "reason": "NO_DOCUMENTED_PT_ES"
+    },
+    {
+      "id": "YSM3HtL-6pQ",
+      "title": "Com Amor, Van Gogh",
+      "reason": "NO_DOCUMENTED_PT_ES"
+    },
+    {
+      "id": "Wquonkd9l_I",
+      "title": "Conspiração e Poder",
+      "reason": "NO_DOCUMENTED_PT_ES"
+    },
+    {
+      "id": "F8_eY0WcR-8",
+      "title": "Donnie Darko",
+      "reason": "NO_DOCUMENTED_PT_ES"
+    },
+    {
+      "id": "Ua6sC5xq12Y",
+      "title": "Gakudori: Batalha de Drift",
+      "reason": "NO_DOCUMENTED_PT_ES"
+    },
+    {
+      "id": "aKLDlPd0ngY",
+      "title": "Guerra Biológica",
+      "reason": "NO_DOCUMENTED_PT_ES"
+    },
+    {
+      "id": "EKrleE42bEk",
+      "title": "Instinto Materno",
+      "reason": "NO_DOCUMENTED_PT_ES"
+    },
+    {
+      "id": "tP6NuAxtSn4",
+      "title": "ma ma",
+      "reason": "NO_DOCUMENTED_PT_ES"
+    },
+    {
+      "id": "lheZHoQFubg",
+      "title": "Meu Nome é Sara",
+      "reason": "NO_DOCUMENTED_PT_ES"
+    },
+    {
+      "id": "EVsl4OK7CFE",
+      "title": "O Garoto-Formiga",
+      "reason": "NO_DOCUMENTED_PT_ES"
+    },
+    {
+      "id": "_Ph_flbBF1E",
+      "title": "O Garoto-Formiga 2: A Vingança da Fúria Vermelha",
+      "reason": "NO_DOCUMENTED_PT_ES"
+    },
+    {
+      "id": "HKQ6bRe3l1g",
+      "title": "O Garoto-Formiga 3",
+      "reason": "NO_DOCUMENTED_PT_ES"
+    },
+    {
+      "id": "4nAh2dSA2oQ",
+      "title": "O Menino e a Guerra",
+      "reason": "NO_DOCUMENTED_PT_ES"
+    },
+    {
+      "id": "cZbju2byG90",
+      "title": "O Sabor de uma Paixão",
+      "reason": "NO_DOCUMENTED_PT_ES"
+    },
+    {
+      "id": "k3ogf3_uYfU",
+      "title": "Porta para o Inferno",
+      "reason": "NO_DOCUMENTED_PT_ES"
+    },
+    {
+      "id": "WB0_v941hiA",
+      "title": "Sete Chaves e uma Mensagem",
+      "reason": "NO_DOCUMENTED_PT_ES"
+    },
+    {
+      "id": "oIpE5Ot5ks8",
+      "title": "Três Ladrões e um Bebê",
+      "reason": "NO_DOCUMENTED_PT_ES"
+    },
+    {
+      "id": "Fe2EIglEg7A",
+      "title": "Tuff Turf: O Rebelde",
+      "reason": "NO_DOCUMENTED_PT_ES"
+    },
+    {
+      "id": "Tda3aVXfDtE",
+      "title": "Um Conto de Fadas nas Montanhas: Entrando para a Realeza",
+      "reason": "NO_DOCUMENTED_PT_ES"
     },
     {
       "id": "Cw0kCsJVSk8",
@@ -784,13 +922,8 @@
       "reason": "UNAVAILABLE_OR_REGION_OR_CHANNEL_OR_DURATION"
     },
     {
-      "id": "zDrxe8t7QjQ",
-      "title": "Faça Um Desejo!",
-      "reason": "UNAVAILABLE_OR_REGION_OR_CHANNEL_OR_DURATION"
-    },
-    {
-      "id": "Qmsp_JlOGU8",
-      "title": "Esqueceram de Nós",
+      "id": "5WyX5fwmutc",
+      "title": "O Defensor: A História de Bert Trautmann",
       "reason": "UNAVAILABLE_OR_REGION_OR_CHANNEL_OR_DURATION"
     },
     {
@@ -799,14 +932,34 @@
       "reason": "UNAVAILABLE_OR_REGION_OR_CHANNEL_OR_DURATION"
     },
     {
-      "id": "oVeZH8ognsI",
-      "title": "Um Reencontro Inesperado",
+      "id": "zDrxe8t7QjQ",
+      "title": "Faça Um Desejo!",
       "reason": "UNAVAILABLE_OR_REGION_OR_CHANNEL_OR_DURATION"
     },
     {
       "id": "oXSMpPPCHLE",
       "title": "Efeito Flashback",
       "reason": "UNAVAILABLE_OR_REGION_OR_CHANNEL_OR_DURATION"
+    },
+    {
+      "id": "Qmsp_JlOGU8",
+      "title": "Esqueceram de Nós",
+      "reason": "UNAVAILABLE_OR_REGION_OR_CHANNEL_OR_DURATION"
+    },
+    {
+      "id": "oVeZH8ognsI",
+      "title": "Um Reencontro Inesperado",
+      "reason": "UNAVAILABLE_OR_REGION_OR_CHANNEL_OR_DURATION"
+    },
+    {
+      "id": "kCxKA60YZ_E",
+      "title": "Ficaremos Bem",
+      "reason": "NO_DOCUMENTED_PT_ES"
+    },
+    {
+      "id": "Tksn__fNp4o",
+      "title": "Segredos de Guerra",
+      "reason": "NO_DOCUMENTED_PT_ES"
     }
   ],
   "resolved_channels": [
@@ -829,11 +982,11 @@
   ],
   "pending_regional_validation": 0,
   "discovery_queue": {
-    "total": 1517,
-    "completed": 1517,
+    "total": 29,
+    "completed": 29,
     "bad": [],
     "deferred": [],
-    "requeues": 9,
+    "requeues": 0,
     "video_outcomes": {
       "nnePXc9oHsI": {
         "status": "NO_MATCH",
@@ -1027,7 +1180,7 @@
       },
       "oYjU0QWGBfI": {
         "status": "MATCHED",
-        "ts": 1797390797.4727268,
+        "ts": 1797391286.1826372,
         "title": "Corra ou Morra! | Ficção Científica | Filme Legendado Completo"
       },
       "ZZJaIY64M7A": {
@@ -1482,7 +1635,7 @@
       },
       "agYmSucjhgM": {
         "status": "MATCHED",
-        "ts": 1797390797.4727778,
+        "ts": 1797391286.1826382,
         "title": "Romance da Empregada | Comédia | Filme Brasileiro Completo"
       },
       "DDPk8-urbGg": {
@@ -1547,7 +1700,7 @@
       },
       "qVVk9k3DfgY": {
         "status": "MATCHED",
-        "ts": 1797390797.4727855,
+        "ts": 1797391286.1826353,
         "title": "Anton: Laços de Amizade - Filme Completo Dublado - Filme de Drama | Filmelier TV"
       },
       "CzptZB-xjws": {
@@ -1567,7 +1720,7 @@
       },
       "NVgEbFoY0e8": {
         "status": "MATCHED",
-        "ts": 1797390797.4727879,
+        "ts": 1797391286.1826384,
         "title": "Muita Calma Nessa Hora | Comédia | Filme Brasileiro Completo"
       },
       "hl_zT5xxB2A": {
@@ -1577,7 +1730,7 @@
       },
       "Q1e-QTb-rsg": {
         "status": "MATCHED",
-        "ts": 1797390797.4727888,
+        "ts": 1797391286.182638,
         "title": "Astro Kid - Filme Completo Dublado - Filme de Infantil | Filmelier TV"
       },
       "ikH7ywt4b0k": {
@@ -1697,7 +1850,7 @@
       },
       "waLZaJtNyAI": {
         "status": "MATCHED",
-        "ts": 1797390797.4728029,
+        "ts": 1797391286.1826386,
         "title": "Cabeça a Prêmio | Drama/Ação | Filme Brasileiro Completo"
       },
       "tcQaq8JfEYA": {
@@ -1797,7 +1950,7 @@
       },
       "x6yBv8COTH4": {
         "status": "MATCHED",
-        "ts": 1797390797.472811,
+        "ts": 1797391286.1826391,
         "title": "Ó Paí, Ó | Drama | Filme Completo Remasterizado"
       },
       "TtMoRSGfUKI": {
@@ -1812,7 +1965,7 @@
       },
       "Cz4r0nJ5-TY": {
         "status": "MATCHED",
-        "ts": 1797390797.4728131,
+        "ts": 1797391286.1826394,
         "title": "Sonhos Roubados | Drama | Filme Completo Remasterizado"
       },
       "Me1MaDvjvBc": {
@@ -1922,7 +2075,7 @@
       },
       "Bhc4FJsA9UQ": {
         "status": "MATCHED",
-        "ts": 1797390797.4728422,
+        "ts": 1797391286.1826396,
         "title": "Cabeça a Prêmio | Drama | Filme Brasileiro Completo"
       },
       "54q5rco1DyM": {
@@ -1977,7 +2130,7 @@
       },
       "JwSJnku2pqM": {
         "status": "MATCHED",
-        "ts": 1797390797.4728487,
+        "ts": 1797391286.18264,
         "title": "A Floresta Que Se Move | Suspense/Drama | Filme Brasileiro Completo"
       },
       "xG4bsqsEj-I": {
@@ -2007,7 +2160,7 @@
       },
       "BnZykHTFgnI": {
         "status": "MATCHED",
-        "ts": 1797390797.4728525,
+        "ts": 1797391286.1826403,
         "title": "Muita Calma Nessa Hora | Comédia | Filme Brasileiro Completo"
       },
       "34TnP4SmyBE": {
@@ -2027,7 +2180,7 @@
       },
       "GajQLeU_FMA": {
         "status": "MATCHED",
-        "ts": 1797390797.4728549,
+        "ts": 1797391286.1826403,
         "title": "S.O.S. Mulheres Ao Mar 2 | Comédia Romântica | Filme Brasileiro Completo"
       },
       "LLDgzoTxgNk": {
@@ -2062,7 +2215,7 @@
       },
       "ZwEtuIzGI08": {
         "status": "MATCHED",
-        "ts": 1797390797.4728591,
+        "ts": 1797391286.182643,
         "title": "Sai de Baixo | Comédia | Filme Brasileiro Completo"
       },
       "GUcL7T8C23w": {
@@ -2087,7 +2240,7 @@
       },
       "-yWNpw8vZAs": {
         "status": "MATCHED",
-        "ts": 1797390797.472862,
+        "ts": 1797391286.1826408,
         "title": "Federal | Ação | Filme Brasileiro Completo"
       },
       "hA7Juvlf-qM": {
@@ -2102,7 +2255,7 @@
       },
       "hSHI2pqeSW8": {
         "status": "MATCHED",
-        "ts": 1797390797.472864,
+        "ts": 1797391286.1826413,
         "title": "Romance da Empregada | Comédia Dramática | Filme Brasileiro Completo"
       },
       "6lnn5cMNjjU": {
@@ -2137,7 +2290,7 @@
       },
       "I5-uj9uRcm8": {
         "status": "MATCHED",
-        "ts": 1797390797.4728682,
+        "ts": 1797391286.182642,
         "title": "Sonhos Roubados | Drama | Filme Brasileiro Completo"
       },
       "e3dDvbjwI2Y": {
@@ -2172,7 +2325,7 @@
       },
       "c7RJmOXh7Jw": {
         "status": "MATCHED",
-        "ts": 1797390797.4728723,
+        "ts": 1797391286.1826365,
         "title": "As Primeiras Histórias de Amor | FILME DORAMA COMPLETO"
       },
       "jSzcRux0Tz8": {
@@ -2222,7 +2375,7 @@
       },
       "zZSRRr68ZIk": {
         "status": "MATCHED",
-        "ts": 1797390797.4728787,
+        "ts": 1797391286.1826425,
         "title": "Luzia Homem | Drama | Filme Brasileiro Completo"
       },
       "HIgAESJDkWM": {
@@ -2362,7 +2515,7 @@
       },
       "JUgzyiYPeuA": {
         "status": "MATCHED",
-        "ts": 1797390797.472893,
+        "ts": 1797391286.1826456,
         "title": "Aventuras de um Paraíba | Comédia | Filme Brasileiro Completo"
       },
       "GsYXiEFSUX4": {
@@ -2397,7 +2550,7 @@
       },
       "Txi5SOYgnkY": {
         "status": "MATCHED",
-        "ts": 1797390797.4728963,
+        "ts": 1797391286.1826427,
         "title": "O Diário de Tati | Comédia | Filme Brasileiro Completo"
       },
       "r2N_dQ6iYUo": {
@@ -2437,7 +2590,7 @@
       },
       "i7DA5c4umKA": {
         "status": "MATCHED",
-        "ts": 1797390797.4729002,
+        "ts": 1797391286.1826434,
         "title": "Ó Paí, Ó | Drama | Filme Brasileiro Completo"
       },
       "lB8ziHx90W8": {
@@ -2447,7 +2600,7 @@
       },
       "44sgYnTQhzE": {
         "status": "MATCHED",
-        "ts": 1797390797.472901,
+        "ts": 1797391286.1826432,
         "title": "Muita Calma Nessa Hora | Comédia | Filme Brasileiro Completo"
       },
       "1WX1qV3H9Fo": {
@@ -2527,7 +2680,7 @@
       },
       "YM6CnpDhfSM": {
         "status": "MATCHED",
-        "ts": 1797390797.4729111,
+        "ts": 1797391286.1826437,
         "title": "Prova de Coragem | Drama | Filme Brasileiro Completo"
       },
       "TXA7cRER5kE": {
@@ -2562,12 +2715,12 @@
       },
       "VRNYC-eqipU": {
         "status": "MATCHED",
-        "ts": 1797390797.4729173,
+        "ts": 1797391286.1826441,
         "title": "Federal | Ação | Filme Brasileiro Completo"
       },
       "QA1N2CEi9a8": {
         "status": "MATCHED",
-        "ts": 1797390797.4729178,
+        "ts": 1797391286.182644,
         "title": "Vendo ou Alugo | Comédia | Filme Brasileiro Completo"
       },
       "y7Gi5z0pJVA": {
@@ -2602,7 +2755,7 @@
       },
       "hLHBKC04T8c": {
         "status": "MATCHED",
-        "ts": 1797390797.4729216,
+        "ts": 1797391286.1826458,
         "title": "Entrando Numa Roubada | Comédia | Filme Brasileiro Completo"
       },
       "8mlMBT2WQSw": {
@@ -2652,7 +2805,7 @@
       },
       "gDZdYlVQaKs": {
         "status": "MATCHED",
-        "ts": 1797390797.472927,
+        "ts": 1797391286.1826448,
         "title": "A Floresta Que Se Move | Suspense/Drama | Filme Brasileiro Completo"
       },
       "88Hc-Uc9riQ": {
@@ -2697,7 +2850,7 @@
       },
       "nJhcTwL9qKU": {
         "status": "MATCHED",
-        "ts": 1797390797.4729319,
+        "ts": 1797391286.182645,
         "title": "Contos do Amanhã | Sci-Fi | Filme Brasileiro Completo"
       },
       "n04ZTCYR2oo": {
@@ -2732,7 +2885,7 @@
       },
       "61S751iQ1_s": {
         "status": "MATCHED",
-        "ts": 1797390797.4729352,
+        "ts": 1797391286.1826453,
         "title": "Embarque Imediato | Comédia | Filme Brasileiro Completo"
       },
       "7Uddd82SF8s": {
@@ -8420,31 +8573,42 @@
         "ts": 1797390797.473636,
         "title": "Macbeth | 1948 | Orson Welles | Historical Movie | Full Film"
       }
-    }
+    },
+    "scanned_by_channel": {
+      "Filmelier TV BR": 482,
+      "NetMovies": 384,
+      "O2 Play": 269,
+      "Europa Filmes": 483,
+      "Museu Mazzaropi": 1500,
+      "Mosfilm": 316,
+      "Korean Classic Film": 683,
+      "Sato Company": 300,
+      "Pelis para Ti": 219,
+      "V Movies": 300,
+      "Sci-Fi Central": 300,
+      "V Horror": 300,
+      "Artflix - Movie Classics": 300,
+      "Movie Central": 300,
+      "V Sci-Fi": 300,
+      "The Midnight Screening": 300
+    },
+    "scanned_uploads": 6736,
+    "language_excluded_before_tmdb": 1787
   },
-  "channel_imported": 384,
-  "catalog": 490,
+  "channel_imported": 29,
+  "catalog": 172,
   "by_source": {
-    "Artflix - Movie Classics": 1,
-    "Europa Filmes": 55,
-    "Filmelier TV BR": 76,
-    "Korean Classic Film": 1,
-    "Mosfilm": 6,
-    "Movie Central": 26,
-    "NetMovies": 3,
+    "Europa Filmes": 53,
+    "Filmelier TV BR": 53,
+    "NetMovies": 2,
     "O2 Play": 9,
     "Pelis para Ti": 53,
-    "Sato Company": 3,
-    "Sci-Fi Central": 33,
-    "The Midnight Screening": 69,
-    "V Horror": 74,
-    "V Movies": 74,
-    "Wikimedia Commons": 7
+    "Sato Company": 2
   },
   "playback_verified": 0,
   "language_counts": {
     "pt": {
-      "audio": 120,
+      "audio": 119,
       "subtitles_declared": 0
     },
     "es": {
@@ -8452,19 +8616,19 @@
       "subtitles_declared": 0
     }
   },
-  "language_unknown": 31,
+  "language_unknown": 0,
   "tmdb_discovery_requests": {
-    "network_attempts_this_process": 3358,
-    "network_attempts_run": 3358,
-    "cache_hits": 644,
+    "network_attempts_this_process": 4,
+    "network_attempts_run": 4,
+    "cache_hits": 77,
     "retryable_failures": 0,
-    "rate_per_second": 30,
+    "rate_per_second": 20.0,
     "budget": 8000,
     "max_rate_per_second": 30,
     "http_429": 0,
-    "peak_inflight": 16
+    "peak_inflight": 2
   },
   "blocked_br_excluded": 1,
-  "youtube_api_available_br": 483,
+  "youtube_api_available_br": 172,
   "youtube_region_unverified": 0
 }
