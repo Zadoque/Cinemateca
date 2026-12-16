@@ -1,15 +1,22 @@
 import { useIntroAnimation } from '../../hooks/use-intro-animation.ts'
+import IntroLogo from './IntroLogo.tsx'
 
 export default function IntroAnimation() {
-  const stage = useIntroAnimation()
-  if (stage === 'done') return null
-  const entered = stage !== 'initial'
+  const { active, ref } = useIntroAnimation()
+  if (!active) return null
   return (
-    <div aria-hidden="true" className={'pointer-events-none fixed inset-0 z-50 grid place-items-center bg-[#101217] motion-safe:transition-opacity motion-safe:duration-300 motion-safe:ease-out ' + (stage === 'leaving' ? 'opacity-0' : 'opacity-100')}>
-      <div className="flex flex-col items-center gap-5 px-6">
-        <img src="/logo.svg" alt="" width="96" height="96"
-          className={'h-24 w-24 motion-safe:transition-[scale,opacity] motion-safe:duration-500 motion-safe:ease-out sm:h-32 sm:w-32 ' + (entered ? 'scale-100 opacity-100' : 'scale-75 opacity-0')} />
-        <p className={'text-center text-4xl font-black tracking-tight text-[#edbd75] motion-safe:transition-[translate,opacity] motion-safe:delay-100 motion-safe:duration-500 motion-safe:ease-out sm:text-6xl ' + (entered ? 'translate-y-0 opacity-100' : 'translate-y-3 opacity-0')}>Cinemateca</p>
+    <div ref={ref} aria-hidden="true" className="pointer-events-none fixed inset-0 z-50 grid place-items-center overflow-hidden">
+      <div data-intro-background className="absolute inset-0 bg-[#101217]" />
+      <div className="relative flex flex-col items-center gap-5 px-3 sm:gap-6">
+        <IntroLogo />
+        <div data-intro-word className="relative inline-block origin-top-left whitespace-nowrap text-[clamp(1.8rem,10vw,3.75rem)] leading-none font-black tracking-tight text-[#edbd75] [perspective:700px]">
+          <span data-intro-letters className="absolute inset-0">
+            {Array.from('Cinemateca').map((letter,index) => (
+              <span key={index} data-intro-letter className="inline-block origin-bottom opacity-0 [text-shadow:0_2px_0_#94622b,0_5px_10px_#0008]">{letter}</span>
+            ))}
+          </span>
+          <span data-intro-final-word className="opacity-0">Cinemateca</span>
+        </div>
       </div>
     </div>
   )
