@@ -1,0 +1,26 @@
+// Only reviewed sources can be embedded. A provider listing is never a player.
+export function canPlay(m){
+ const s=m.source;
+ if(!s?.authorized||!s.rights_evidence||!s.license||!s.credit||!['AUTHORIZED_EMBED','AVAILABLE_METADATA_ONLY'].includes(s.status))return false;
+ return s.type==='youtube'?/^[A-Za-z0-9_-]{11}$/.test(s.video_id||''):s.type==='drive'&&s.status==='AVAILABLE_METADATA_ONLY'&&/^[A-Za-z0-9_-]+$/.test(s.drive_id||'');
+}
+const normalize=s=>String(s||'').normalize('NFD').replace(/\p{Diacritic}/gu,'').toLowerCase().trim();
+export function attachSources(movies,sources){
+ const all=movies.map(m=>({...m}));
+ for(const entry of sources){
+  if(!canPlay(entry))continue;
+  const index=all.findIndex(m=>m.id===entry.id||(m.year===entry.year&&[m.title,m.original_title].some(t=>normalize(t)===normalize(entry.original_title||entry.title))));
+  if(index>=0)all[index]={...all[index],source:entry.source};
+  else all.push({...entry,metadata_status:'source_documented',playback_status:'unverified'});
+ }
+ return all;
+}
+export function renderPlayer(box,m){
+ if(!canPlay(m))return;
+ const s=m.source,area=document.createElement('section');area.className='player-area';
+ const frame=document.createElement('iframe');frame.className='player-frame';frame.title='Reprodução de '+m.title;frame.allow='fullscreen; encrypted-media; picture-in-picture';frame.allowFullscreen=true;frame.referrerPolicy='strict-origin-when-cross-origin';
+ frame.src=s.type==='youtube'?'https://www.youtube-nocookie.com/embed/'+s.video_id:'https://drive.google.com/file/d/'+s.drive_id+'/preview';
+ const credit=document.createElement('p');credit.textContent=s.credit+' — '+s.license+'. Reprodução fornecida pela fonte externa; os créditos originais são preservados.';
+ const evidence=document.createElement('a');try{const u=new URL(s.rights_evidence);if(u.protocol==='https:'){evidence.href=u.href;evidence.target='_blank';evidence.rel='noopener noreferrer';evidence.textContent='Licença e origem';}}catch{}
+ area.append(frame,credit,evidence);box.append(area);
+}
