@@ -27,3 +27,7 @@ python3 pipeline/import_local_pdf.py /caminho/1000-filmes-google-drive_compress.
 ```
 
 Abra http://127.0.0.1:8765/local-preview.html. O JSON completo fica em `.local/cinemateca/data/catalogo_local.json` e o resumo sem URLs em `.local/cinemateca/data/local-summary.json`. A pasta `.local/` é ignorada pelo Git; o servidor só escuta localhost. O diagnóstico reutiliza a criação de iframe do player de produção, sem alterar os dados públicos. Opcionalmente, configure `GOOGLE_DRIVE_API_KEY` localmente e acrescente `--check` para consultas de metadados. Secrets do GitHub não ficam disponíveis no seu terminal. Não publique os arquivos de diagnóstico. O teste manual não confirma direitos autorais.
+
+## Diagnóstico automatizado (NixOS)
+
+`nix-shell` na raiz do clone instala Python com Selenium, Poppler, Chromium, ChromeDriver e Node. Configure a chave local e execute `python3 pipeline/test_local_catalog.py /caminho/arquivo.pdf`. Sem chave, `--offline` executa a auditoria estrutural e o teste do navegador. O relatório `.local/cinemateca/data/automated-report.json` não contém URLs nem chaves. `review-records.json` contém apenas números e motivos de revisão. A consulta é feita uma vez por ID distinto. O navegador verifica o player com fontes aprovadas, abertura/fechamento do modal e renderização dos mil registros locais. Não equivale a confirmar reprodução de cada filme. `--skip-browser` permite diagnóstico sem Chromium.
