@@ -37,11 +37,15 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 90
     env:
-      TMDB_RPS: '3'
-      TMDB_REQUEST_BUDGET: '2400'
+      TMDB_RPS: '20'
+      TMDB_MAX_RPS: '30'
+      TMDB_WORKERS: '16'
+      TMDB_REQUEST_BUDGET: '10000'
       TMDB_CACHE_PATH: .cache/tmdb.sqlite3
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -59,7 +63,7 @@ jobs:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           GOOGLE_DRIVE_API_KEY: ${{ secrets.GOOGLE_DRIVE_API_KEY }}
           TMDB_READ_TOKEN: ${{ secrets.TMDB_READ_TOKEN }}
-          TMDB_REQUEST_BUDGET: '1800'
+          TMDB_REQUEST_BUDGET: '8000'
         run: python pipeline/official_catalog.py
       - name: Restore TMDB covers and metadata
         env:

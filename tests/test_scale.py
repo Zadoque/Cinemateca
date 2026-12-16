@@ -76,3 +76,39 @@ class ScaleTests(unittest.TestCase):
             with self.assertRaises(BadResponse):c.get('search/movie','token',query='bad')
             self.assertEqual(len(calls),5)
             c.db.close()
+
+    def test_concurrent_io_without_serializing_network(self):
+        import threading
+        from concurrent.futures import ThreadPoolExecutor
+        barrier=threading.Barrier(2,timeout=3)
+        def transport(req,timeout):
+            barrier.wait()
+            return io.BytesIO(b'{"ok":true}')
+        with tempfile.TemporaryDirectory() as d:
+            c=TMDBClient(20,10,Path(d)/'cache.db',transport=transport,max_rate=30)
+            with ThreadPoolExecutor(max_workers=2) as pool:
+                results=list(pool.map(lambda x:c.get('search/movie','token',query=x),['a','b']))
+            self.assertEqual(results,[{'ok':True},{'ok':True}])
+            self.assertEqual(c.stats()['peak_inflight'],2)
+            c.db.close()
+    def test_adaptive_reduction_and_recovery(self):
+        now=[0.];calls=[]
+        def transport(req,timeout):
+            calls.append(req.full_url)
+            if len(calls)==1:raise HTTPError(req.full_url,429,'rate',{'Retry-After':'5'},io.BytesIO())
+            return io.BytesIO(b'{"ok":true}')
+        with tempfile.TemporaryDirectory() as d:
+            c=TMDBClient(20,10,Path(d)/'cache.db',clock=lambda:now[0],sleep=lambda x:now.__setitem__(0,now[0]+x),transport=transport,max_rate=30)
+            with self.assertRaises(RetryLater):c.get('search/movie','token',query='a')
+            self.assertEqual(c.rate,10)
+            with self.assertRaises(RetryLater):c.get('search/movie','token',query='b')
+            self.assertEqual(len(calls),1)
+            c.db.execute('UPDATE cooldown SET ready=0');c.db.commit();now[0]=11
+            c.get('search/movie','token',query='b')
+            self.assertEqual(c.rate,12)
+            c.db.close()
+    def test_parallel_queue_preserves_all_outcomes(self):
+        done,report=run_queue(range(30),lambda x:x*2,workers=4)
+        self.assertEqual(len(done),30)
+        self.assertEqual(dict(done),{i:i*2 for i in range(30)})
+        self.assertFalse(report['deferred'])
