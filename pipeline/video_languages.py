@@ -24,7 +24,7 @@ def video_languages(video):
         b=rf'\b(?:legendas?|legendado|subtitulos?|subtitulado|subtitles?|subbed|captions?)(?:\s+(?:em|en|in|a|al))?[\s:=-]+{p}\b|\b{p}\s+(?:subtitles?|captions?|legendas?|subtitulos?)\b'
         if re.search(a,text):audio.setdefault(lang,'UPLOADER_DECLARATION')
         # Common full-film title tags, e.g. "Película completa en español latino".
-        if re.search(rf'\b(?:pelicula(?:\\s+\\w+){0,3}\\s+completa|filme(?:\\s+\\w+){0,3}\\s+completo|full(?:\\s+\\w+){0,3}\\s+(?:movie|film))\s+(?:en|em|in)\s+{p}\b',title):audio.setdefault(lang,'UPLOADER_DECLARATION')
+        if re.search(rf'\b(?:pelicula(?:\s+\w+){{0,3}}\s+completa|filme(?:\s+\w+){{0,3}}\s+completo|full(?:\s+\w+){{0,3}}\s+(?:movie|film))(?:\s+(?:dublad[oa]|doblad[oa]|dubbed))?\s+(?:en|em|in)\s+{p}\b',title):audio.setdefault(lang,'UPLOADER_DECLARATION')
         if re.search(b,text):subs[lang]='UPLOADER_DECLARATION'
     return {'audio_languages':sorted(audio),'subtitle_languages':sorted(subs),'audio_language_evidence':audio,'subtitle_language_evidence':subs,'captions_available':{'true':True,'false':False}.get(str(c.get('caption','')).lower()),'language_status':'DOCUMENTED' if audio or subs else 'UNKNOWN'}
 
