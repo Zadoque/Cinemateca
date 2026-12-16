@@ -9439,5 +9439,212 @@
     ],
     "estimated_uploads": 293,
     "estimated_eligible_movies": 240
+  },
+  {
+    "name": "Mario Castro Cobos — Marsz Project",
+    "group": "Cinema latino-americano independente",
+    "country": "PE",
+    "channel_id": "UCh_P6oM9taiVLLQ_TxtFXlQ",
+    "handle": "@marszproject7155",
+    "discovery_url": "https://limagris.com/35-peliculas-en-7-anos-y-vienen-mas/",
+    "language_hint": "es",
+    "priority": 0,
+    "status": "CANDIDATE",
+    "scan_pages": 6,
+    "research_source": "web-2026-12-16-independent-film-audit",
+    "research_confidence": "HIGH",
+    "rights_evidence": {
+      "url": "https://limagris.com/35-peliculas-en-7-anos-y-vienen-mas/",
+      "type": "producer_or_institutional_identity",
+      "excerpt": "O próprio diretor publica sua filmografia e vincula o canal; outras publicações anunciam longas gratuitos."
+    },
+    "limitations": [
+      "Verificar duração, faixa de idioma, identidade atual e correspondência TMDB.",
+      "Não constitui aprovação para publicação; aplicar validações existentes de identidade, direitos, idioma, região, duração, ano e deduplicação."
+    ]
+  },
+  {
+    "name": "300 Films",
+    "group": "Cinema latino-americano independente",
+    "country": "AR",
+    "channel_id": "UCySrL0o0HTDkwNY01FFdJLw",
+    "handle": null,
+    "discovery_url": "https://www.youtube.com/channel/UCySrL0o0HTDkwNY01FFdJLw",
+    "language_hint": "es",
+    "priority": 1,
+    "status": "CANDIDATE",
+    "scan_pages": 6,
+    "research_source": "web-2026-12-16-independent-film-audit",
+    "research_confidence": "MEDIUM",
+    "rights_evidence": {
+      "url": "https://www.youtube.com/channel/UCySrL0o0HTDkwNY01FFdJLw",
+      "type": "producer_or_institutional_identity",
+      "excerpt": "Descrição identifica produtora de cinema e televisão e seus fundadores."
+    },
+    "limitations": [
+      "Confirmar identidade, declaração de direitos e filmes completos.",
+      "Não constitui aprovação para publicação; aplicar validações existentes de identidade, direitos, idioma, região, duração, ano e deduplicação."
+    ]
+  },
+  {
+    "name": "KAOS FILMS",
+    "group": "Cinema latino-americano independente",
+    "country": "AR",
+    "channel_id": "UCngO9O4tZaeOoPn51qYh-iw",
+    "handle": "@KAOSFILMS2025",
+    "discovery_url": "https://cafecito.app/kaosfilms/posts",
+    "language_hint": "es",
+    "priority": 0,
+    "status": "CANDIDATE",
+    "scan_pages": 6,
+    "research_source": "web-2026-12-16-independent-film-audit",
+    "research_confidence": "MEDIUM",
+    "rights_evidence": {
+      "url": "https://cafecito.app/kaosfilms/posts",
+      "type": "producer_or_institutional_identity",
+      "excerpt": "Publicações da produtora divulgam obras originais e documentários completos; perfil vincula o canal."
+    },
+    "limitations": [
+      "Playlists de terceiros não comprovam direitos; somente uploads próprios validados.",
+      "Não constitui aprovação para publicação; aplicar validações existentes de identidade, direitos, idioma, região, duração, ano e deduplicação."
+    ]
+  },
+  {
+    "name": "NIS UNIRIO",
+    "group": "Brasil e português",
+    "country": "BR",
+    "channel_id": null,
+    "handle": null,
+    "discovery_url": "https://www.unirio.br/proexc/nis",
+    "language_hint": "pt",
+    "priority": 2,
+    "status": "CANDIDATE",
+    "scan_pages": 6,
+    "research_source": "web-2026-12-16-independent-film-audit",
+    "research_confidence": "MEDIUM",
+    "rights_evidence": {
+      "url": "https://www.unirio.br/proexc/nis",
+      "type": "producer_or_institutional_identity",
+      "excerpt": "UNIRIO identifica o núcleo como produtor institucional e divulga seu canal NIS-UNIRIO no YouTube."
+    },
+    "limitations": [
+      "Nome do canal a resolver; muitos vídeos curtos e institucionais.",
+      "Não constitui aprovação para publicação; aplicar validações existentes de identidade, direitos, idioma, região, duração, ano e deduplicação."
+    ]
+  },
+  {
+    "name": "Aiuru Filmes",
+    "group": "Brasil e português",
+    "country": "BR",
+    "channel_id": null,
+    "handle": null,
+    "discovery_url": "https://aiurufilmes.blogspot.com/p/projetos.html",
+    "language_hint": "pt",
+    "priority": 2,
+    "status": "CANDIDATE",
+    "scan_pages": 6,
+    "research_source": "web-2026-12-16-independent-film-audit",
+    "research_confidence": "MEDIUM",
+    "rights_evidence": {
+      "url": "https://aiurufilmes.blogspot.com/p/projetos.html",
+      "type": "producer_or_institutional_identity",
+      "excerpt": "Site da produtora identifica autoria, sócios e obras, com links oficiais de reprodução."
+    },
+    "limitations": [
+      "Filme completo identificado tem 15 minutos; o longa de 72 minutos tem somente trailer nessa página. Não pressupor longas disponíveis.",
+      "Não constitui aprovação para publicação; aplicar validações existentes de identidade, direitos, idioma, região, duração, ano e deduplicação."
+    ]
+  },
+  {
+    "name": "Red Argentina de Documentalistas",
+    "group": "Cinema latino-americano independente",
+    "country": "AR",
+    "channel_id": null,
+    "handle": null,
+    "discovery_url": "https://radocumentalistas.com.ar/",
+    "language_hint": "es",
+    "priority": 2,
+    "status": "CANDIDATE",
+    "scan_pages": 6,
+    "research_source": "web-2026-12-16-independent-film-audit",
+    "research_confidence": "MEDIUM",
+    "rights_evidence": {
+      "url": "https://radocumentalistas.com.ar/",
+      "type": "producer_or_institutional_identity",
+      "excerpt": "Associação civil de documentaristas mantém catálogo próprio e lista realizadores."
+    },
+    "limitations": [
+      "Canal a resolver; liberações históricas de 2020 não valem como autorização atual.",
+      "Não constitui aprovação para publicação; aplicar validações existentes de identidade, direitos, idioma, região, duração, ano e deduplicação."
+    ]
+  },
+  {
+    "name": "Cine Ojo",
+    "group": "Cinema latino-americano independente",
+    "country": "AR",
+    "channel_id": null,
+    "handle": null,
+    "discovery_url": "https://www.cineojo.com.ar/",
+    "language_hint": "es",
+    "priority": 2,
+    "status": "CANDIDATE",
+    "scan_pages": 6,
+    "research_source": "web-2026-12-16-independent-film-audit",
+    "research_confidence": "MEDIUM",
+    "rights_evidence": {
+      "url": "https://www.cineojo.com.ar/",
+      "type": "producer_or_institutional_identity",
+      "excerpt": "Site oficial identifica produtora e distribuidora de cinema documental independente."
+    },
+    "limitations": [
+      "Canal e disponibilidade gratuita não confirmados.",
+      "Não constitui aprovação para publicação; aplicar validações existentes de identidade, direitos, idioma, região, duração, ano e deduplicação."
+    ]
+  },
+  {
+    "name": "Panza Films",
+    "group": "Cinema latino-americano independente",
+    "country": "AR",
+    "channel_id": null,
+    "handle": null,
+    "discovery_url": "https://www.panzafilms.com/",
+    "language_hint": "es",
+    "priority": 2,
+    "status": "CANDIDATE",
+    "scan_pages": 6,
+    "research_source": "web-2026-12-16-independent-film-audit",
+    "research_confidence": "MEDIUM",
+    "rights_evidence": {
+      "url": "https://www.panzafilms.com/",
+      "type": "producer_or_institutional_identity",
+      "excerpt": "Site oficial apresenta portfólio de cinema independente e documentários."
+    },
+    "limitations": [
+      "Canal e filmes integrais gratuitos não confirmados.",
+      "Não constitui aprovação para publicação; aplicar validações existentes de identidade, direitos, idioma, região, duração, ano e deduplicação."
+    ]
+  },
+  {
+    "name": "TalismanFilms",
+    "group": "Cinema latino-americano independente",
+    "country": "AR",
+    "channel_id": null,
+    "handle": null,
+    "discovery_url": "https://talismanfilms.com.ar/",
+    "language_hint": "es",
+    "priority": 2,
+    "status": "CANDIDATE",
+    "scan_pages": 6,
+    "research_source": "web-2026-12-16-independent-film-audit",
+    "research_confidence": "MEDIUM",
+    "rights_evidence": {
+      "url": "https://talismanfilms.com.ar/",
+      "type": "producer_or_institutional_identity",
+      "excerpt": "Site oficial identifica produtora de cinema independente argentina."
+    },
+    "limitations": [
+      "Canal e filmes integrais gratuitos não confirmados.",
+      "Não constitui aprovação para publicação; aplicar validações existentes de identidade, direitos, idioma, região, duração, ano e deduplicação."
+    ]
   }
 ]
