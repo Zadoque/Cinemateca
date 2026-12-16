@@ -1,4 +1,4 @@
-import {test} from 'node:test';import assert from 'node:assert/strict';import {filterMovies} from '../site/search.js';
+import {test} from 'node:test';import assert from 'node:assert/strict';import {filterMovies} from '../site/src/utils/movie-search.ts';
 const movies=[{title:'Ciência',genres:['Drama'],year:2014,runtime:100,rating:8,cast:['Ana Silva'],providers:{ads:['Canal']}},{title:'Outro',genres:['Drama'],year:1990}];
 test('normalizes accents and combines filters',()=>assert.equal(filterMovies(movies,{query:'ciencia ana',genre:'Drama',decade:'2010',rating:'8',runtime:'120',availability:'free'}).length,1));
 test('unknown runtime excluded',()=>assert.equal(filterMovies(movies,{runtime:'90'}).length,0));

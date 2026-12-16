@@ -26,7 +26,7 @@ export default function CatalogPage() {
     {...filters, query: deferredQuery}), [movies, favoritesOnly, favorites, filters, deferredQuery])
   const displayed = useMemo(() => results.slice(0,visible), [results,visible])
   const openMovie = useCallback((movie: Movie) => setSelected(movie), [])
-  const toggleFavorite = useCallback((id: string) => toggle(id), [toggle])
+  const toggleFavorite = toggle
   function changeFilter(key: keyof MovieFilters, value: string) {
     setFilters(previous => ({...previous,[key]:value})); setVisible(PAGE_SIZE)
   }

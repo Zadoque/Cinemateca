@@ -7,15 +7,15 @@ export function useMovieDialog(onClose: () => void) {
     const dialog = ref.current
     if (!dialog) return
     const previous = document.activeElement instanceof HTMLElement ? document.activeElement : null
-    const previousOverflow = document.body.style.overflow
-    document.body.style.overflow = 'hidden'
+    const alreadyLocked = document.body.classList.contains('overflow-hidden')
+    document.body.classList.add('overflow-hidden')
     dialog.showModal()
     const close = () => closeRef.current()
     dialog.addEventListener('close', close)
     return () => {
       dialog.removeEventListener('close', close)
       if (dialog.open) dialog.close()
-      document.body.style.overflow = previousOverflow
+      if (!alreadyLocked) document.body.classList.remove('overflow-hidden')
       previous?.focus()
     }
   }, [])
