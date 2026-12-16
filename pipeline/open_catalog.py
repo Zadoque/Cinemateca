@@ -4,6 +4,7 @@ No third-party Drive or unreviewed YouTube links are imported.
 """
 import html,json,re,time,urllib.parse,urllib.request,urllib.error
 from pathlib import Path
+from catalog_policy import MIN_RUNTIME_SECONDS, eligible_runtime
 ROOT=Path(__file__).resolve().parents[1]
 DATA=ROOT/'site/data'
 SEED=ROOT/'pipeline/open-seed.json'
@@ -74,20 +75,22 @@ def build(rows,lookup):
         license=approved_license(meta,m['year'])
         url=info.get('url','')
         if not license or not media_host(url) or not info.get('mime','').startswith('video/'):continue
-        try: actual=float(info.get('duration',0))/60
+        try: seconds=float(info.get('duration',0))
         except (ValueError,TypeError):continue
-        if actual<1:continue
+        if not (MIN_RUNTIME_SECONDS<=seconds<float('inf')):continue
+        actual=seconds/60
         expected=m['runtime']
         if expected and abs(actual-expected)>max(3,expected*.20):continue
         credit=clean(meta.get('Artist',{}).get('value','')) or '; '.join(m['directors'])
         if not credit:continue
-        m['runtime']=max(1,round(actual))
+        m['duration_seconds']=seconds
+        m['runtime']=round(actual)
         m['source']=dict(type='commons',media_url=url,authorized=True,license=license,credit=credit[:1000],rights_evidence='https://commons.wikimedia.org/wiki/File:'+urllib.parse.quote(filename.replace(' ','_')),status='AUTHORIZED_EMBED',collection='Wikimedia Commons')
         if media_host(info.get('thumburl','')):m['poster']=info['thumburl']
         results[qid]=m
     return list(results.values())
 def main():
-    seed=json.loads(SEED.read_text(encoding='utf-8'))
+    seed=[m for m in json.loads(SEED.read_text(encoding='utf-8')) if eligible_runtime(m)]
     rows=get('https://query.wikidata.org/sparql',{'query':QUERY,'format':'json'})['results']['bindings']
     names=sorted({urllib.parse.unquote(value(r,'video').rsplit('/',1)[-1]).replace('_',' ') for r in rows if value(r,'video')})
     lookup={}
@@ -104,6 +107,7 @@ def main():
         identity=(m['source']['rights_evidence'].casefold(),m['year'])
         if identity not in seen:
             result.append(m);seen.add(identity)
+    result=[m for m in result if eligible_runtime(m)]
     result.sort(key=lambda m:(m['title'].casefold(),m['year']))
     if len(result)<=len(seed):raise RuntimeError('No additional validated films; retaining published catalog.')
     for name in ('catalog.json','playable.json'):

@@ -7,6 +7,7 @@ import urllib.parse
 import urllib.error
 from pathlib import Path
 from enrich import CATALOG, save
+from catalog_policy import eligible_runtime, MIN_RUNTIME_SECONDS
 
 SOURCES=Path(__file__).resolve().parents[1]/"pipeline/authorized-sources.json"
 
@@ -29,6 +30,11 @@ def check(entry):
         return "NETWORK_ERROR"
     if data.get("trashed") or not data.get("mimeType","").startswith("video/"):
         return "INVALID_MEDIA"
+    try:
+        if int(data.get('videoMediaMetadata', {}).get('durationMillis', 0)) < MIN_RUNTIME_SECONDS * 1000:
+            return "DURATION_BELOW_MINIMUM_OR_UNKNOWN"
+    except (TypeError, ValueError):
+        return "DURATION_BELOW_MINIMUM_OR_UNKNOWN"
     return "AVAILABLE_METADATA_ONLY"
 
 MANIFEST=Path(__file__).resolve().parents[1]/"site/data/playable.json"
@@ -36,7 +42,7 @@ MANIFEST=Path(__file__).resolve().parents[1]/"site/data/playable.json"
 def build_manifest(entries,catalog,existing,validate=check):
     movies={m["id"]:m for m in catalog}
     # Preserve reviewed official embeds, but revalidate all approved Drive sources.
-    output=[m for m in existing if m.get("source",{}).get("type")in ("youtube","commons")]
+    output=[m for m in existing if eligible_runtime(m) and m.get("source",{}).get("type")in ("youtube","commons")]
     report=[]
     for e in entries:
         mid=e.get("movie_id")
@@ -44,6 +50,8 @@ def build_manifest(entries,catalog,existing,validate=check):
             status="UNKNOWN_MOVIE"
         elif not all(e.get(k) for k in ("authorized","rights_evidence","license","credit")):
             status="LICENSE_UNVERIFIED"
+        elif not eligible_runtime(movies[mid]):
+            status="DURATION_BELOW_MINIMUM_OR_UNKNOWN"
         else:
             status=validate(e)
         report.append({"movie_id":mid,"status":status})

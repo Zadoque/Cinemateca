@@ -3,6 +3,7 @@ from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'pipeline'))
 from open_catalog import approved_license,build
+from catalog_policy import eligible_runtime
 class OpenCatalogTest(unittest.TestCase):
     def test_every_public_record_has_source(self):
         a=json.loads((ROOT/'site/data/catalog.json').read_text())
@@ -11,6 +12,7 @@ class OpenCatalogTest(unittest.TestCase):
         self.assertEqual({m['id'] for m in a},{m['id'] for m in b})
         self.assertEqual(len(a),len({m['id'] for m in a}))
         for m in a:
+            self.assertTrue(eligible_runtime(m))
             self.assertTrue(m['source']['authorized'])
             self.assertTrue(m['source']['rights_evidence'])
             self.assertIn(m['source']['type'],('commons','youtube','drive'))
@@ -25,3 +27,14 @@ class OpenCatalogTest(unittest.TestCase):
         self.assertEqual(build([row],{'film.webm':info}),[])
         info['duration']=4800
         self.assertEqual(len(build([row],{'film.webm':info})),1)
+
+    def test_runtime_boundary(self):
+        for bad in ({},{'runtime':39},{'runtime':40,'duration_seconds':2399.999},{'runtime':float('nan')},{'runtime':True}):
+            self.assertFalse(eligible_runtime(bad))
+        self.assertTrue(eligible_runtime({'runtime':40,'duration_seconds':2400}))
+    def test_import_exact_minimum(self):
+        row={k:{'value':v} for k,v in {'film':'http://www.wikidata.org/entity/Q123','video':'https://commons.wikimedia.org/wiki/Special:FilePath/Film.webm','year':'1920','filmLabel':'Film','directorLabel':'Director'}.items()}
+        info={'mime':'video/webm','duration':2399.999,'url':'https://upload.wikimedia.org/wikipedia/commons/a/ab/Film.webm','extmetadata':{'LicenseShortName':{'value':'Public domain'}}}
+        self.assertEqual(build([row],{'film.webm':info}),[])
+        info['duration']=2400
+        self.assertEqual(build([row],{'film.webm':info})[0]['runtime'],40)

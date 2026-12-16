@@ -1,5 +1,7 @@
 {
   "mode": "open-only",
-  "seed": 12,
-  "legacy_catalog_removed": true
+  "minimum_runtime_minutes": 40,
+  "previous_count": 1607,
+  "catalog_count": 707,
+  "removed": 900
 }

@@ -9,3 +9,6 @@ test('filter internally playable titles',()=>assert.deepEqual(filterMovies([a,{t
 test('attach existing title without duplicate',()=>assert.equal(attachSources([{id:'x',title:'Open',year:2008}],[a]).length,1));
 
 test('Commons native video accepts only known media origins',()=>{assert.equal(commonsMedia('https://upload.wikimedia.org/wikipedia/commons/a/ab/Film.webm'),true);assert.equal(commonsMedia('https://commons.wikimedia.org/wiki/Special:Redirect/file/Film.webm'),true);assert.equal(commonsMedia('https://evil.example/Film.webm'),false);assert.equal(commonsMedia('https://commons.wikimedia.org/wiki/Film.webm'),false);});
+
+import {eligibleRuntime} from '../site/catalog-policy.js';
+test('minimum 40 minutes without rounding up',()=>{assert.equal(eligibleRuntime({runtime:39}),false);assert.equal(eligibleRuntime({runtime:40,duration_seconds:2399.999}),false);assert.equal(eligibleRuntime({runtime:40,duration_seconds:2400}),true);assert.equal(eligibleRuntime({}),false);});

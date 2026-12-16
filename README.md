@@ -1,6 +1,6 @@
 # Cinemateca — cinema aberto
 
-Catálogo de filmes completos com reprodução integrada. Apenas obras com fonte de reprodução identificada e licença aberta/domínio público ou disponibilização autorizada. O catálogo anterior baseado em títulos comerciais foi substituído. Nenhum vídeo é armazenado na Vercel.
+Catálogo de filmes completos com reprodução integrada e duração mínima de 40 minutos. Duração desconhecida é excluída; na importação do Commons, o mínimo é de 2.400 segundos reais, antes de arredondar. Apenas obras com fonte de reprodução identificada e licença aberta/domínio público ou disponibilização autorizada. O catálogo anterior baseado em títulos comerciais foi substituído. Nenhum vídeo é armazenado na Vercel.
 
 ## Local
 `python3 -m http.server 8080 --directory site`
