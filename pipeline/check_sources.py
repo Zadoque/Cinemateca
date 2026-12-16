@@ -31,6 +31,35 @@ def check(entry):
         return "INVALID_MEDIA"
     return "AVAILABLE_METADATA_ONLY"
 
+MANIFEST=Path(__file__).resolve().parents[1]/"site/data/playable.json"
+
+def build_manifest(entries,catalog,existing,validate=check):
+    movies={m["id"]:m for m in catalog}
+    # Preserve reviewed official embeds, but revalidate all approved Drive sources.
+    output=[m for m in existing if m.get("source",{}).get("type")=="youtube"]
+    report=[]
+    for e in entries:
+        mid=e.get("movie_id")
+        if mid not in movies:
+            status="UNKNOWN_MOVIE"
+        elif not all(e.get(k) for k in ("authorized","rights_evidence","license","credit")):
+            status="LICENSE_UNVERIFIED"
+        else:
+            status=validate(e)
+        report.append({"movie_id":mid,"status":status})
+        if status=="AVAILABLE_METADATA_ONLY":
+            m=movies[mid]
+            source={k:e[k] for k in ("drive_id","authorized","rights_evidence","license","credit")}
+            source.update(type="drive",status=status)
+            output.append({k:v for k,v in m.items() if k!="source"}|{"source":source})
+    return output,report
+
 if __name__=="__main__":
     entries=json.loads(SOURCES.read_text(encoding="utf-8"))
-    print(json.dumps([{"movie_id":e.get("movie_id"),"status":check(e)} for e in entries],ensure_ascii=False))
+    catalog=json.loads(CATALOG.read_text(encoding="utf-8"))
+    manifest=json.loads(MANIFEST.read_text(encoding="utf-8"))
+    output,report=build_manifest(entries,catalog,manifest)
+    tmp=MANIFEST.with_suffix(".tmp")
+    tmp.write_text(json.dumps(output,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+    tmp.replace(MANIFEST)
+    print(json.dumps(report,ensure_ascii=False))
