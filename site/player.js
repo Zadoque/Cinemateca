@@ -1,3 +1,4 @@
+import {appendBrowserHelp} from './browser-help.js';
 // Only reviewed sources can be embedded. A provider listing is never a player.
 export function canPlay(m){
  const s=m.source;
@@ -42,4 +43,5 @@ export function renderPlayer(box,m){
   const note=document.createElement('p');note.append(original);area.append(note);
  }
  box.append(area);
+ if(s.type==='youtube')void appendBrowserHelp(area);
 }
