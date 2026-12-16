@@ -15,6 +15,9 @@ on:
     paths:
       - 'pipeline/open_catalog.py'
       - 'pipeline/alternative_catalog.py'
+      - 'pipeline/alternative_http.py'
+      - 'pipeline/alternative_discovery.py'
+      - 'pipeline/alternative-prior-candidates.json'
       - 'pipeline/alternative-source-candidates.json'
       - 'pipeline/alternative-film-reviews.json'
       - 'tests/test_alternative_catalog.py'
@@ -66,6 +69,11 @@ jobs:
           path: .cache/tmdb.sqlite3
           key: tmdb-v1-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: tmdb-v1-
+      - uses: actions/cache@v4
+        with:
+          path: .cache/alternative.sqlite3
+          key: alternative-v2-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: alternative-v2-
       - run: pip install beautifulsoup4
       - if: ${{ inputs.refresh_commons == true }}
         run: python pipeline/open_catalog.py
@@ -84,6 +92,10 @@ jobs:
         run: python pipeline/drive_catalog.py
       - name: Discover alternative sources and validate reviewed films
         if: ${{ inputs.metadata_only != true }}
+        env:
+          VIMEO_ACCESS_TOKEN: ${{ secrets.VIMEO_ACCESS_TOKEN }}
+          ALT_CACHE_PATH: .cache/alternative.sqlite3
+          ALT_METADATA_BUDGET: '240'
         run: python pipeline/alternative_catalog.py
       - uses: actions/upload-artifact@v4
         if: ${{ inputs.metadata_only != true }}

@@ -902,6 +902,30 @@
       "note": "O fim do sem fim — longa documental publicado pelo codiretor e produtor executivo; verificar se a versão é integral.",
       "status": "REPRODUCTION_CANDIDATE",
       "priority": 0
+    },
+    {
+      "id": "ALT-099",
+      "name": "Internet Archive — Community Video",
+      "url": "https://archive.org/details/opensource_movies",
+      "country": "GLOBAL",
+      "language_hint": "unknown",
+      "mode": "collection",
+      "evidence": "https://archive.org/details/opensource_movies",
+      "note": "Collection discovery only; uploader claims do not establish rights. PT/ES and title-specific independent evidence required.",
+      "status": "REPRODUCTION_CANDIDATE",
+      "priority": 2
+    },
+    {
+      "id": "ALT-100",
+      "name": "Internet Archive — Feature Films",
+      "url": "https://archive.org/details/feature_films",
+      "country": "GLOBAL",
+      "language_hint": "unknown",
+      "mode": "collection",
+      "evidence": "https://archive.org/details/feature_films",
+      "note": "Collection discovery only; uploader claims do not establish rights. PT/ES and title-specific independent evidence required.",
+      "status": "REPRODUCTION_CANDIDATE",
+      "priority": 2
     }
   ]
 }

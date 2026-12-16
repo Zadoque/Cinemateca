@@ -1,0 +1,199 @@
+{
+  "origin": "Alternative source audit #49849395744; 21 identifiers from the uploaded report",
+  "candidates": [
+    {
+      "provider": "archive",
+      "id": "202069_El_Pueblo_Se_Levanta",
+      "source_ids": [
+        "ALT-048"
+      ],
+      "note": "Arquivo histórico: confirmar duração e direitos; nome espanhol não prova idioma da faixa.",
+      "documentary_status": "PENDING"
+    },
+    {
+      "provider": "archive",
+      "id": "202072_Break_and_Enter",
+      "source_ids": [
+        "ALT-048"
+      ],
+      "note": "Obra histórica: verificar duração, idioma e duplicata.",
+      "documentary_status": "PENDING"
+    },
+    {
+      "provider": "archive",
+      "id": "202221_Break_and_Enter",
+      "source_ids": [
+        "ALT-048"
+      ],
+      "note": "Possível duplicata de Break and Enter; verificar versão.",
+      "documentary_status": "PENDING"
+    },
+    {
+      "provider": "archive",
+      "id": "202230_Hanoi_Martes_13",
+      "source_ids": [
+        "ALT-048"
+      ],
+      "note": "Verificar duração e autorização desta cópia.",
+      "documentary_status": "PENDING"
+    },
+    {
+      "provider": "archive",
+      "id": "202255_The_El_Paso_Story",
+      "source_ids": [
+        "ALT-048"
+      ],
+      "note": "Verificar ano e duração; não presumir idioma espanhol.",
+      "documentary_status": "PENDING"
+    },
+    {
+      "provider": "archive",
+      "id": "205038_The_Farah_Strike",
+      "source_ids": [
+        "ALT-048"
+      ],
+      "note": "Verificar ano, duração e direitos.",
+      "documentary_status": "PENDING"
+    },
+    {
+      "provider": "archive",
+      "id": "207038_Nosotros_Venceremos",
+      "source_ids": [
+        "ALT-048"
+      ],
+      "note": "Verificar duração, licença e origem.",
+      "documentary_status": "PENDING"
+    },
+    {
+      "provider": "archive",
+      "id": "CulturaRadical",
+      "source_ids": [
+        "ALT-042"
+      ],
+      "note": "Festival documenta duração de 26min22s; abaixo do mínimo.",
+      "documentary_status": "BELOW_MINIMUM",
+      "evidence": "https://festival.creativecommons.uy/962-2/"
+    },
+    {
+      "provider": "archive",
+      "id": "Los_Siete_de_la_Raza",
+      "source_ids": [
+        "ALT-048"
+      ],
+      "note": "Verificar duração, direitos e idioma da versão.",
+      "documentary_status": "PENDING"
+    },
+    {
+      "provider": "archive",
+      "id": "TheInternetsOwnBoyTheStoryofAaronSwartzHD",
+      "source_ids": [
+        "ALT-046"
+      ],
+      "note": "Libreflix identifica longa de 2014 e 105 min; versão Archive e faixa PT ainda sem comprovação.",
+      "documentary_status": "PENDING",
+      "evidence": "https://libreflix.org/"
+    },
+    {
+      "provider": "vimeo",
+      "id": "102929772",
+      "source_ids": [
+        "ALT-097"
+      ],
+      "note": "Publicação atribuída a Caio Tozzi; duração e direitos pendentes.",
+      "documentary_status": "PENDING"
+    },
+    {
+      "provider": "vimeo",
+      "id": "169642027",
+      "source_ids": [
+        "ALT-098"
+      ],
+      "note": "Página original identifica longa brasileiro O fim do sem fim e créditos de realização; licença e faixa ainda pendentes.",
+      "documentary_status": "PENDING",
+      "evidence": "https://vimeo.com/169642027"
+    },
+    {
+      "provider": "vimeo",
+      "id": "307016655",
+      "source_ids": [
+        "ALT-042"
+      ],
+      "note": "Identificador encontrado no festival; identificar obra e licença.",
+      "documentary_status": "PENDING"
+    },
+    {
+      "provider": "vimeo",
+      "id": "312492158",
+      "source_ids": [
+        "ALT-042"
+      ],
+      "note": "Identificador encontrado no festival; identificar obra e licença.",
+      "documentary_status": "PENDING"
+    },
+    {
+      "provider": "vimeo",
+      "id": "315278530",
+      "source_ids": [
+        "ALT-042"
+      ],
+      "note": "Identificador encontrado no festival; identificar obra e licença.",
+      "documentary_status": "PENDING"
+    },
+    {
+      "provider": "vimeo",
+      "id": "325691289",
+      "source_ids": [
+        "ALT-096"
+      ],
+      "note": "Publicação Feliz7Play anuncia A última batalha, filme completo; autorização de embed e faixa a verificar.",
+      "documentary_status": "PENDING",
+      "evidence": "https://vimeo.com/325691289"
+    },
+    {
+      "provider": "vimeo",
+      "id": "365083913",
+      "source_ids": [
+        "ALT-043"
+      ],
+      "note": "Catálogo Pressenza divulga o vídeo; conferir título, duração e escopo da autorização.",
+      "documentary_status": "PENDING",
+      "evidence": "https://www.pressenza.com/es/catalogo-de-documentales/"
+    },
+    {
+      "provider": "vimeo",
+      "id": "399622455",
+      "source_ids": [
+        "ALT-017"
+      ],
+      "note": "Identificar duração, versão e licença da obra.",
+      "documentary_status": "PENDING"
+    },
+    {
+      "provider": "vimeo",
+      "id": "498786584",
+      "source_ids": [
+        "ALT-018"
+      ],
+      "note": "Identificar duração, versão e licença da obra.",
+      "documentary_status": "PENDING"
+    },
+    {
+      "provider": "vimeo",
+      "id": "61881416",
+      "source_ids": [
+        "ALT-094"
+      ],
+      "note": "Identificar duração, versão e licença da obra.",
+      "documentary_status": "PENDING"
+    },
+    {
+      "provider": "vimeo",
+      "id": "70249804",
+      "source_ids": [
+        "ALT-095"
+      ],
+      "note": "Identificar duração, versão e licença da obra.",
+      "documentary_status": "PENDING"
+    }
+  ]
+}

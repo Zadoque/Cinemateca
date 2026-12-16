@@ -5,6 +5,9 @@ on:
     branches: [main]
     paths:
       - 'pipeline/alternative_catalog.py'
+      - 'pipeline/alternative_http.py'
+      - 'pipeline/alternative_discovery.py'
+      - 'pipeline/alternative-prior-candidates.json'
       - 'pipeline/alternative-source-candidates.json'
       - 'pipeline/alternative-film-reviews.json'
       - '.github/workflows/alternative-audit.yml'
@@ -13,12 +16,21 @@ permissions:
 jobs:
   audit:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 35
+    env:
+      VIMEO_ACCESS_TOKEN: ${{ secrets.VIMEO_ACCESS_TOKEN }}
+      ALT_CACHE_PATH: .cache/alternative.sqlite3
+      ALT_METADATA_BUDGET: '240'
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - uses: actions/cache@v4
+        with:
+          path: .cache/alternative.sqlite3
+          key: alternative-v2-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: alternative-v2-
       - name: Scan alternatives (no publication)
         env:
           PYTHONPATH: pipeline
@@ -26,10 +38,10 @@ jobs:
           python - <<'PY'
           import json
           from pathlib import Path
-          from alternative_catalog import REGISTRY,SEEDS,run,write_json,DATA
-          films,report=run(json.loads(REGISTRY.read_text()),json.loads(SEEDS.read_text())['reviews'],json.loads((DATA/'catalog.json').read_text()))
+          from alternative_catalog import REGISTRY,SEEDS,PRIOR,run,write_json,DATA
+          films,report=run(json.loads(REGISTRY.read_text()),json.loads(SEEDS.read_text())['reviews'],json.loads((DATA/'catalog.json').read_text()),prior_candidates=json.loads(PRIOR.read_text())['candidates'])
           write_json(Path('alternative-audit-report.json'),report)
-          print(json.dumps({k:v for k,v in report.items() if k not in ('sources','review_candidates')},ensure_ascii=False,indent=2))
+          print(json.dumps({k:v for k,v in report.items() if k not in ('sources','review_candidates','technical_triage')},ensure_ascii=False,indent=2))
           PY
       - uses: actions/upload-artifact@v4
         with:
