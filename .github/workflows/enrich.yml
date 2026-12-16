@@ -14,6 +14,10 @@ on:
     branches: [main]
     paths:
       - 'pipeline/open_catalog.py'
+      - 'pipeline/alternative_catalog.py'
+      - 'pipeline/alternative-source-candidates.json'
+      - 'pipeline/alternative-film-reviews.json'
+      - 'tests/test_alternative_catalog.py'
       - 'pipeline/drive_catalog.py'
       - 'pipeline/drive-source-candidates.json'
       - 'pipeline/drive-reviews.json'
@@ -78,6 +82,14 @@ jobs:
         env:
           GOOGLE_DRIVE_API_KEY: ${{ secrets.GOOGLE_DRIVE_API_KEY }}
         run: python pipeline/drive_catalog.py
+      - name: Discover alternative sources and validate reviewed films
+        if: ${{ inputs.metadata_only != true }}
+        run: python pipeline/alternative_catalog.py
+      - uses: actions/upload-artifact@v4
+        if: ${{ inputs.metadata_only != true }}
+        with:
+          name: alternative-source-audit
+          path: alternative-audit-report.json
       - name: Restore TMDB covers and metadata
         env:
           TMDB_READ_TOKEN: ${{ secrets.TMDB_READ_TOKEN }}
@@ -88,6 +100,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add site/data/catalog.json site/data/playable.json site/data/official-report.json site/data/tmdb-report.json
           if [ -f site/data/drive-report.json ]; then git add site/data/drive-report.json; fi
+          if [ -f site/data/alternative-report.json ]; then git add site/data/alternative-report.json; fi
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "data: expand official film catalog"
           git pull --rebase origin main

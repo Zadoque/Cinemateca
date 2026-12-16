@@ -3,6 +3,8 @@ import { norm } from './normalize.ts'
 
 const VIDEO_ID = /^[A-Za-z0-9_-]{11}$/
 const DRIVE_ID = /^[A-Za-z0-9_-]+$/
+const VIMEO_ID = /^[0-9]{1,16}$/
+const ARCHIVE_ID = /^[A-Za-z0-9][A-Za-z0-9_.-]{0,99}$/
 export function commonsMedia(value?: string) {
   try {
     const url = new URL(value ?? '')
@@ -18,6 +20,8 @@ export function canPlay(movie: Movie) {
     || !['AUTHORIZED_EMBED', 'AVAILABLE_METADATA_ONLY'].includes(source.status ?? '')) return false
   if (source.type === 'commons') return commonsMedia(source.media_url)
   if (source.type === 'youtube') return VIDEO_ID.test(source.video_id ?? '')
+  if (source.type === 'vimeo') return source.status === 'AUTHORIZED_EMBED' && VIMEO_ID.test(source.vimeo_id ?? '')
+  if (source.type === 'archive') return source.status === 'AUTHORIZED_EMBED' && ARCHIVE_ID.test(source.archive_id ?? '')
   return source.type === 'drive' && source.status === 'AVAILABLE_METADATA_ONLY' && DRIVE_ID.test(source.drive_id ?? '')
 }
 export function embedUrl(source: MovieSource) {
@@ -25,6 +29,10 @@ export function embedUrl(source: MovieSource) {
     return 'https://www.youtube-nocookie.com/embed/' + source.video_id
   if (source.type === 'drive' && DRIVE_ID.test(source.drive_id ?? ''))
     return 'https://drive.google.com/file/d/' + source.drive_id + '/preview'
+  if (source.type === 'vimeo' && VIMEO_ID.test(source.vimeo_id ?? ''))
+    return 'https://player.vimeo.com/video/' + source.vimeo_id
+  if (source.type === 'archive' && ARCHIVE_ID.test(source.archive_id ?? ''))
+    return 'https://archive.org/embed/' + source.archive_id
   return null
 }
 const movieKey = (year: number | undefined, title: string | undefined) => String(year) + '|' + norm(title).trim()

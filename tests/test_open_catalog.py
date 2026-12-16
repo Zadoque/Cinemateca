@@ -15,7 +15,7 @@ class OpenCatalogTest(unittest.TestCase):
             self.assertTrue(eligible_public_movie(m))
             self.assertTrue(m['source']['authorized'])
             self.assertTrue(m['source']['rights_evidence'])
-            self.assertIn(m['source']['type'],('commons','youtube','drive'))
+            self.assertIn(m['source']['type'],('commons','youtube','drive','vimeo','archive'))
             self.assertFalse(m.get('source_records'))
     def test_licenses(self):
         self.assertIsNone(approved_license({'LicenseShortName':{'value':'Public domain'}},2000))

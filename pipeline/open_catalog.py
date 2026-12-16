@@ -99,7 +99,7 @@ def build(rows,lookup):
 def main():
     seed=[m for m in json.loads(SEED.read_text(encoding='utf-8')) if eligible_public_movie(m)]
     # Retain official-channel entries; Wikimedia refresh must not erase them.
-    seed += [m for m in json.loads((DATA/'catalog.json').read_text(encoding='utf-8')) if eligible_public_movie(m) and m.get('source',{}).get('type') in ('youtube','drive')]
+    seed += [m for m in json.loads((DATA/'catalog.json').read_text(encoding='utf-8')) if eligible_public_movie(m) and m.get('source',{}).get('type') in ('youtube','drive','vimeo','archive')]
     rows=get('https://query.wikidata.org/sparql',{'query':QUERY,'format':'json'})['results']['bindings']
     release_years={}
     for row in rows:

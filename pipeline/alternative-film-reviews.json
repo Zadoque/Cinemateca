@@ -1,0 +1,149 @@
+{
+  "reviews": [
+    {
+      "source_id": "ALT-013",
+      "provider": "vimeo",
+      "id": "161511483",
+      "title": "Freenet?",
+      "year": 2016,
+      "expected_seconds": 5640,
+      "creator": "Molotov Filmes",
+      "credit": "Pedro Ekman, Thomas Miguez; Molotov Filmes, Intervozes, Idec, NUPEF e ITS",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "rights_evidence": "https://vimeo.com/161511483",
+      "language_evidence": "https://vimeo.com/161511483",
+      "metadata_evidence": "https://festival.creativecommons.uy/freenet-2/",
+      "region_evidence": "https://www.nic.br/noticia/na-midia/internet-em-disputa-um-documentario-para-ver-compartilhar-e-lutar/",
+      "languages": {
+        "subtitle_languages": [
+          "pt"
+        ]
+      },
+      "rights_basis": "OPEN_LICENSE",
+      "region_basis": "WORLDWIDE_OPEN_RELEASE",
+      "status": "REVIEWED_DOCUMENTARY",
+      "note": "Producer declares CC BY 4.0 and explicitly identifies Portuguese subtitle version. Publication in Brazil corroborated. oEmbed still must verify owner, full duration and permitted iframe. Runtime sources differ slightly (90–94 min)."
+    },
+    {
+      "source_id": "ALT-014",
+      "provider": "vimeo",
+      "id": "41565761",
+      "title": "Sobre Viver",
+      "year": 2012,
+      "expected_seconds": 3060,
+      "creator": "Cláudia Alves",
+      "credit": "Cláudia Alves (realização e produção)",
+      "license": "Publicação oficial da realizadora; direitos reservados",
+      "rights_evidence": "https://vimeo.com/41565761",
+      "language_evidence": "https://vimeo.com/41565761",
+      "metadata_evidence": "https://vimeo.com/41565761",
+      "region_evidence": "https://vimeo.com/41565761",
+      "languages": {
+        "subtitle_languages": [
+          "pt"
+        ]
+      },
+      "rights_basis": "CREATOR_PUBLIC_RELEASE",
+      "region_basis": "PENDING",
+      "status": "PENDING",
+      "note": "Producer confirms 51 min, Portuguese subtitles and screenings in Brazil, but current online BR availability not independently established."
+    },
+    {
+      "source_id": "ALT-015",
+      "provider": "vimeo",
+      "id": "123222594",
+      "title": "A Lei da Água (Novo Código Florestal)",
+      "year": 2014,
+      "expected_seconds": 4500,
+      "creator": "CINEDELIA",
+      "credit": "Cinedelia, O2 Filmes; André D’Elia",
+      "license": "Publicação oficial da produtora; direitos reservados",
+      "rights_evidence": "https://vimeo.com/123222594",
+      "language_evidence": "https://www.fenope.com.br/documentario-lei-da-agua/",
+      "metadata_evidence": "https://www.fenope.com.br/documentario-lei-da-agua/",
+      "region_evidence": "https://www.fenope.com.br/documentario-lei-da-agua/",
+      "languages": {
+        "audio_languages": [
+          "pt"
+        ]
+      },
+      "rights_basis": "CREATOR_PUBLIC_RELEASE",
+      "region_basis": "PENDING",
+      "status": "PENDING",
+      "note": "Producer account and free PT release reported; original release year and present regional embed require confirmation."
+    },
+    {
+      "source_id": "ALT-016",
+      "provider": "vimeo",
+      "id": "521190965",
+      "title": "Vozerio",
+      "year": 2015,
+      "expected_seconds": 5400,
+      "creator": "Couro de Rato",
+      "credit": "Couro de Rato; Vladimir Seixas",
+      "license": "Publicação oficial da produtora; direitos reservados",
+      "rights_evidence": "https://vimeo.com/521190965",
+      "language_evidence": "https://memoriaaudiovisual.org/junho2013/vozerio/",
+      "metadata_evidence": "https://vimeo.com/521190965",
+      "region_evidence": "https://memoriaaudiovisual.org/junho2013/vozerio/",
+      "languages": {
+        "audio_languages": [
+          "pt"
+        ]
+      },
+      "rights_basis": "CREATOR_PUBLIC_RELEASE",
+      "region_basis": "PENDING",
+      "status": "PENDING",
+      "note": "Producer and full film metadata documented; region and permission pending."
+    },
+    {
+      "source_id": "ALT-044",
+      "provider": "archive",
+      "id": "CM19042011",
+      "title": "¡Copiad, malditos!",
+      "year": 2011,
+      "expected_seconds": 3506,
+      "credit": "Elegant Mob Films / TVE; Stéphane M. Grueso",
+      "license": "CC BY-NC 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/3.0/",
+      "rights_evidence": "https://copiadmalditos.blogspot.com/p/videos-el-documental.html",
+      "language_evidence": "https://www.rtve.es/play/videos/el-documental/copiad-copiad-malditos-codecmaster-web-169/1075737/",
+      "metadata_evidence": "https://www.rtve.es/play/videos/el-documental/copiad-copiad-malditos-codecmaster-web-169/1075737/",
+      "region_evidence": "https://copiadmalditos.blogspot.com/p/el-documental.html",
+      "languages": {
+        "audio_languages": [
+          "es"
+        ]
+      },
+      "rights_basis": "OPEN_LICENSE",
+      "region_basis": "WORLDWIDE_OPEN_RELEASE",
+      "status": "REVIEWED_DOCUMENTARY",
+      "note": "Co-producer explicitly says it uploaded the exact Archive item, RTVE confirms 58:26 and CC BY-NC. Noncommercial use only; API must verify license and single full video."
+    },
+    {
+      "source_id": "ALT-045",
+      "provider": "archive",
+      "id": "15MExcelenteRevulsivoImportanteV1.6ES",
+      "title": "15M: Excelente. Revulsivo. Importante",
+      "year": 2012,
+      "expected_seconds": 4424,
+      "credit": "Madrid.15M.cc; Stéphane M. Grueso, Patricia Horrillo e Pablo Soto",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "rights_evidence": "https://commons.wikimedia.org/wiki/File:15M-ExcelenteRevulsivoImportanteH264-bien-6000-v1.6.ogv",
+      "language_evidence": "https://commons.wikimedia.org/wiki/File:15M-ExcelenteRevulsivoImportanteH264-bien-6000-v1.6.ogv?uselang=es",
+      "metadata_evidence": "https://www.cultura.gob.es/en/actualidad/2012/10/20121031-cul-documentales.html",
+      "region_evidence": "https://hipermedula.org/2013/02/15m-excelente-revulsivo-importante-2/",
+      "languages": {
+        "audio_languages": [
+          "es"
+        ]
+      },
+      "rights_basis": "OPEN_LICENSE",
+      "region_basis": "WORLDWIDE_OPEN_RELEASE",
+      "status": "REVIEWED_DOCUMENTARY",
+      "note": "Exact Archive source listed on Commons with Spanish language and 73:44 runtime; independent release notice confirms free CC BY-SA distribution. Live metadata must corroborate."
+    }
+  ]
+}

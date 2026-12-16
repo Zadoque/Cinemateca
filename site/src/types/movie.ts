@@ -9,6 +9,8 @@ export interface MovieSource {
   type?: string
   video_id?: string
   drive_id?: string
+  vimeo_id?: string
+  archive_id?: string
   media_url?: string
   region_status?: string
   collection?: string

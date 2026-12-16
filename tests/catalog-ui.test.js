@@ -14,6 +14,10 @@ test('accent-insensitive search, language and runtime',()=>{
 test('provider origins validated',()=>{
   assert.equal(embedUrl({type:'youtube',video_id:'YE7VzlLtp-4'}),'https://www.youtube-nocookie.com/embed/YE7VzlLtp-4')
   assert.equal(embedUrl({type:'youtube',video_id:'evil.invalid'}),null)
+  assert.equal(embedUrl({type:'vimeo',vimeo_id:'161511483'}),'https://player.vimeo.com/video/161511483')
+  assert.equal(embedUrl({type:'archive',archive_id:'CM19042011'}),'https://archive.org/embed/CM19042011')
+  assert.equal(embedUrl({type:'vimeo',vimeo_id:'12/evil'}),null)
+  assert.equal(embedUrl({type:'archive',archive_id:'../evil'}),null)
   assert.equal(safePoster('https://evil.invalid/x.jpg'),null)
   assert.equal(safeHttps('javascript:alert(1)'),null)
 })
