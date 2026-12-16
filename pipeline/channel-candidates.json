@@ -43,22 +43,6 @@
     "status": "CANDIDATE"
   },
   {
-    "name": "Cine Clássico",
-    "group": "Brasil e português",
-    "discovery_url": "https://www.youtube.com/channel/UC6fND6pMH0l4y6jRDFwfrOA",
-    "channel_id": "UC6fND6pMH0l4y6jRDFwfrOA",
-    "handle": null,
-    "status": "CANDIDATE"
-  },
-  {
-    "name": "V Movies",
-    "group": "Distribuição internacional",
-    "discovery_url": "https://cinetimes.org/sources/",
-    "channel_id": "UCPPPrnT5080hPMxK1N4QSjA",
-    "handle": "@V_Movies",
-    "status": "CANDIDATE"
-  },
-  {
     "name": "Cinma Cinmas",
     "group": "Distribuição internacional",
     "discovery_url": "https://cinetimes.org/sources/",
@@ -83,14 +67,6 @@
     "status": "CANDIDATE"
   },
   {
-    "name": "Sci-Fi Central",
-    "group": "Distribuição internacional",
-    "discovery_url": "https://cinetimes.org/sources/",
-    "channel_id": null,
-    "handle": null,
-    "status": "CANDIDATE"
-  },
-  {
     "name": "Grjngo - Western Movies",
     "group": "Distribuição internacional",
     "discovery_url": "https://cinetimes.org/sources/",
@@ -100,22 +76,6 @@
   },
   {
     "name": "Boxoffice | Nouveauts & Films Complets",
-    "group": "Distribuição internacional",
-    "discovery_url": "https://cinetimes.org/sources/",
-    "channel_id": null,
-    "handle": null,
-    "status": "CANDIDATE"
-  },
-  {
-    "name": "V Horror",
-    "group": "Distribuição internacional",
-    "discovery_url": "https://cinetimes.org/sources/",
-    "channel_id": null,
-    "handle": null,
-    "status": "CANDIDATE"
-  },
-  {
-    "name": "Artflix - Movie Classics",
     "group": "Distribuição internacional",
     "discovery_url": "https://cinetimes.org/sources/",
     "channel_id": null,
@@ -202,17 +162,6 @@
     "channel_id": null,
     "handle": null,
     "status": "CANDIDATE"
-  },
-  {
-    "name": "Myt Espanol - Peliculas Completas En Espanol",
-    "group": "Distribuição internacional",
-    "discovery_url": "https://cinetimes.org/es/sources/",
-    "channel_id": null,
-    "handle": "@mytespanoltv",
-    "status": "CANDIDATE",
-    "language_hint": "es",
-    "priority": 0,
-    "scan_pages": 30
   },
   {
     "name": "TheArchiveMovies",
@@ -330,22 +279,6 @@
     "discovery_url": "https://cinetimes.org/sources/",
     "channel_id": null,
     "handle": null,
-    "status": "CANDIDATE"
-  },
-  {
-    "name": "Movie Central",
-    "group": "Distribuição internacional",
-    "discovery_url": "https://www.youtube.com/channel/UCGBzBkV-MinlBvHBzZawfLQ",
-    "channel_id": "UCGBzBkV-MinlBvHBzZawfLQ",
-    "handle": null,
-    "status": "CANDIDATE"
-  },
-  {
-    "name": "V Sci-Fi",
-    "group": "Distribuição internacional",
-    "discovery_url": "https://www.youtube.com/channel/UCwjchqe4hXdefYaDN2yHZgA",
-    "channel_id": "UCwjchqe4hXdefYaDN2yHZgA",
-    "handle": "@VSciFi",
     "status": "CANDIDATE"
   },
   {
@@ -578,14 +511,6 @@
     "discovery_url": "https://youtubemovies.org/companies/",
     "channel_id": null,
     "handle": null,
-    "status": "CANDIDATE"
-  },
-  {
-    "name": "The Midnight Screening",
-    "group": "Distribuição internacional",
-    "discovery_url": "https://www.xtor.com.br/",
-    "channel_id": null,
-    "handle": "@TheMidnightScreening",
     "status": "CANDIDATE"
   },
   {
@@ -1502,13 +1427,13 @@
   {
     "name": "FFF Português",
     "group": "Brasil e português",
-    "discovery_url": "https://socialdiscovery.app/pt/youtube/channel/fff-portugues",
-    "channel_id": null,
-    "handle": null,
+    "discovery_url": "https://www.greaterfool.tv/index.html",
+    "channel_id": "UCu1QQgFes835OBk8bQifwRg",
+    "handle": "@FFFPortugues",
     "language_hint": "pt",
-    "priority": 1,
+    "priority": 0,
     "status": "CANDIDATE",
-    "owner": null,
+    "owner": "Greater Fool Media",
     "estimated_uploads": null,
     "scan_pages": 30
   },
@@ -1614,18 +1539,6 @@
     "status": "CANDIDATE",
     "owner": null,
     "estimated_uploads": null,
-    "scan_pages": 30
-  },
-  {
-    "name": "MáKina Cultural",
-    "group": "Brasil e português",
-    "channel_id": "UC2H8u7uUPBTRPHTQOcdk38w",
-    "handle": null,
-    "discovery_url": "https://www.youtube.com/channel/UC2H8u7uUPBTRPHTQOcdk38w/about",
-    "language_hint": "pt",
-    "priority": 0,
-    "status": "CANDIDATE",
-    "owner": "MáKina Cultural Produções",
     "scan_pages": 30
   },
   {
@@ -1878,6 +1791,246 @@
     "priority": 1,
     "status": "CANDIDATE",
     "owner": null,
+    "scan_pages": 30
+  },
+  {
+    "name": "Filmes que Voam",
+    "group": "Brasil e português",
+    "channel_id": null,
+    "handle": null,
+    "discovery_url": "https://filmesquevoam.com.br/",
+    "language_hint": "pt",
+    "owner": "Filmes que Voam",
+    "priority": 1,
+    "status": "CANDIDATE",
+    "scan_pages": 30
+  },
+  {
+    "name": "Swen Films",
+    "group": "Brasil e português",
+    "channel_id": "UCoBSoU_ho6gYEsEdO72h1Zg",
+    "handle": "@SwenFilmes",
+    "discovery_url": "https://www.swenfilmes.com.br/",
+    "language_hint": "pt",
+    "owner": "SWEN",
+    "priority": 0,
+    "status": "CANDIDATE",
+    "scan_pages": 30
+  },
+  {
+    "name": "FFF | Películas",
+    "group": "Cinema em espanhol",
+    "channel_id": "UCcSJOBrq2QqYWvburfYirig",
+    "handle": "@FFFPelículas",
+    "discovery_url": "https://www.greaterfool.tv/index.html",
+    "language_hint": "es",
+    "owner": "Greater Fool Media",
+    "priority": 0,
+    "status": "CANDIDATE",
+    "scan_pages": 30
+  },
+  {
+    "name": "FFF Películas Plus",
+    "group": "Cinema em espanhol",
+    "channel_id": null,
+    "handle": "@fffpeliculasplus",
+    "discovery_url": "https://channeldb.com/es/c/%40fffpeliculasplus",
+    "language_hint": "es",
+    "owner": "Greater Fool Media",
+    "priority": 0,
+    "status": "CANDIDATE",
+    "scan_pages": 30
+  },
+  {
+    "name": "FFF En Familia | Películas de Valores y Esperanza",
+    "group": "Cinema em espanhol",
+    "channel_id": "UC0E_CrQIvm0CMuAM1xXB-1Q",
+    "handle": "@FFFEnFamilia",
+    "discovery_url": "https://www.youtube.com/channel/UC0E_CrQIvm0CMuAM1xXB-1Q/about",
+    "language_hint": "es",
+    "owner": "Greater Fool Media",
+    "priority": 0,
+    "status": "CANDIDATE",
+    "scan_pages": 30
+  },
+  {
+    "name": "FFF Vaqueros | Películas del Viejo Oeste",
+    "group": "Cinema em espanhol",
+    "channel_id": null,
+    "handle": null,
+    "discovery_url": "https://www.youtube.com/channel/UCu1QQgFes835OBk8bQifwRg",
+    "language_hint": "es",
+    "owner": "Greater Fool Media",
+    "priority": 1,
+    "status": "CANDIDATE",
+    "scan_pages": 30
+  },
+  {
+    "name": "Bigtime - Películas Gratis",
+    "group": "Cinema em espanhol",
+    "channel_id": "UCyX1EJhUlqNAEQeaOlZs1oQ",
+    "handle": "@BigtimePeliculasGratis",
+    "discovery_url": "https://www.bigtime-movies.com/",
+    "language_hint": "es",
+    "owner": "Amogo Networx",
+    "priority": 0,
+    "status": "CANDIDATE",
+    "scan_pages": 30
+  },
+  {
+    "name": "Bigtime - Películas Cristianas",
+    "group": "Cinema em espanhol",
+    "channel_id": null,
+    "handle": "@bigtimepeliculascristianas",
+    "discovery_url": "https://channeldb.com/es/c/%40bigtimepeliculascristianas/similar",
+    "language_hint": "es",
+    "owner": "Amogo Networx",
+    "priority": 0,
+    "status": "CANDIDATE",
+    "scan_pages": 30
+  },
+  {
+    "name": "Películas Cristianas",
+    "group": "Cinema em espanhol",
+    "channel_id": null,
+    "handle": "@peliculascristianas_",
+    "discovery_url": "https://canzionentertainment.com/",
+    "language_hint": "es",
+    "owner": "CanZion Entertainment",
+    "priority": 1,
+    "status": "CANDIDATE",
+    "scan_pages": 30
+  },
+  {
+    "name": "Películas Cristianas Infantiles",
+    "group": "Cinema em espanhol",
+    "channel_id": null,
+    "handle": "@peliculascristianasinfantiles_",
+    "discovery_url": "https://canzionentertainment.com/",
+    "language_hint": "es",
+    "owner": "CanZion Entertainment",
+    "priority": 1,
+    "status": "CANDIDATE",
+    "scan_pages": 30
+  },
+  {
+    "name": "Filmes Cristão",
+    "group": "Brasil e português",
+    "channel_id": null,
+    "handle": null,
+    "discovery_url": "https://canzionentertainment.com/",
+    "language_hint": "pt",
+    "owner": "CanZion Entertainment",
+    "priority": 1,
+    "status": "CANDIDATE",
+    "scan_pages": 30
+  },
+  {
+    "name": "Con Un Pack Distribución",
+    "group": "Cinema em espanhol",
+    "channel_id": null,
+    "handle": null,
+    "discovery_url": "https://www.cameraandlightmag.com/noticias/la-distribuidora-con-un-pack-celebra-su-decimo-aniversario-y-lanza-un-festival-online-en-su-canal-de-youtube/",
+    "language_hint": "es",
+    "owner": "Con Un Pack",
+    "priority": 1,
+    "status": "CANDIDATE",
+    "scan_pages": 30
+  },
+  {
+    "name": "TvM Filmes",
+    "group": "Brasil e português",
+    "channel_id": null,
+    "handle": "@tvm07",
+    "discovery_url": "https://tvmfilmes.com.br/",
+    "language_hint": "pt",
+    "owner": "TvM Filmes",
+    "priority": 0,
+    "status": "CANDIDATE",
+    "scan_pages": 30
+  },
+  {
+    "name": "Lume Filmes",
+    "group": "Brasil e português",
+    "channel_id": null,
+    "handle": "@LumeFilmesOficial",
+    "discovery_url": "https://ppgcine.cinemauff.com.br/wp-content/uploads/2024/09/Tese_Andreia_Lima_versao-final.pdf",
+    "language_hint": "pt",
+    "owner": "Lume Filmes",
+    "priority": 1,
+    "status": "CANDIDATE",
+    "scan_pages": 30
+  },
+  {
+    "name": "Lengo Studios",
+    "group": "Brasil e português",
+    "channel_id": null,
+    "handle": "@LENGOSTUDIUS",
+    "discovery_url": "https://ppgcine.cinemauff.com.br/wp-content/uploads/2024/09/Tese_Andreia_Lima_versao-final.pdf",
+    "language_hint": "pt",
+    "owner": "Lengo Studios",
+    "priority": 1,
+    "status": "CANDIDATE",
+    "scan_pages": 30
+  },
+  {
+    "name": "Filmes para Assistir",
+    "group": "Brasil e português",
+    "channel_id": null,
+    "handle": null,
+    "discovery_url": "https://socialdiscovery.app/pt/youtube/channel/filmes-para-assistir",
+    "language_hint": "pt",
+    "owner": null,
+    "priority": 1,
+    "status": "CANDIDATE",
+    "scan_pages": 30
+  },
+  {
+    "name": "CineSol",
+    "group": "Cinema em espanhol",
+    "channel_id": null,
+    "handle": "@cinesol_1",
+    "discovery_url": "https://channeldb.com/es/c/%40cinesol_1",
+    "language_hint": "es",
+    "owner": "Melidora Media",
+    "priority": 1,
+    "status": "CANDIDATE",
+    "scan_pages": 30
+  },
+  {
+    "name": "Amor, romance y películas",
+    "group": "Cinema em espanhol",
+    "channel_id": null,
+    "handle": "@amor_romance_peliculas",
+    "discovery_url": "https://channeldb.com/es/c/@cinebulbo/similar",
+    "language_hint": "es",
+    "owner": null,
+    "priority": 1,
+    "status": "CANDIDATE",
+    "scan_pages": 30
+  },
+  {
+    "name": "Crónicas del Desierto",
+    "group": "Cinema em espanhol",
+    "channel_id": null,
+    "handle": null,
+    "discovery_url": "https://channeldb.com/es/c/@cinebulbo/similar",
+    "language_hint": "es",
+    "owner": null,
+    "priority": 1,
+    "status": "CANDIDATE",
+    "scan_pages": 30
+  },
+  {
+    "name": "V Películas Plus",
+    "group": "Cinema em espanhol",
+    "channel_id": null,
+    "handle": "@vpeliculasplus",
+    "discovery_url": "https://channeldb.com/es/c/@cinebulbo/similar",
+    "language_hint": "es",
+    "owner": null,
+    "priority": 1,
+    "status": "CANDIDATE",
     "scan_pages": 30
   }
 ]

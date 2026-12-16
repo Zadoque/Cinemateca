@@ -131,3 +131,11 @@ class ScaleTests(unittest.TestCase):
         self.assertTrue(accept(c,row))
         row['snippet']['customUrl']='@unrelated'
         self.assertFalse(accept(c,row))
+
+    def test_archived_channels_not_in_active_candidates(self):
+        import json
+        from channel_discovery import CANDIDATES,norm
+        root=Path(__file__).resolve().parents[1]
+        inactive=json.loads((root/'pipeline/archived-channels.json').read_text())
+        active=CANDIDATES+json.loads((root/'pipeline/official-channels.json').read_text())
+        self.assertFalse({norm(c['name']) for c in inactive}&{norm(c['name']) for c in active})

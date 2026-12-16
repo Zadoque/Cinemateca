@@ -1,0 +1,149 @@
+[
+  {
+    "name": "Museu Mazzaropi",
+    "handle": "@museumazzaropi",
+    "channel_id": "UC2EWGw-KBjEReUbXMJEiaCA",
+    "evidence": "https://www.museumazzaropi.org.br/filmes/",
+    "status": "ARCHIVED_ZERO_CATALOG_CONTRIBUTION",
+    "archive_reason": "Scanned in completed run 49711569227; no retained PT/ES title in catalog",
+    "scanned_uploads": 1500,
+    "last_scanned_run": 49711569227
+  },
+  {
+    "name": "Mosfilm",
+    "handle": "@Mosfilm_eng",
+    "channel_id": "UCm5U4zqpahzyNXBv5ZT51Jw",
+    "evidence": "https://www.mosfilm.ru/about/news/onlayn-resursy-mosfilma-rost-auditorii-v-rossii-i-za-rubezhom/",
+    "status": "ARCHIVED_ZERO_CATALOG_CONTRIBUTION",
+    "archive_reason": "Scanned in completed run 49711569227; no retained PT/ES title in catalog",
+    "scanned_uploads": 316,
+    "last_scanned_run": 49711569227
+  },
+  {
+    "name": "Korean Classic Film",
+    "handle": "@KoreanFilm",
+    "channel_id": "UCvH6u_Qzn5RQdz9W198umDw",
+    "evidence": "https://eng.koreafilm.or.kr/pages/PC_00000134",
+    "status": "ARCHIVED_ZERO_CATALOG_CONTRIBUTION",
+    "archive_reason": "Scanned in completed run 49711569227; no retained PT/ES title in catalog",
+    "scanned_uploads": 683,
+    "last_scanned_run": 49711569227
+  },
+  {
+    "name": "Cine Clássico",
+    "group": "Brasil e português",
+    "discovery_url": "https://www.youtube.com/channel/UC6fND6pMH0l4y6jRDFwfrOA",
+    "channel_id": "UC6fND6pMH0l4y6jRDFwfrOA",
+    "handle": null,
+    "status": "ARCHIVED_ZERO_CATALOG_CONTRIBUTION",
+    "archive_reason": "Scanned in completed run 49711569227; no retained PT/ES title in catalog",
+    "scanned_uploads": 300,
+    "last_scanned_run": 49711569227
+  },
+  {
+    "name": "V Movies",
+    "group": "Distribuição internacional",
+    "discovery_url": "https://cinetimes.org/sources/",
+    "channel_id": "UCPPPrnT5080hPMxK1N4QSjA",
+    "handle": "@V_Movies",
+    "status": "ARCHIVED_ZERO_CATALOG_CONTRIBUTION",
+    "archive_reason": "Scanned in completed run 49711569227; no retained PT/ES title in catalog",
+    "scanned_uploads": 300,
+    "last_scanned_run": 49711569227
+  },
+  {
+    "name": "Sci-Fi Central",
+    "group": "Distribuição internacional",
+    "discovery_url": "https://cinetimes.org/sources/",
+    "channel_id": null,
+    "handle": null,
+    "status": "ARCHIVED_ZERO_CATALOG_CONTRIBUTION",
+    "archive_reason": "Scanned in completed run 49711569227; no retained PT/ES title in catalog",
+    "scanned_uploads": 300,
+    "last_scanned_run": 49711569227
+  },
+  {
+    "name": "V Horror",
+    "group": "Distribuição internacional",
+    "discovery_url": "https://cinetimes.org/sources/",
+    "channel_id": null,
+    "handle": null,
+    "status": "ARCHIVED_ZERO_CATALOG_CONTRIBUTION",
+    "archive_reason": "Scanned in completed run 49711569227; no retained PT/ES title in catalog",
+    "scanned_uploads": 300,
+    "last_scanned_run": 49711569227
+  },
+  {
+    "name": "Artflix - Movie Classics",
+    "group": "Distribuição internacional",
+    "discovery_url": "https://cinetimes.org/sources/",
+    "channel_id": null,
+    "handle": null,
+    "status": "ARCHIVED_ZERO_CATALOG_CONTRIBUTION",
+    "archive_reason": "Scanned in completed run 49711569227; no retained PT/ES title in catalog",
+    "scanned_uploads": 300,
+    "last_scanned_run": 49711569227
+  },
+  {
+    "name": "Myt Espanol - Peliculas Completas En Espanol",
+    "group": "Distribuição internacional",
+    "discovery_url": "https://cinetimes.org/es/sources/",
+    "channel_id": null,
+    "handle": "@mytespanoltv",
+    "status": "ARCHIVED_ZERO_CATALOG_CONTRIBUTION",
+    "language_hint": "es",
+    "priority": 0,
+    "scan_pages": 30,
+    "archive_reason": "Scanned in completed run 49711569227; no retained PT/ES title in catalog",
+    "scanned_uploads": 482,
+    "last_scanned_run": 49711569227
+  },
+  {
+    "name": "Movie Central",
+    "group": "Distribuição internacional",
+    "discovery_url": "https://www.youtube.com/channel/UCGBzBkV-MinlBvHBzZawfLQ",
+    "channel_id": "UCGBzBkV-MinlBvHBzZawfLQ",
+    "handle": null,
+    "status": "ARCHIVED_ZERO_CATALOG_CONTRIBUTION",
+    "archive_reason": "Scanned in completed run 49711569227; no retained PT/ES title in catalog",
+    "scanned_uploads": 300,
+    "last_scanned_run": 49711569227
+  },
+  {
+    "name": "V Sci-Fi",
+    "group": "Distribuição internacional",
+    "discovery_url": "https://www.youtube.com/channel/UCwjchqe4hXdefYaDN2yHZgA",
+    "channel_id": "UCwjchqe4hXdefYaDN2yHZgA",
+    "handle": "@VSciFi",
+    "status": "ARCHIVED_ZERO_CATALOG_CONTRIBUTION",
+    "archive_reason": "Scanned in completed run 49711569227; no retained PT/ES title in catalog",
+    "scanned_uploads": 300,
+    "last_scanned_run": 49711569227
+  },
+  {
+    "name": "The Midnight Screening",
+    "group": "Distribuição internacional",
+    "discovery_url": "https://www.xtor.com.br/",
+    "channel_id": null,
+    "handle": "@TheMidnightScreening",
+    "status": "ARCHIVED_ZERO_CATALOG_CONTRIBUTION",
+    "archive_reason": "Scanned in completed run 49711569227; no retained PT/ES title in catalog",
+    "scanned_uploads": 300,
+    "last_scanned_run": 49711569227
+  },
+  {
+    "name": "MáKina Cultural",
+    "group": "Brasil e português",
+    "channel_id": "UC2H8u7uUPBTRPHTQOcdk38w",
+    "handle": null,
+    "discovery_url": "https://www.youtube.com/channel/UC2H8u7uUPBTRPHTQOcdk38w/about",
+    "language_hint": "pt",
+    "priority": 0,
+    "status": "ARCHIVED_ZERO_CATALOG_CONTRIBUTION",
+    "owner": "MáKina Cultural Produções",
+    "scan_pages": 30,
+    "archive_reason": "Scanned in completed run 49711569227; no retained PT/ES title in catalog",
+    "scanned_uploads": 143,
+    "last_scanned_run": 49711569227
+  }
+]

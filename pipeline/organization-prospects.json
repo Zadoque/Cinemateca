@@ -1984,22 +1984,6 @@
     ]
   },
   {
-    "name": "Filmes que Voam",
-    "group": "Organizações cinematográficas — BR",
-    "country": "BR",
-    "channel_id": null,
-    "handle": null,
-    "discovery_url": "https://apiaudiovisual.org.br/associadas/",
-    "language_hint": "pt",
-    "priority": 3,
-    "status": "ORGANIZATION_PROSPECT",
-    "scan_pages": 6,
-    "evidence_scope": "INSTITUTIONAL_IDENTITY_ONLY",
-    "limitations": [
-      "Canal, longas gratuitos, idioma de reprodução e direitos de distribuição ainda não verificados"
-    ]
-  },
-  {
     "name": "AP Content",
     "group": "Organizações cinematográficas — BR",
     "country": "BR",

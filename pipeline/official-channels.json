@@ -22,23 +22,5 @@
     "handle": "@europafilmes",
     "channel_id": null,
     "evidence": "https://www.youtube.com/@europafilmes"
-  },
-  {
-    "name": "Museu Mazzaropi",
-    "handle": "@museumazzaropi",
-    "channel_id": "UC2EWGw-KBjEReUbXMJEiaCA",
-    "evidence": "https://www.museumazzaropi.org.br/filmes/"
-  },
-  {
-    "name": "Mosfilm",
-    "handle": "@Mosfilm_eng",
-    "channel_id": "UCm5U4zqpahzyNXBv5ZT51Jw",
-    "evidence": "https://www.mosfilm.ru/about/news/onlayn-resursy-mosfilma-rost-auditorii-v-rossii-i-za-rubezhom/"
-  },
-  {
-    "name": "Korean Classic Film",
-    "handle": "@KoreanFilm",
-    "channel_id": "UCvH6u_Qzn5RQdz9W198umDw",
-    "evidence": "https://eng.koreafilm.or.kr/pages/PC_00000134"
   }
 ]
