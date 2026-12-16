@@ -70,8 +70,8 @@ def request(url,json_mode=True,token=None,fresh=False):
     for attempt in range(3):
         with LOCK:
             now=time.monotonic();slot=max(now,SLOTS.get(h,0))
-            if slot-now>12:return None,'RATE_LIMIT_DEFERRED'
-            SLOTS[h]=slot+.6
+            if slot-now>30:return None,'RATE_LIMIT_DEFERRED'
+            SLOTS[h]=slot+(3.2 if h=='api.vimeo.com' else .6)
             STATS['requests']+=1
         if slot>now:time.sleep(slot-now)
         headers={'User-Agent':UA,'Accept':'application/json' if json_mode else 'text/html','Referer':ORIGIN+'/','Origin':ORIGIN}

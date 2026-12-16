@@ -124,20 +124,7 @@ def technical(provider,ident,data):
         m=data.get('metadata') or {}
         if m.get('identifier')!=ident or m.get('mediatype')!='movies':return {'status':'NOT_MOVIE_ITEM'}
         if data.get('is_dark') or str(m.get('access-restricted-item','')).lower() in ('true','1','yes'):return {'status':'ACCESS_RESTRICTED'}
-        durations=[seconds(f.get('length')) for f in data.get('files',[]) if not f.get('private') and re.search(r'\.(mp4|webm|ogv)
-    registry=json.loads(REGISTRY.read_text())
-    reviews=json.loads(SEEDS.read_text())['reviews']
-    existing=json.loads((DATA/'catalog.json').read_text())
-    result,report=run(registry,reviews,existing,prior_candidates=json.loads(PRIOR.read_text())['candidates'])
-    if not result:raise RuntimeError('Refusing empty catalog')
-    for name in ('catalog.json','playable.json'):write_json(DATA/name,result)
-    # Detailed discovery queue is a CI artifact, not public website data.
-    write_json(ROOT/'alternative-audit-report.json',report)
-    summary={k:v for k,v in report.items() if k not in ('review_candidates','sources','reviewed_items','technical_triage')}
-    write_json(DATA/'alternative-report.json',summary)
-    print(json.dumps(summary,ensure_ascii=False,indent=2),flush=True)
-if __name__=='__main__':main()
-,str(f.get('name','')),re.I)]
+        durations=[seconds(f.get('length')) for f in data.get('files',[]) if not f.get('private') and re.search(r'\.(mp4|webm|ogv)$',str(f.get('name','')),re.I)]
         duration=max(durations,default=0);title=m.get('title','');creator=m.get('creator','');lang=language_hint(m.get('language'))
     out={'duration_seconds':duration,'title':str(title)[:250],'creator':str(creator)[:200],'language_signal':lang}
     if re.search(r'\b(trailer|teaser|making.of|fragmento|excerpt|clipe)\b',str(title),re.I):out['status']='NOT_FULL_FILM_HINT'
@@ -247,12 +234,12 @@ def main():
     registry=json.loads(REGISTRY.read_text())
     reviews=json.loads(SEEDS.read_text())['reviews']
     existing=json.loads((DATA/'catalog.json').read_text())
-    result,report=run(registry,reviews,existing)
+    result,report=run(registry,reviews,existing,prior_candidates=json.loads(PRIOR.read_text())['candidates'])
     if not result:raise RuntimeError('Refusing empty catalog')
     for name in ('catalog.json','playable.json'):write_json(DATA/name,result)
     # Detailed discovery queue is a CI artifact, not public website data.
     write_json(ROOT/'alternative-audit-report.json',report)
-    summary={k:v for k,v in report.items() if k not in ('review_candidates','sources','reviewed_items')}
+    summary={k:v for k,v in report.items() if k not in ('review_candidates','sources','reviewed_items','technical_triage')}
     write_json(DATA/'alternative-report.json',summary)
     print(json.dumps(summary,ensure_ascii=False,indent=2),flush=True)
 if __name__=='__main__':main()
