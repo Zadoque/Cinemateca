@@ -1,20 +1,89 @@
 {
   "before": 33,
   "curated_candidates": 16,
-  "api": "YouTube Data API HTTP 403",
+  "api": "AVAILABLE",
   "official_page_discovered": 22,
-  "curated_validated": 0,
-  "pending_regional_validation": 31,
-  "catalog": 33,
+  "curated_validated": 20,
+  "rejected_candidates": [
+    {
+      "id": "l-M1cW4R3mk",
+      "title": "Viajantes Destemidos",
+      "reason": "UNAVAILABLE_OR_REGION_OR_CHANNEL_OR_DURATION"
+    },
+    {
+      "id": "kZ53x1pQIjQ",
+      "title": "O Jeca Macumbeiro",
+      "reason": "UNAVAILABLE_OR_REGION_OR_CHANNEL_OR_DURATION"
+    },
+    {
+      "id": "chjyJKuScZ0",
+      "title": "O Corintiano",
+      "reason": "UNAVAILABLE_OR_REGION_OR_CHANNEL_OR_DURATION"
+    },
+    {
+      "id": "TXxFzjcNxqs",
+      "title": "Jeca Contra o Capeta",
+      "reason": "UNAVAILABLE_OR_REGION_OR_CHANNEL_OR_DURATION"
+    },
+    {
+      "id": "oXSMpPPCHLE",
+      "title": "Efeito Flashback",
+      "reason": "UNAVAILABLE_OR_REGION_OR_CHANNEL_OR_DURATION"
+    },
+    {
+      "id": "Qmsp_JlOGU8",
+      "title": "Esqueceram de Nós",
+      "reason": "UNAVAILABLE_OR_REGION_OR_CHANNEL_OR_DURATION"
+    },
+    {
+      "id": "Cw0kCsJVSk8",
+      "title": "Meu \"Querido\" Elfo",
+      "reason": "UNAVAILABLE_OR_REGION_OR_CHANNEL_OR_DURATION"
+    },
+    {
+      "id": "5WyX5fwmutc",
+      "title": "O Defensor: A História de Bert Trautmann",
+      "reason": "UNAVAILABLE_OR_REGION_OR_CHANNEL_OR_DURATION"
+    },
+    {
+      "id": "_yroM0S9W1s",
+      "title": "Não Feche os Olhos",
+      "reason": "UNAVAILABLE_OR_REGION_OR_CHANNEL_OR_DURATION"
+    },
+    {
+      "id": "zDrxe8t7QjQ",
+      "title": "Faça Um Desejo!",
+      "reason": "UNAVAILABLE_OR_REGION_OR_CHANNEL_OR_DURATION"
+    },
+    {
+      "id": "oVeZH8ognsI",
+      "title": "Um Reencontro Inesperado",
+      "reason": "UNAVAILABLE_OR_REGION_OR_CHANNEL_OR_DURATION"
+    }
+  ],
+  "resolved_channels": [
+    "Europa Filmes",
+    "Filmelier TV BR",
+    "Korean Classic Film",
+    "Mosfilm",
+    "Museu Mazzaropi",
+    "NetMovies",
+    "O2 Play"
+  ],
+  "pending_regional_validation": 0,
+  "channel_imported": 161,
+  "catalog": 153,
   "by_source": {
-    "Europa Filmes": 2,
-    "Filmelier TV BR": 19,
-    "Mosfilm": 2,
-    "Museu Mazzaropi": 3,
+    "Europa Filmes": 54,
+    "Filmelier TV BR": 75,
+    "Korean Classic Film": 1,
+    "Mosfilm": 5,
+    "NetMovies": 2,
+    "O2 Play": 9,
     "Wikimedia Commons": 7
   },
   "playback_verified": 0,
   "blocked_br_excluded": 1,
-  "youtube_api_available_br": 0,
-  "youtube_region_unverified": 26
+  "youtube_api_available_br": 146,
+  "youtube_region_unverified": 0
 }

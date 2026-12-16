@@ -1,11 +1,11 @@
 {
-  "catalog": 33,
-  "matched": 28,
-  "tmdb_posters": 28,
-  "other_posters": 2,
+  "catalog": 153,
+  "matched": 149,
+  "tmdb_posters": 149,
+  "other_posters": 1,
   "without_poster": 3,
   "statuses": {
-    "MATCHED": 28,
-    "UNMATCHED": 5
+    "MATCHED": 149,
+    "UNMATCHED": 4
   }
 }
