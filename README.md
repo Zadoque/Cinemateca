@@ -17,3 +17,13 @@ Settings → Pages → Source → GitHub Actions. Após o enriquecimento, execut
 
 ## Créditos
 TMDB e JustWatch. This product uses the TMDB API but is not endorsed or certified by TMDB. Não versionar chaves ou PDF bruto.
+
+## Diagnóstico do PDF em ambiente local
+
+Instale Python 3.10+ e `pdftotext` (Poppler). Execute na raiz do clone:
+
+```sh
+python3 pipeline/import_local_pdf.py /caminho/1000-filmes-google-drive_compress.pdf --serve
+```
+
+Abra http://127.0.0.1:8765/local-preview.html. O JSON completo fica em `.local/cinemateca/data/catalogo_local.json` e o resumo sem URLs em `.local/cinemateca/data/local-summary.json`. A pasta `.local/` é ignorada pelo Git; o servidor só escuta localhost. O diagnóstico reutiliza a criação de iframe do player de produção, sem alterar os dados públicos. Opcionalmente, configure `GOOGLE_DRIVE_API_KEY` localmente e acrescente `--check` para consultas de metadados. Secrets do GitHub não ficam disponíveis no seu terminal. Não publique os arquivos de diagnóstico. O teste manual não confirma direitos autorais.

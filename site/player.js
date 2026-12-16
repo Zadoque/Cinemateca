@@ -15,11 +15,17 @@ export function attachSources(movies,sources){
  }
  return all;
 }
+export function createPlayerFrame(type,id,title){
+ const valid=type==='youtube'?/^[A-Za-z0-9_-]{11}$/.test(id):type==='drive'&&/^[A-Za-z0-9_-]+$/.test(id);
+ if(!valid)throw new Error('Identificador de vídeo inválido');
+ const frame=document.createElement('iframe');frame.className='player-frame';frame.title='Reprodução de '+title;frame.allow='fullscreen; encrypted-media; picture-in-picture';frame.allowFullscreen=true;frame.referrerPolicy='strict-origin-when-cross-origin';
+ frame.src=type==='youtube'?'https://www.youtube-nocookie.com/embed/'+id:'https://drive.google.com/file/d/'+id+'/preview';
+ return frame;
+}
 export function renderPlayer(box,m){
  if(!canPlay(m))return;
  const s=m.source,area=document.createElement('section');area.className='player-area';
- const frame=document.createElement('iframe');frame.className='player-frame';frame.title='Reprodução de '+m.title;frame.allow='fullscreen; encrypted-media; picture-in-picture';frame.allowFullscreen=true;frame.referrerPolicy='strict-origin-when-cross-origin';
- frame.src=s.type==='youtube'?'https://www.youtube-nocookie.com/embed/'+s.video_id:'https://drive.google.com/file/d/'+s.drive_id+'/preview';
+ const frame=createPlayerFrame(s.type,s.type==='youtube'?s.video_id:s.drive_id,m.title);
  const credit=document.createElement('p');credit.textContent=s.credit+' — '+s.license+'. Reprodução fornecida pela fonte externa; os créditos originais são preservados.';
  const evidence=document.createElement('a');try{const u=new URL(s.rights_evidence);if(u.protocol==='https:'){evidence.href=u.href;evidence.target='_blank';evidence.rel='noopener noreferrer';evidence.textContent='Licença e origem';}}catch{}
  area.append(frame,credit,evidence);box.append(area);

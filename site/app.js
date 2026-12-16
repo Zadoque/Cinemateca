@@ -11,7 +11,7 @@ function details(m){
  const box=$('detail-content');box.replaceChildren(el('h2',m.title),el('p',[m.year,m.runtime?m.runtime+' min':null,m.rating!=null?'TMDB '+m.rating.toFixed(1):null].filter(Boolean).join(' · ')));
  for(const [label,value] of [['Sinopse',m.overview],['Direção',m.directors?.join(', ')],['Roteiro',m.writers?.join(', ')],['Elenco',m.cast?.join(', ')],['Gêneros',m.genres?.join(', ')],['Temas',m.keywords?.join(', ')],['País',m.countries?.join(', ')]]){if(value){box.append(el('h3',label),el('p',value));}}
  if(canPlay(m)){box.append(el("h3","Assistir na Cinemateca"));renderPlayer(box,m);}
- if(m.source_records?.length)box.append(el('h3','Origem da catalogação'),el('p','Lista “1000 Filmes Google Drive”, publicada por Grama Verde01 no PDFCoffee. Registros: '+m.source_records.join(', ')+'.','meta'));
+ if(m.source_records?.length)box.append(el('h3','Origem da catalogação'),el('p','Lista “1000 Filmes Google Drive”, assinada por Gustavo Santana e publicada por Grama Verde01 no PDFCoffee. Registros: '+m.source_records.join(', ')+'.','meta'));
  const providers=m.providers||{};
  for(const [key,label] of Object.entries({free:'Gratuito',ads:'Com anúncios',flatrate:'Assinatura',rent:'Aluguel',buy:'Compra'})){if(providers[key]?.length)box.append(el('p',label+': '+providers[key].join(', ')));}
  if(m.where_to_watch){try{const u=new URL(m.where_to_watch);if(u.protocol==='https:'&&(u.hostname==='www.themoviedb.org'||u.hostname==='themoviedb.org')){const a=el('a','Consultar onde assistir');a.href=u.href;a.target='_blank';a.rel='noopener noreferrer';box.append(a);}}catch{}}
