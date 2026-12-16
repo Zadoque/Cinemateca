@@ -1,6 +1,7 @@
 """Resolve researched candidates without treating a directory listing as permission."""
 import json,re,unicodedata,time
 from pathlib import Path
+from channel_coverage import public_video_count
 ROOT=Path(__file__).resolve().parents[1]
 CHANNEL_CANDIDATES=json.loads((ROOT/'pipeline/channel-candidates.json').read_text())
 ORGANIZATION_PROSPECTS=json.loads((ROOT/'pipeline/organization-prospects.json').read_text())
@@ -52,7 +53,7 @@ def resolve_candidates(key,yt,prior,used,metrics=None):
         if cid in used:r['status']='DUPLICATE_CHANNEL';return
         used.add(cid)
         r['status']='APPROVED_CHANNEL_SIGNAL'
-        approved[n]={'name':n,'channel_id':cid,'uploads':x['contentDetails']['relatedPlaylists']['uploads'],'evidence':c['discovery_url'] if c.get('owner') in ('UCM.ONE','CINDIE') else 'https://www.youtube.com/channel/'+cid+'/about','discovery_url':c['discovery_url'],'scan_pages':c.get('scan_pages',6)}
+        approved[n]={'name':n,'channel_id':cid,'uploads':x['contentDetails']['relatedPlaylists']['uploads'],'evidence':c['discovery_url'] if c.get('owner') in ('UCM.ONE','CINDIE') else 'https://www.youtube.com/channel/'+cid+'/about','discovery_url':c['discovery_url'],'scan_pages':c.get('scan_pages',6),'public_video_count':public_video_count(x),'resolved_title':x.get('snippet',{}).get('title'),'resolved_handle':x.get('snippet',{}).get('customUrl')}
     def failed(c,e):
         r=registry[c['name']]
         reason=str(e)
@@ -76,7 +77,7 @@ def resolve_candidates(key,yt,prior,used,metrics=None):
         try:
             metrics['id_batches']+=1
             ids=list(dict.fromkeys(cid(c) for c in batch))
-            items=yt('channels',key,part='id,snippet,contentDetails',id=','.join(ids)).get('items',[])
+            items=yt('channels',key,part='id,snippet,contentDetails,statistics',id=','.join(ids)).get('items',[])
             by_id={x['id']:x for x in items}
             for c in batch:process(c,[by_id[cid(c)]] if cid(c) in by_id else [])
         except RuntimeError as e:
@@ -100,13 +101,13 @@ def resolve_candidates(key,yt,prior,used,metrics=None):
         try:
             if c.get('handle'):
                 metrics['handle_lookups']+=1
-                items=yt('channels',key,part='id,snippet,contentDetails',forHandle=c['handle']).get('items',[])
+                items=yt('channels',key,part='id,snippet,contentDetails,statistics',forHandle=c['handle']).get('items',[])
             elif searches<40:
                 searches+=1
                 metrics['name_searches']+=1
                 hits=yt('search',key,part='snippet',type='channel',q=c['name'],maxResults=5).get('items',[])
                 ids=list(dict.fromkeys(x['id']['channelId'] for x in hits if norm(x.get('snippet',{}).get('title',''))==norm(c['name'])))
-                items=yt('channels',key,part='id,snippet,contentDetails',id=','.join(ids)).get('items',[]) if ids else []
+                items=yt('channels',key,part='id,snippet,contentDetails,statistics',id=','.join(ids)).get('items',[]) if ids else []
             else:continue
             process(c,items)
         except RuntimeError as e:

@@ -81,3 +81,9 @@ class OfficialCatalogTest(unittest.TestCase):
         self.assertEqual(RECOVERY_LIMIT,2500)
         self.assertEqual(scan_page_limit('New Channel',{'scan_pages':6}),18)
         self.assertEqual(scan_page_limit('New Channel',{'scan_pages':100}),30)
+
+    def test_adaptive_scan_limit_uses_public_count(self):
+        from official_catalog import scan_page_limit
+        self.assertEqual(scan_page_limit('NetMovies',{'public_video_count':1705}),37)
+        self.assertEqual(scan_page_limit('NetMovies',{'public_video_count':100000}),100)
+        self.assertEqual(scan_page_limit('NetMovies',{}),30)

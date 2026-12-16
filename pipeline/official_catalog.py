@@ -10,6 +10,7 @@ from tmdb_client import api as tmdb_api, client as tmdb_client, BudgetExceeded
 from retry_queue import run_queue
 from channel_discovery import resolve_candidates
 from video_languages import video_languages, preferred_language
+from channel_coverage import public_video_count, scan_channel_ids, fatal_api_error
 ROOT=Path(__file__).resolve().parents[1]
 DATA=ROOT/'site/data'
 CHANNELS=json.loads((ROOT/'pipeline/official-channels.json').read_text())
@@ -92,10 +93,10 @@ def resolve_channels(key):
     resolved={}
     for c in CHANNELS:
         query={'id':c['channel_id']} if c.get('channel_id') else {'forHandle':c['handle']}
-        items=yt('channels',key,part='id,snippet,contentDetails',**query).get('items',[])
+        items=yt('channels',key,part='id,snippet,contentDetails,statistics',**query).get('items',[])
         if len(items)==1:
             row=items[0]
-            resolved[c['name']]={**c,'channel_id':row['id'],'uploads':row['contentDetails']['relatedPlaylists']['uploads']}
+            resolved[c['name']]={**c,'channel_id':row['id'],'uploads':row['contentDetails']['relatedPlaylists']['uploads'],'public_video_count':public_video_count(row),'resolved_title':row.get('snippet',{}).get('title'),'resolved_handle':row.get('snippet',{}).get('customUrl')}
     return resolved
 def oembed(c):
     """A public embeddable response with exact official channel URL, not a playback test."""
@@ -293,56 +294,48 @@ def tmdb_match(title,year_hint,runtime,token,original=None,prefer_spanish=False,
     return None
 
 def scan_page_limit(name,channel):
-    return 30 if name in BY_NAME else max(DEFAULT_SCAN_PAGES,min(30,int(channel.get('scan_pages',6))))
+    baseline=30 if name in BY_NAME else max(DEFAULT_SCAN_PAGES,min(30,int(channel.get('scan_pages',6))))
+    declared=channel.get('public_video_count')
+    # Expand beyond 1500 when live statistics justify it, with a safety cap.
+    return max(baseline,min(100,(declared+49)//50+2)) if isinstance(declared,int) and declared>0 else baseline
 
 def discover_api(key,token,resolved,known_ids=None,queue_report=None,prior_outcomes=None):
     results=[]
     seen_video=set(known_ids or ())
     scan_stats={}
-    scan_caps=[];scan_errors={}
+    scan_caps=[];scan_errors={};coverage={}
+    fallback_budget={'remaining':250}
     language_excluded=0
     recovery_count=0
     prior_outcomes=prior_outcomes or {}
     cutoff=time.time()-7*86400
     for name,c in resolved.items():
-        ids=[]; page=None
-        for _ in range(scan_page_limit(name,c)):
-            params={'part':'contentDetails','playlistId':c['uploads'],'maxResults':50}
-            if page:params['pageToken']=page
-            try:p=yt('playlistItems',key,**params)
-            except RuntimeError as e:
-                scan_errors[name]=str(e);break
-            ids.extend(x['contentDetails']['videoId'] for x in p.get('items',[]))
-            page=p.get('nextPageToken')
-            if not page:break
-        if page and name not in scan_errors:scan_caps.append(name)
-        for start in range(0,len(ids),50):
-            try:videos=yt('videos',key,part='snippet,contentDetails,status',id=','.join(ids[start:start+50])).get('items',[])
-            except RuntimeError as e:
-                scan_errors[name]=str(e);break
-            for v in videos:
-                if v['id'] in seen_video or not available_video(v,c['channel_id']):continue
-                seen_video.add(v['id'])
-                if not preferred_language(video_languages(v)):
-                    language_excluded+=1
-                    continue
-                s=v['snippet']
-                old=prior_outcomes.get(v['id'],{})
-                if old.get('ts',0)>cutoff and old.get('title')==s.get('title'):
-                    if old.get('status')=='BAD_RESPONSE':continue
-                    if old.get('status')=='NO_MATCH' and old.get('match_version',1)>=MATCH_VERSION:continue
-                t=clean_video_title(s.get('title',''),name)
-                if not t:continue
-                title,year=t
-                desc=s.get('description','')
-                hint=re.search(r'(?:Year of production|Ano de produ[cç][aã]o|Ano de lan[cç]amento|Año de producci[oó]n|Año de estreno)\s*:\s*(\d{4})',desc,re.I)
-                if hint:year=int(hint[1])
-                seconds=duration(v['contentDetails']['duration'])
-                results.append((v,c,title,year,seconds))
-        scan_stats[name]=len(ids)
-        print('Channel scanned:',name,len(ids),flush=True)
-        if any(x in scan_errors.get(name,'').lower() for x in ('quotaexceeded','dailylimitexceeded','http 429','http 401','http 403')):
-            break
+        audit, videos=scan_channel_ids(key,yt,c,scan_page_limit(name,c),fallback_budget)
+        coverage[name]=audit
+        scan_stats[name]=audit['uploads_unique_ids']
+        if audit['uploads_stop']=='PAGE_LIMIT':scan_caps.append(name)
+        if audit['errors']:scan_errors[name]='; '.join(audit['errors'])
+        for v in videos:
+            if v['id'] in seen_video or not available_video(v,c['channel_id']):continue
+            seen_video.add(v['id'])
+            if not preferred_language(video_languages(v)):
+                language_excluded+=1
+                continue
+            s=v['snippet']
+            old=prior_outcomes.get(v['id'],{})
+            if old.get('ts',0)>cutoff and old.get('title')==s.get('title'):
+                if old.get('status')=='BAD_RESPONSE':continue
+                if old.get('status')=='NO_MATCH' and old.get('match_version',1)>=MATCH_VERSION:continue
+            t=clean_video_title(s.get('title',''),name)
+            if not t:continue
+            title,year=t
+            desc=s.get('description','')
+            hint=re.search(r'(?:Year of production|Ano de produ[cç][aã]o|Ano de lan[cç]amento|Año de producci[oó]n|Año de estreno)\s*:\s*(\d{4})',desc,re.I)
+            if hint:year=int(hint[1])
+            seconds=duration(v['contentDetails']['duration'])
+            results.append((v,c,title,year,seconds))
+        print('Channel scanned:',name,audit['uploads_unique_ids'],'| public declared:',audit['public_video_count'],'| verified public owned:',audit['public_owned_videos'],'| extra public owned:',audit['extra_public_owned_videos'],'| stop:',audit['uploads_stop'],'| coverage:',audit['coverage_status'],flush=True)
+        if audit['fatal_error']:break
     def match(x):
         v,c,title,year,seconds=x
         # Marketing titles often put the actual film after a pipe.
@@ -399,7 +392,7 @@ def discover_api(key,token,resolved,known_ids=None,queue_report=None,prior_outco
     negative_reasons={}
     for _,(m,reasons) in done:
         for reason in reasons:negative_reasons[reason]=negative_reasons.get(reason,0)+1
-    if queue_report is not None:queue_report.update(q,video_outcomes=outcomes,scanned_by_channel=scan_stats,scanned_uploads=sum(scan_stats.values()),language_excluded_before_tmdb=language_excluded,match_version=MATCH_VERSION,recovery_queued=recovery_count,recovery_waiting=max(0,len(recovery)-recovery_count),scan_capped_channels=scan_caps,scan_errors=scan_errors,no_match_reasons=negative_reasons)
+    if queue_report is not None:queue_report.update(q,video_outcomes=outcomes,scanned_by_channel=scan_stats,scanned_uploads=sum(scan_stats.values()),language_excluded_before_tmdb=language_excluded,match_version=MATCH_VERSION,recovery_queued=recovery_count,recovery_waiting=max(0,len(recovery)-recovery_count),scan_capped_channels=scan_caps,scan_errors=scan_errors,no_match_reasons=negative_reasons,channel_coverage=coverage,coverage_summary={'channels_audited':len(coverage),'channels_not_scanned':sorted(set(resolved)-set(coverage)),'declared_public_videos':sum(a['public_video_count'] or 0 for a in coverage.values()),'public_owned_videos':sum(a['public_owned_videos'] for a in coverage.values()),'extra_public_owned_videos':sum(a['extra_public_owned_videos'] for a in coverage.values()),'channels_with_gap':sum(a['coverage_status']=='GAP' for a in coverage.values()),'fallback_pages_used':250-fallback_budget['remaining']})
     return [m for _,(m,_) in done if m]
 
 def main():
