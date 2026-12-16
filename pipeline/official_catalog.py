@@ -241,7 +241,11 @@ def main():
             data=oembed(c)
             if not data:continue
             m=candidate_record(c,validation='OFFICIAL_OEMBED',poster=data.get('thumbnail_url'))
-        if m:rows[m['id']]=m;count+=1
+        if m:
+            previous=rows.get(m['id'],{})
+            if (previous.get('poster') or '').startswith('https://image.tmdb.org/'):
+                m['poster']=previous['poster'];m['poster_source']='TMDB'
+            rows[m['id']]={**previous,**m};count+=1
     report['curated_validated']=count
     if api_verified and token:
         try:

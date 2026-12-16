@@ -2,6 +2,10 @@ name: Expand film catalog
 on:
   workflow_dispatch:
     inputs:
+      metadata_only:
+        description: Update TMDB metadata without source discovery
+        type: boolean
+        default: false
       refresh_commons:
         description: Refresh Wikimedia Commons as well
         type: boolean
@@ -12,6 +16,7 @@ on:
       - 'pipeline/open_catalog.py'
       - 'pipeline/open-seed.json'
       - 'pipeline/official_catalog.py'
+      - 'pipeline/tmdb_metadata.py'
       - 'pipeline/official-candidates.json'
       - 'pipeline/official-channels.json'
       - '.github/workflows/enrich.yml'
@@ -33,16 +38,30 @@ jobs:
       - if: ${{ inputs.refresh_commons == true }}
         run: python pipeline/open_catalog.py
       - name: Discover and validate official film sources
+        if: ${{ inputs.metadata_only != true }}
         env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           GOOGLE_DRIVE_API_KEY: ${{ secrets.GOOGLE_DRIVE_API_KEY }}
           TMDB_READ_TOKEN: ${{ secrets.TMDB_READ_TOKEN }}
         run: python pipeline/official_catalog.py
+      - name: Restore TMDB covers and metadata
+        env:
+          TMDB_READ_TOKEN: ${{ secrets.TMDB_READ_TOKEN }}
+        run: python pipeline/tmdb_metadata.py
       - run: python -m unittest discover -s tests
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add site/data/catalog.json site/data/playable.json site/data/official-report.json
+          git add site/data/catalog.json site/data/playable.json site/data/official-report.json site/data/tmdb-report.json
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "data: expand official film catalog"
           git push
+      - name: Trigger production deploy after catalog commit
+        env:
+          VERCEL_DEPLOY_HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK }}
+        run: |
+          if [ -z "$VERCEL_DEPLOY_HOOK" ]; then
+            echo 'Deploy hook not configured; production may require manual refresh.'
+          else
+            curl --silent --fail --max-time 30 --request POST "$VERCEL_DEPLOY_HOOK" >/dev/null
+          fi
