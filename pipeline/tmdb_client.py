@@ -54,7 +54,9 @@ class TMDBClient:
                     if e.code not in (429,500,502,503,504):raise
                     self.retries+=1
                     delay=self.retry_delay(e.headers.get('Retry-After'),attempt)
-                    if e.code==429:delay=max(5,delay)
+                    if e.code==429:
+                        delay=max(5,delay)
+                        print(f'TMDB HTTP 429; cooldown {delay:.1f}s (attempt {attempt+1}/5)',flush=True)
                     if delay>180:raise BudgetExceeded('TMDB requested extended cooldown; stop this batch') from None
                     self.next_request=max(self.next_request,self.clock()+delay)
                     if attempt==4:raise BudgetExceeded('TMDB retry limit reached; stop this batch') from None

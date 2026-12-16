@@ -8,6 +8,7 @@ from urllib.error import HTTPError,URLError
 from catalog_policy import eligible_movie,MIN_RUNTIME_SECONDS
 from tmdb_client import api as tmdb_api, client as tmdb_client, BudgetExceeded
 from channel_discovery import resolve_candidates
+from video_languages import video_languages, preferred_language
 ROOT=Path(__file__).resolve().parents[1]
 DATA=ROOT/'site/data'
 CHANNELS=json.loads((ROOT/'pipeline/official-channels.json').read_text())
@@ -87,9 +88,11 @@ def oembed(c):
     if c['video_id'] not in html.unescape(data.get('html','')):return None
     if EXCLUDE.search(data.get('title','')):return None
     return data
-def candidate_record(c,seconds=None,validation='OFFICIAL_OEMBED',poster=None):
+def candidate_record(c,seconds=None,validation='OFFICIAL_OEMBED',poster=None,language_info=None):
     if blocked_br(c['video_id']):return None
     m={'id':'yt-'+c['video_id'],'title':c['title'],'original_title':c.get('original_title',c['title']),'year':c['year'],'runtime':round(seconds/60) if seconds is not None else c['runtime'],'genres':c.get('genres',[]),'directors':c.get('directors',[]),'metadata_status':'matched','playback_status':'NOT_TESTED'}
+    if language_info is not None:m['languages']=language_info
+    elif c.get('languages'):m['languages']=c['languages']
     if seconds is not None:m['duration_seconds']=seconds
     if poster and urlsplit(poster).hostname in ('i.ytimg.com','img.youtube.com','image.tmdb.org'):m['poster']=poster
     m['source']={'type':'youtube','video_id':c['video_id'],'authorized':True,'license':'Publicação oficial; direitos reservados','credit':c['channel'],'collection':c['channel'],'rights_evidence':c['evidence'],'status':'AUTHORIZED_EMBED','availability_validation':validation,'official_channel':c['channel'],'region_status':'API_AVAILABLE_BR' if validation=='YOUTUBE_API_EMBEDDABLE_BR' else 'UNVERIFIED_BR'}
@@ -156,29 +159,34 @@ def clean_video_title(title,channel):
     y=re.search(r'\((19\d{2}|20\d{2})\)',title)
     if y:title=title[:y.start()].strip()
     return (title,int(y[1]) if y else None) if len(title)>=3 else None
-def tmdb_match(title,year_hint,runtime,token,original=None):
+def tmdb_match(title,year_hint,runtime,token,original=None,prefer_spanish=False):
     if not token:return None
     headers={'Authorization':'Bearer '+token}
     query=original or title
     try:
-        data=tmdb_api('search/movie',query=query,language='pt-BR',include_adult='false')
         keys={norm(title),norm(query)}
         matches=[]
-        for row in data.get('results',[]):
-            if not keys.intersection({norm(row.get('title')),norm(row.get('original_title'))}):continue
-            if not re.match(r'\d{4}',row.get('release_date') or ''):continue
-            year=int(row['release_date'][:4])
-            if year<1965 or (year_hint and abs(year-year_hint)>1):continue
-            matches.append(row)
+        # Spanish localized title search, only for Spanish-language candidates.
+        for locale in (('es-MX','es-ES','pt-BR') if prefer_spanish else ('pt-BR',)):
+            data=tmdb_api('search/movie',query=query,language=locale,include_adult='false')
+            matches=[]
+            for row in data.get('results',[]):
+                if not keys.intersection({norm(row.get('title')),norm(row.get('original_title'))}):continue
+                if not re.match(r'\d{4}',row.get('release_date') or ''):continue
+                year=int(row['release_date'][:4])
+                if year<1965 or (year_hint and abs(year-year_hint)>1):continue
+                matches.append(row)
+            if len(matches)==1:break
+            if len(matches)>1:return None
         if len(matches)!=1:return None
         d=tmdb_api('movie/'+str(matches[0]['id']),language='pt-BR',append_to_response='credits,keywords,images',include_image_language='pt,en,null')
         minutes=d.get('runtime') or 0
         if minutes<40 or abs(minutes-runtime)>max(8,minutes*.12):return None
         return {'title':d.get('title') or title,'original_title':d.get('original_title') or query,'year':int(d['release_date'][:4]),'runtime':runtime,'genres':[g['name'] for g in d.get('genres',[])],'tmdb_id':d['id'],'poster':'https://image.tmdb.org/t/p/w342'+d['poster_path'] if d.get('poster_path') else None}
     except (HTTPError,URLError,TimeoutError,ValueError,KeyError):return None
-def discover_api(key,token,resolved):
+def discover_api(key,token,resolved,known_ids=None):
     results=[]
-    seen_video=set()
+    seen_video=set(known_ids or ())
     for name,c in resolved.items():
         ids=[]; page=None
         for _ in range(30 if name in BY_NAME else 6):
@@ -207,12 +215,14 @@ def discover_api(key,token,resolved):
         v,c,title,year,seconds=x
         # Marketing titles often put the actual film after a pipe.
         options=[title]+[p.strip() for p in v['snippet'].get('title','').split('|') if not FULL.search(p) and 2<len(p.strip())<100]
+        info=video_languages(v)
+        spanish='es' in info['audio_languages'] or 'es' in info['subtitle_languages']
         data=None
         for option in list(dict.fromkeys(options))[:3]:
-            data=tmdb_match(option,year,seconds/60,token)
+            data=tmdb_match(option,year,seconds/60,token,prefer_spanish=spanish)
             if data:break
         if not data:return None
-        d=candidate_record({**data,'video_id':v['id'],'channel':c['name'],'evidence':c['evidence']},seconds,'YOUTUBE_API_EMBEDDABLE_BR',data.get('poster') or v['snippet'].get('thumbnails',{}).get('high',{}).get('url'))
+        d=candidate_record({**data,'video_id':v['id'],'channel':c['name'],'evidence':c['evidence']},seconds,'YOUTUBE_API_EMBEDDABLE_BR',data.get('poster') or v['snippet'].get('thumbnails',{}).get('high',{}).get('url'),language_info=info)
         if d:d['tmdb_id']=data['tmdb_id']
         return d
     # Round-robin across channels, so one large channel cannot exhaust TMDB.
@@ -223,14 +233,21 @@ def discover_api(key,token,resolved):
         for name in list(buckets):
             ordered.append(buckets[name].pop(0))
             if not buckets[name]:del buckets[name]
+    # Stable priority: Portuguese/Spanish evidence first, then other/unknown; preserve round-robin.
+    ordered.sort(key=lambda x:not preferred_language(video_languages(x[0])))
+    print('TMDB matching started:',len(ordered),'candidates;',sum(preferred_language(video_languages(x[0])) for x in ordered),'PT/ES priority',flush=True)
     output=[]
-    for x in ordered:
+    last=time.monotonic()
+    for i,x in enumerate(ordered,1):
         try:
             m=match(x)
             if m:output.append(m)
         except BudgetExceeded:
             print('TMDB budget/cooldown reached; preserving completed matches',flush=True)
             break
+        if i%25==0 or time.monotonic()-last>=15 or i==len(ordered):
+            print(f'TMDB matching: {i}/{len(ordered)} candidates; {len(output)} matched; {tmdb_client().stats()}',flush=True)
+            last=time.monotonic()
     return output
 def main():
     token=os.getenv('TMDB_READ_TOKEN','').strip()
@@ -246,7 +263,7 @@ def main():
     # Revalidate every already-published YouTube title, not only seed candidates.
     for m in rows.values():
         s=m.get('source',{})
-        if s.get('type')=='youtube' and s.get('official_channel') in BY_NAME and s.get('video_id'):
+        if s.get('type')=='youtube' and s.get('official_channel') and s.get('video_id'):
             curated.setdefault(s['video_id'],{**m,'video_id':s['video_id'],'channel':s['official_channel'],'evidence':s['rights_evidence']})
     try:
         discovered=filmelier_discovery()
@@ -293,7 +310,7 @@ def main():
                 rows.pop('yt-'+c['video_id'],None)
                 rejected.append({'id':c['video_id'],'title':c['title'],'reason':'DURATION_MISMATCH'})
                 continue
-            m=candidate_record(c,seconds,'YOUTUBE_API_EMBEDDABLE_BR',v['snippet'].get('thumbnails',{}).get('high',{}).get('url'))
+            m=candidate_record(c,seconds,'YOUTUBE_API_EMBEDDABLE_BR',v['snippet'].get('thumbnails',{}).get('high',{}).get('url'),language_info=video_languages(v))
         else:
             # oEmbed proves neither regional access nor video duration.
             # Keep existing unconfirmed titles labeled; do not promote new ones.
@@ -310,7 +327,7 @@ def main():
     report['pending_regional_validation']=pending
     if api_verified and token:
         try:
-            additions=discover_api(key,token,resolved)
+            additions=discover_api(key,token,resolved,{m['source']['video_id'] for m in rows.values() if m.get('source',{}).get('type')=='youtube' and m.get('source',{}).get('region_status')=='API_AVAILABLE_BR' and m.get('languages',{}).get('language_status') in ('DOCUMENTED','UNKNOWN')})
             for m in additions:rows[m['id']]=m
             report['channel_imported']=len(additions)
         except RuntimeError as e:report['channel_import_error']=str(e)
@@ -326,6 +343,8 @@ def main():
     report['catalog']=len(result)
     report['by_source']={name:sum(m['source'].get('collection')==name for m in result) for name in sorted({m['source'].get('collection','') for m in result})}
     report['playback_verified']=0
+    report['language_counts']={lang:{'audio':sum(lang in m.get('languages',{}).get('audio_languages',[]) for m in result),'subtitles_declared':sum(lang in m.get('languages',{}).get('subtitle_languages',[]) for m in result)} for lang in ('pt','es')}
+    report['language_unknown']=sum(not m.get('languages',{}).get('audio_languages') and not m.get('languages',{}).get('subtitle_languages') for m in result)
     report['tmdb_discovery_requests']=tmdb_client().stats() if token else {}
     report['blocked_br_excluded']=len(BLOCKED_BR)
     report['youtube_api_available_br']=sum(m.get('source',{}).get('region_status')=='API_AVAILABLE_BR' for m in result)

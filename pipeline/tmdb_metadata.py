@@ -60,7 +60,12 @@ def main():
     movies=json.loads((DATA/'catalog.json').read_text())
     if not movies or not all(eligible_movie(m) for m in movies):raise RuntimeError('Catalog policy violation')
     result=[]
+    print('TMDB metadata started:',len(movies),'films',flush=True)
+    last=__import__('time').monotonic()
     for i,m in enumerate(movies):
+        if i%25==0 or __import__('time').monotonic()-last>=15:
+            print(f'TMDB metadata: {i}/{len(movies)}; {client().stats()}',flush=True)
+            last=__import__('time').monotonic()
         if m.get('tmdb_metadata_status')=='MATCHED' and m.get('poster_source')=='TMDB':
             result.append(m);continue
         try:result.append(enrich_movie(m))
