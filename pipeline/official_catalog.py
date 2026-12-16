@@ -49,7 +49,14 @@ def yt(api,key,**params):
     try:return read_url('https://www.googleapis.com/youtube/v3/'+api,{'key':key,**params})
     except HTTPError as e:
         # Never echo a request URL containing the credential.
-        raise RuntimeError('YouTube Data API HTTP '+str(e.code)) from None
+        reason=''
+        try:
+            errors=json.loads(e.read(65536)).get('error',{}).get('errors',[])
+            reason=','.join(str(x.get('reason','')) for x in errors)
+            reason=re.sub(r'[^A-Za-z0-9_,.-]','',reason)[:150]
+        except (ValueError,TypeError,AttributeError):
+            pass
+        raise RuntimeError('YouTube Data API HTTP '+str(e.code)+(' ('+reason+')' if reason else '')) from None
     except (URLError,TimeoutError,ValueError):
         raise RuntimeError('YouTube Data API communication failed') from None
 def resolve_channels(key):
@@ -239,16 +246,21 @@ def main():
             report['api']=str(e)
     count=0
     pending=0
+    rejected=[]
     for c in curated.values():
         if not eligible_movie(c) or blocked_br(c['video_id']):continue
         conf=resolved.get(c['channel'])
         if api_verified and conf:
             v=api_records.get(c['video_id'])
             if not v or not available_video(v,conf['channel_id']):
-                rows.pop('yt-'+c['video_id'],None);continue
+                rows.pop('yt-'+c['video_id'],None)
+                rejected.append({'id':c['video_id'],'title':c['title'],'reason':'UNAVAILABLE_OR_REGION_OR_CHANNEL_OR_DURATION'})
+                continue
             seconds=duration(v['contentDetails']['duration'])
             if abs(seconds/60-c['runtime'])>max(8,c['runtime']*.12):
-                rows.pop('yt-'+c['video_id'],None);continue
+                rows.pop('yt-'+c['video_id'],None)
+                rejected.append({'id':c['video_id'],'title':c['title'],'reason':'DURATION_MISMATCH'})
+                continue
             m=candidate_record(c,seconds,'YOUTUBE_API_EMBEDDABLE_BR',v['snippet'].get('thumbnails',{}).get('high',{}).get('url'))
         else:
             # oEmbed proves neither regional access nor video duration.
@@ -261,6 +273,8 @@ def main():
                 m['poster']=previous['poster'];m['poster_source']='TMDB'
             rows[m['id']]={**previous,**m};count+=1
     report['curated_validated']=count
+    report['rejected_candidates']=rejected
+    report['resolved_channels']=sorted(resolved)
     report['pending_regional_validation']=pending
     if api_verified and token:
         try:
