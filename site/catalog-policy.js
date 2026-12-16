@@ -10,3 +10,9 @@ export function eligibleYear(movie){
 export function eligibleMovie(movie){
  return eligibleYear(movie)&&eligibleRuntime(movie);
 }
+
+export function eligibleLanguage(movie){
+ const l=movie.languages||{};
+ return [...(l.audio_languages||[]),...(l.subtitle_languages||[])].some(x=>x==='pt'||x==='es');
+}
+export function eligiblePublicMovie(movie){return eligibleMovie(movie)&&eligibleLanguage(movie);}

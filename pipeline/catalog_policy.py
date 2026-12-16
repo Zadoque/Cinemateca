@@ -21,3 +21,11 @@ def eligible_year(movie):
 
 def eligible_movie(movie):
     return eligible_year(movie) and eligible_runtime(movie)
+
+
+def eligible_language(movie):
+    info=movie.get('languages') or {}
+    return bool({'pt','es'} & (set(info.get('audio_languages') or []) | set(info.get('subtitle_languages') or [])))
+
+def eligible_public_movie(movie):
+    return eligible_movie(movie) and eligible_language(movie)

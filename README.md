@@ -45,3 +45,7 @@ As tarefas de identificação/enriquecimento usam FIFO para a primeira passagem 
 ### Controle adaptativo (substitui limites anteriores)
 
 TMDB inicia a 20 req/s e aumenta 2 req/s após 10 s de operação sem novo 429, até 30 req/s. HTTP 429 reduz a taxa pela metade e respeita o cooldown global. O lock protege apenas slots de início, orçamento e SQLite; a rede fica fora do lock. Até 16 tarefas concorrentes, fila FIFO/min-heap e cache preservados. Orçamento de 10.000 tentativas por execução, com teto de 8.000 na descoberta. Checkout da main no início do job para preservar dados publicados por execução anterior. A taxa real depende de latência, cache e erros; não é garantida.
+
+## Política de idioma (obrigatória)
+
+O catálogo público admite somente versões com áudio ou legenda documentados em português ou espanhol. Outros idiomas sem faixa PT/ES e idioma desconhecido são excluídos; os registros desconhecidos do catálogo anterior ficam em `pipeline/language-review.json` para revalidação. A descoberta filtra idioma antes da identificação TMDB, mantém os critérios de ano, duração, direitos e região BR, e deduplica por ID TMDB e título original/ano. O idioma de título ou sinopse não é prova de áudio. Novas fontes PT/ES recebem prioridade na resolução. O Wikimedia Commons sem evidência de faixa elegível não é publicado.

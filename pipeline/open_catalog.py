@@ -4,7 +4,7 @@ No third-party Drive or unreviewed YouTube links are imported.
 """
 import html,json,re,time,urllib.parse,urllib.request,urllib.error
 from pathlib import Path
-from catalog_policy import MIN_RUNTIME_SECONDS, eligible_movie, eligible_year
+from catalog_policy import MIN_RUNTIME_SECONDS, eligible_movie, eligible_year, eligible_public_movie
 ROOT=Path(__file__).resolve().parents[1]
 DATA=ROOT/'site/data'
 SEED=ROOT/'pipeline/open-seed.json'
@@ -97,9 +97,9 @@ def build(rows,lookup):
         results[qid]=m
     return list(results.values())
 def main():
-    seed=[m for m in json.loads(SEED.read_text(encoding='utf-8')) if eligible_movie(m)]
+    seed=[m for m in json.loads(SEED.read_text(encoding='utf-8')) if eligible_public_movie(m)]
     # Retain official-channel entries; Wikimedia refresh must not erase them.
-    seed += [m for m in json.loads((DATA/'catalog.json').read_text(encoding='utf-8')) if eligible_movie(m) and m.get('source',{}).get('type')=='youtube']
+    seed += [m for m in json.loads((DATA/'catalog.json').read_text(encoding='utf-8')) if eligible_public_movie(m) and m.get('source',{}).get('type')=='youtube']
     rows=get('https://query.wikidata.org/sparql',{'query':QUERY,'format':'json'})['results']['bindings']
     release_years={}
     for row in rows:
@@ -123,9 +123,9 @@ def main():
         identity=(m['source']['rights_evidence'].casefold(),m['year'])
         if identity not in seen:
             result.append(m);seen.add(identity)
-    result=[m for m in result if eligible_movie(m)]
+    result=[m for m in result if eligible_public_movie(m)]
     result.sort(key=lambda m:(m['title'].casefold(),m['year']))
-    if len(result)<=len(seed):raise RuntimeError('No additional validated films; retaining published catalog.')
+    if not result:raise RuntimeError('No eligible films; retaining published catalog.')
     for name in ('catalog.json','playable.json'):
         tmp=DATA/(name+'.tmp');tmp.write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n',encoding='utf-8');tmp.replace(DATA/name)
     print(json.dumps({'catalog':len(result),'seed':len(seed),'commons_added':len(result)-len(seed),'full_film_candidates':len(names)},ensure_ascii=False))

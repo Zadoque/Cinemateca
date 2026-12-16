@@ -13,7 +13,7 @@ class PlaybackTests(unittest.TestCase):
         self.assertEqual(report[0]["status"],"LICENSE_UNVERIFIED")
     def test_approved_manifest(self):
         entry={"movie_id":"a","drive_id":"abc","authorized":True,"rights_evidence":"https://example.org/license","license":"CC BY","credit":"Creator"}
-        result,_=build_manifest([entry],[{"id":"a","title":"Film","runtime":40,"year":1965}],[],lambda _:"AVAILABLE_METADATA_ONLY")
+        result,_=build_manifest([entry],[{"id":"a","title":"Film","runtime":40,"year":1965,"languages":{"audio_languages":["pt"]}}],[],lambda _:"AVAILABLE_METADATA_ONLY")
         self.assertEqual(result[0]["source"]["status"],"AVAILABLE_METADATA_ONLY")
     def test_audit_redacts_link(self):
         result=audit("1. Film\nhttps://drive.google.com/file/d/example/view\n2. Other\n",[{"id":"a","source_records":[1],"metadata_status":"matched"}])

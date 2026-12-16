@@ -5,7 +5,7 @@ from pathlib import Path
 from urllib.parse import urlencode,urlsplit,parse_qs,urljoin
 from urllib.request import Request,urlopen
 from urllib.error import HTTPError,URLError
-from catalog_policy import eligible_movie,MIN_RUNTIME_SECONDS
+from catalog_policy import eligible_movie,eligible_public_movie,eligible_language,MIN_RUNTIME_SECONDS
 from tmdb_client import api as tmdb_api, client as tmdb_client, BudgetExceeded
 from retry_queue import run_queue
 from channel_discovery import resolve_candidates
@@ -188,6 +188,8 @@ def tmdb_match(title,year_hint,runtime,token,original=None,prefer_spanish=False)
 def discover_api(key,token,resolved,known_ids=None,queue_report=None,prior_outcomes=None):
     results=[]
     seen_video=set(known_ids or ())
+    scan_stats={}
+    language_excluded=0
     prior_outcomes=prior_outcomes or {}
     cutoff=time.time()-7*86400
     for name,c in resolved.items():
@@ -204,6 +206,9 @@ def discover_api(key,token,resolved,known_ids=None,queue_report=None,prior_outco
             for v in videos:
                 if v['id'] in seen_video or not available_video(v,c['channel_id']):continue
                 seen_video.add(v['id'])
+                if not preferred_language(video_languages(v)):
+                    language_excluded+=1
+                    continue
                 s=v['snippet']
                 old=prior_outcomes.get(v['id'],{})
                 if old.get('status') in ('NO_MATCH','BAD_RESPONSE') and old.get('ts',0)>cutoff and old.get('title')==s.get('title'):continue
@@ -215,6 +220,7 @@ def discover_api(key,token,resolved,known_ids=None,queue_report=None,prior_outco
                 if hint:year=int(hint[1])
                 seconds=duration(v['contentDetails']['duration'])
                 results.append((v,c,title,year,seconds))
+        scan_stats[name]=len(ids)
         print('Channel scanned:',name,len(ids),flush=True)
     def match(x):
         v,c,title,year,seconds=x
@@ -248,22 +254,25 @@ def discover_api(key,token,resolved,known_ids=None,queue_report=None,prior_outco
         outcomes[x[0]['id']]={'status':'MATCHED' if m else 'NO_MATCH','ts':time.time(),'title':titles[x[0]['id']]}
     for failure in q['bad']:
         outcomes[failure['id']]={'status':'BAD_RESPONSE','ts':time.time(),'title':titles[failure['id']],'reason':failure['reason']}
-    if queue_report is not None:queue_report.update(q,video_outcomes=outcomes)
+    if queue_report is not None:queue_report.update(q,video_outcomes=outcomes,scanned_by_channel=scan_stats,scanned_uploads=sum(scan_stats.values()),language_excluded_before_tmdb=language_excluded)
     return [m for _,m in done if m]
 
 def main():
     token=os.getenv('TMDB_READ_TOKEN','').strip()
     key=os.getenv('YOUTUBE_API_KEY','').strip() or os.getenv('GOOGLE_DRIVE_API_KEY','').strip()
     existing=json.loads((DATA/'catalog.json').read_text())
-    rows={m['id']:m for m in existing if eligible_movie(m) and not blocked_br(m.get('source',{}).get('video_id'))}
+    rows={m['id']:m for m in existing if eligible_public_movie(m) and not blocked_br(m.get('source',{}).get('video_id'))}
     for m in rows.values():
         s=m.get('source',{})
         if s.get('type')=='youtube':
             s['region_status']='API_AVAILABLE_BR' if s.get('availability_validation')=='YOUTUBE_API_EMBEDDABLE_BR' else 'UNVERIFIED_BR'
     report={'before':len(rows),'curated_candidates':len(CANDIDATES),'api':'NOT_CONFIGURED','official_page_discovered':0}
     curated={c['video_id']:c for c in CANDIDATES if not blocked_br(c['video_id'])}
-    # Revalidate every already-published YouTube title, not only seed candidates.
-    for m in rows.values():
+    # Unknown-language records are private pipeline candidates, not public movies.
+    review_path=ROOT/'pipeline/language-review.json'
+    review=json.loads(review_path.read_text()) if review_path.exists() else []
+    # Revalidate previously published and pending-language YouTube titles.
+    for m in list(rows.values())+review:
         s=m.get('source',{})
         if s.get('type')=='youtube' and s.get('official_channel') and s.get('video_id'):
             curated.setdefault(s['video_id'],{**m,'video_id':s['video_id'],'channel':s['official_channel'],'evidence':s['rights_evidence']})
@@ -307,6 +316,10 @@ def main():
                 rows.pop('yt-'+c['video_id'],None)
                 rejected.append({'id':c['video_id'],'title':c['title'],'reason':'UNAVAILABLE_OR_REGION_OR_CHANNEL_OR_DURATION'})
                 continue
+            if not preferred_language(video_languages(v)):
+                rows.pop('yt-'+c['video_id'],None)
+                rejected.append({'id':c['video_id'],'title':c['title'],'reason':'NO_DOCUMENTED_PT_ES'})
+                continue
             seconds=duration(v['contentDetails']['duration'])
             if abs(seconds/60-c['runtime'])>max(8,c['runtime']*.12):
                 rows.pop('yt-'+c['video_id'],None)
@@ -337,11 +350,15 @@ def main():
         except RuntimeError as e:report['channel_import_error']=str(e)
     # Deduplicate across source providers and encodings by canonical identity.
     merged={}
+    tmdb_seen=set()
     for m in rows.values():
-        if blocked_br(m.get('source',{}).get('video_id')):continue
+        if not eligible_public_movie(m) or blocked_br(m.get('source',{}).get('video_id')):continue
+        mid=m.get('tmdb_id')
+        if mid is not None and mid in tmdb_seen:continue
         identity=(norm(m.get('original_title') or m['title']),m['year'])
         if identity not in merged or (m.get('source',{}).get('availability_validation')=='YOUTUBE_API_EMBEDDABLE_BR' and merged[identity].get('source',{}).get('availability_validation')!='YOUTUBE_API_EMBEDDABLE_BR'):
             merged[identity]=m
+            if mid is not None:tmdb_seen.add(mid)
     result=sorted(merged.values(),key=lambda m:(norm(m['title']),m['year']))
     if not result:raise RuntimeError('No eligible movies; refusing empty catalog')
     report['catalog']=len(result)

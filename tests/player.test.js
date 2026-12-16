@@ -15,3 +15,6 @@ test('minimum 40 minutes without rounding up',()=>{assert.equal(eligibleRuntime(
 
 import {eligibleYear,eligibleMovie} from '../site/catalog-policy.js';
 test('release year 1965 inclusive',()=>{assert.equal(eligibleYear({year:1964}),false);assert.equal(eligibleYear({}),false);assert.equal(eligibleYear({year:'1965'}),false);assert.equal(eligibleMovie({year:1965,runtime:40}),true);assert.equal(eligibleMovie({year:1965,runtime:39}),false);});
+
+import {eligiblePublicMovie} from '../site/catalog-policy.js';
+test('public catalog requires PT/ES track evidence',()=>{const m={year:2000,runtime:90};assert.equal(eligiblePublicMovie(m),false);assert.equal(eligiblePublicMovie({...m,languages:{audio_languages:['en']}}),false);assert.equal(eligiblePublicMovie({...m,languages:{audio_languages:['es']}}),true);assert.equal(eligiblePublicMovie({...m,languages:{audio_languages:['en'],subtitle_languages:['pt']}}),true);});

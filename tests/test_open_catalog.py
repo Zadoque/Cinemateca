@@ -3,7 +3,7 @@ from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'pipeline'))
 from open_catalog import approved_license,build
-from catalog_policy import eligible_runtime, eligible_year, eligible_movie
+from catalog_policy import eligible_runtime, eligible_year, eligible_movie, eligible_public_movie
 class OpenCatalogTest(unittest.TestCase):
     def test_every_public_record_has_source(self):
         a=json.loads((ROOT/'site/data/catalog.json').read_text())
@@ -12,7 +12,7 @@ class OpenCatalogTest(unittest.TestCase):
         self.assertEqual({m['id'] for m in a},{m['id'] for m in b})
         self.assertEqual(len(a),len({m['id'] for m in a}))
         for m in a:
-            self.assertTrue(eligible_movie(m))
+            self.assertTrue(eligible_public_movie(m))
             self.assertTrue(m['source']['authorized'])
             self.assertTrue(m['source']['rights_evidence'])
             self.assertIn(m['source']['type'],('commons','youtube','drive'))
@@ -51,3 +51,10 @@ class OpenCatalogTest(unittest.TestCase):
         self.assertEqual(len(build([row],{'film.webm':info})),1)
         older=dict(row,year={'value':'1964'})
         self.assertEqual(build([row,older],{'film.webm':info}),[])
+
+    def test_public_language_policy(self):
+        m={'year':2000,'runtime':90}
+        self.assertFalse(eligible_public_movie(m))
+        self.assertFalse(eligible_public_movie({**m,'languages':{'audio_languages':['en']}}))
+        self.assertTrue(eligible_public_movie({**m,'languages':{'audio_languages':['es']}}))
+        self.assertTrue(eligible_public_movie({**m,'languages':{'audio_languages':['en'],'subtitle_languages':['pt']}}))

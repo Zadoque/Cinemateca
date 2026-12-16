@@ -17,6 +17,8 @@ on:
       - 'pipeline/open-seed.json'
       - 'pipeline/official_catalog.py'
       - 'pipeline/video_languages.py'
+      - 'pipeline/catalog_policy.py'
+      - 'pipeline/language-review.json'
       - 'pipeline/channel-candidates.json'
       - 'pipeline/channel_discovery.py'
       - 'pipeline/tmdb_client.py'

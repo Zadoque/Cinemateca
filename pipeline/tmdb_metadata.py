@@ -5,7 +5,7 @@ from pathlib import Path
 from enrich import api,normalize
 from tmdb_client import BudgetExceeded,RetryLater,BadResponse,client
 from retry_queue import run_queue
-from catalog_policy import eligible_movie
+from catalog_policy import eligible_public_movie
 DATA=Path(__file__).resolve().parents[1]/'site/data'
 
 def compatible(m,d):
@@ -58,7 +58,7 @@ def enrich_movie(m,fetch=api):
 def main():
     # The first actual metadata request validates the token; no extra preflight.
     movies=json.loads((DATA/'catalog.json').read_text())
-    if not movies or not all(eligible_movie(m) for m in movies):raise RuntimeError('Catalog policy violation')
+    if not movies or not all(eligible_public_movie(m) for m in movies):raise RuntimeError('Catalog policy violation')
     tasks=[m for m in movies if not (m.get('tmdb_metadata_status')=='MATCHED' and m.get('poster_source')=='TMDB')]
     done,q=run_queue(tasks,enrich_movie,key=lambda m:m['id'],label='TMDB metadata',stats=client().stats,workers=int(os.getenv('TMDB_WORKERS','16')))
     updated={m['id']:out for m,out in done}

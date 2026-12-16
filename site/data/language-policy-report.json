@@ -1,0 +1,25 @@
+{
+  "previous_catalog": 490,
+  "public_catalog": 173,
+  "english_without_pt_es": 283,
+  "other_without_pt_es": 3,
+  "unknown_language": 31,
+  "pt": 120,
+  "es": 53,
+  "scanned_uploads": 6736,
+  "scanned_youtube_channels": 16,
+  "productive_pt_es_channels": 6,
+  "source_run": 49707604778,
+  "source_catalog_commit": "ca56c442a7f8afe06d1cc836b1ddaf8de21ecb07",
+  "source_run_candidates": 1517,
+  "source_run_matches": 384,
+  "source_run_pt_es_priority": 442,
+  "by_source": {
+    "Pelis para Ti": 53,
+    "Europa Filmes": 54,
+    "Filmelier TV BR": 53,
+    "O2 Play": 9,
+    "NetMovies": 2,
+    "Sato Company": 2
+  }
+}

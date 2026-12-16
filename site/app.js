@@ -1,6 +1,6 @@
 import {attachSources, canPlay, renderPlayer} from './player.js';
 import {filterMovies} from './search.js';
-import {eligibleMovie} from './catalog-policy.js';
+import {eligiblePublicMovie} from './catalog-policy.js';
 const $=id=>document.getElementById(id);
 let movies=[], visible=48, onlyFavorites=false, results=[];
 let favorites=new Set();
@@ -52,9 +52,9 @@ $('random').onclick=()=>{if(results.length)details(results[Math.floor(Math.rando
 $('close').onclick=()=>$('detail').close();
 try{
  const r=await fetch('data/catalog.json');if(!r.ok)throw Error('catalog');
- movies=(await r.json()).filter(m=>canPlay(m)&&eligibleMovie(m));
- try{const s=await fetch('data/playable.json');if(s.ok)movies=attachSources(movies,await s.json()).filter(m=>canPlay(m)&&eligibleMovie(m));}catch{}
- $('playable-note').textContent=movies.filter(m=>canPlay(m)&&eligibleMovie(m)).length+' filmes lançados a partir de 1965, de pelo menos 40 minutos, com reprodução integrada e fonte identificada. A disponibilidade pode variar conforme o provedor.';
+ movies=(await r.json()).filter(m=>canPlay(m)&&eligiblePublicMovie(m));
+ try{const s=await fetch('data/playable.json');if(s.ok)movies=attachSources(movies,await s.json()).filter(m=>canPlay(m)&&eligiblePublicMovie(m));}catch{}
+ $('playable-note').textContent=movies.filter(m=>canPlay(m)&&eligiblePublicMovie(m)).length+' filmes lançados a partir de 1965, de pelo menos 40 minutos, em português ou espanhol, com reprodução integrada e fonte identificada. A disponibilidade pode variar conforme o provedor.';
  for(const origin of [...new Set(movies.map(m=>m.source?.collection).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'pt-BR')))$('origin').append(new Option(origin,origin));
  for(const genre of [...new Set(movies.flatMap(m=>m.genres||[]))].sort((a,b)=>a.localeCompare(b,'pt-BR')))$('genre').append(new Option(genre,genre));
  for(const decade of [...new Set(movies.filter(m=>m.year).map(m=>Math.floor(m.year/10)*10))].sort((a,b)=>b-a))$('decade').append(new Option(decade+'–'+(decade+9),decade));
