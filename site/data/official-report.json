@@ -1,7 +1,16 @@
 {
-  "catalog": 15,
-  "initial_official_publications": 8,
+  "before": 15,
   "curated_candidates": 16,
-  "playback_verified": 0,
-  "api": "PENDING_WORKFLOW"
+  "api": "YouTube Data API HTTP 403",
+  "official_page_discovered": 22,
+  "curated_validated": 26,
+  "catalog": 34,
+  "by_source": {
+    "Europa Filmes": 2,
+    "Filmelier TV BR": 20,
+    "Mosfilm": 2,
+    "Museu Mazzaropi": 3,
+    "Wikimedia Commons": 7
+  },
+  "playback_verified": 0
 }
