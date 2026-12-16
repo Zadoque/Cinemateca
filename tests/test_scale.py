@@ -4,7 +4,7 @@ from urllib.error import HTTPError
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'pipeline'))
 from tmdb_client import TMDBClient,BudgetExceeded,RetryLater,BadResponse
 from retry_queue import run_queue
-from channel_discovery import CANDIDATES,accept
+from channel_discovery import CANDIDATES,CHANNEL_CANDIDATES,ORGANIZATION_PROSPECTS,accept
 class ScaleTests(unittest.TestCase):
     def test_candidates(self):
         self.assertGreaterEqual(len(CANDIDATES),100)
@@ -119,3 +119,15 @@ class ScaleTests(unittest.TestCase):
         self.assertTrue(rights_signal('Os conteúdos são completos, 𝗹𝗶𝗰𝗲𝗻𝗰𝗶𝗮𝗱𝗼𝘀, dublados.'))
         self.assertTrue(rights_signal('Film&Clips Película Completa es un canal de Minerva Pictures.'))
         self.assertFalse(rights_signal('Películas gratis en español.'))
+
+    def test_institutional_directory_is_not_playback_permission(self):
+        self.assertGreaterEqual(len(ORGANIZATION_PROSPECTS),200)
+        c=ORGANIZATION_PROSPECTS[0]
+        row={'id':'x','snippet':{'title':c['name'],'description':'Our official channel'},'contentDetails':{'relatedPlaylists':{'uploads':'x'}}}
+        self.assertFalse(accept(c,row))
+    def test_cinenet_network_channel(self):
+        c=next(x for x in CHANNEL_CANDIDATES if x['name']=='CiNENET Brasil')
+        row={'id':c['channel_id'],'snippet':{'title':c['name'],'customUrl':'@CiNENET-BR'},'contentDetails':{'relatedPlaylists':{'uploads':'x'}}}
+        self.assertTrue(accept(c,row))
+        row['snippet']['customUrl']='@unrelated'
+        self.assertFalse(accept(c,row))

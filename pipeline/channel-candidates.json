@@ -168,7 +168,7 @@
   {
     "name": "Peliculas+ | Peliculas Completas En Espanol Latino",
     "group": "Distribuição internacional",
-    "discovery_url": "https://open.subsub.io/channels/peliculasplustv/view",
+    "discovery_url": "https://cinetimes.org/es/sources/",
     "channel_id": null,
     "handle": "@peliculasplustv",
     "status": "CANDIDATE",
@@ -187,10 +187,13 @@
   {
     "name": "Artflix - Pelculas Clsicas",
     "group": "Distribuição internacional",
-    "discovery_url": "https://cinetimes.org/sources/",
+    "discovery_url": "https://cinetimes.org/es/sources/",
     "channel_id": null,
-    "handle": null,
-    "status": "CANDIDATE"
+    "handle": "@artflixpeliculasclasicas",
+    "status": "CANDIDATE",
+    "language_hint": "es",
+    "priority": 0,
+    "scan_pages": 30
   },
   {
     "name": "My Digital Channel _ Films Complets",
@@ -203,10 +206,13 @@
   {
     "name": "Myt Espanol - Peliculas Completas En Espanol",
     "group": "Distribuição internacional",
-    "discovery_url": "https://cinetimes.org/sources/",
+    "discovery_url": "https://cinetimes.org/es/sources/",
     "channel_id": null,
-    "handle": null,
-    "status": "CANDIDATE"
+    "handle": "@mytespanoltv",
+    "status": "CANDIDATE",
+    "language_hint": "es",
+    "priority": 0,
+    "scan_pages": 30
   },
   {
     "name": "TheArchiveMovies",
@@ -243,10 +249,13 @@
   {
     "name": "RPLAY - Pelculas Completas En Espaol",
     "group": "Distribuição internacional",
-    "discovery_url": "https://cinetimes.org/sources/",
-    "channel_id": null,
-    "handle": null,
-    "status": "CANDIDATE"
+    "discovery_url": "https://cinetimes.org/es/sources/",
+    "channel_id": "UCc4YMVGu3MygxfS74Jo9hhw",
+    "handle": "@rplayespanol",
+    "status": "CANDIDATE",
+    "language_hint": "es",
+    "priority": 0,
+    "scan_pages": 30
   },
   {
     "name": "Films 4 You",
@@ -267,10 +276,13 @@
   {
     "name": "ElArchivo",
     "group": "Distribuição internacional",
-    "discovery_url": "https://cinetimes.org/sources/",
+    "discovery_url": "https://cinetimes.org/es/sources/",
     "channel_id": null,
-    "handle": null,
-    "status": "CANDIDATE"
+    "handle": "@elarchivo",
+    "status": "CANDIDATE",
+    "language_hint": "es",
+    "priority": 0,
+    "scan_pages": 30
   },
   {
     "name": "Butaca",
@@ -1602,6 +1614,270 @@
     "status": "CANDIDATE",
     "owner": null,
     "estimated_uploads": null,
+    "scan_pages": 30
+  },
+  {
+    "name": "MáKina Cultural",
+    "group": "Brasil e português",
+    "channel_id": "UC2H8u7uUPBTRPHTQOcdk38w",
+    "handle": null,
+    "discovery_url": "https://www.youtube.com/channel/UC2H8u7uUPBTRPHTQOcdk38w/about",
+    "language_hint": "pt",
+    "priority": 0,
+    "status": "CANDIDATE",
+    "owner": "MáKina Cultural Produções",
+    "scan_pages": 30
+  },
+  {
+    "name": "CINDIE Brasil",
+    "group": "Brasil e português",
+    "channel_id": "UCJIM8E9xYsQR4UUKVLpUN1w",
+    "handle": null,
+    "discovery_url": "https://odmedia.com/news/odmedia-and-cindie-expand-operating-partnership-across-youtube-fast-and-prime-video-channels/",
+    "language_hint": "pt",
+    "priority": 0,
+    "status": "CANDIDATE",
+    "owner": "CINDIE",
+    "scan_pages": 30
+  },
+  {
+    "name": "CINDIE Español",
+    "group": "Cinema em espanhol",
+    "channel_id": "UCIk43JAOwpgW5c33-QS82nw",
+    "handle": "@cindieespanol",
+    "discovery_url": "https://odmedia.com/news/odmedia-and-cindie-expand-operating-partnership-across-youtube-fast-and-prime-video-channels/",
+    "language_hint": "es",
+    "priority": 0,
+    "status": "CANDIDATE",
+    "owner": "CINDIE",
+    "scan_pages": 30
+  },
+  {
+    "name": "CiNENET Brasil",
+    "group": "Brasil e português",
+    "channel_id": "UC_lYvxw7nvmBtFAPTZsHiJw",
+    "handle": "@CiNENET-BR",
+    "discovery_url": "https://ucm.one/en/cinenet/",
+    "language_hint": "pt",
+    "priority": 0,
+    "status": "CANDIDATE",
+    "owner": "UCM.ONE",
+    "scan_pages": 30
+  },
+  {
+    "name": "CiNENET Portugal",
+    "group": "Brasil e português",
+    "channel_id": null,
+    "handle": "@CiNENET-PT",
+    "discovery_url": "https://ucm.one/en/cinenet/",
+    "language_hint": "pt",
+    "priority": 0,
+    "status": "CANDIDATE",
+    "owner": "UCM.ONE",
+    "scan_pages": 30
+  },
+  {
+    "name": "CiNENET España",
+    "group": "Cinema em espanhol",
+    "channel_id": null,
+    "handle": "@CiNENET-ES",
+    "discovery_url": "https://ucm.one/en/cinenet/",
+    "language_hint": "es",
+    "priority": 0,
+    "status": "CANDIDATE",
+    "owner": "UCM.ONE",
+    "scan_pages": 30
+  },
+  {
+    "name": "CiNENET México",
+    "group": "Cinema em espanhol",
+    "channel_id": null,
+    "handle": "@CiNENET-MX",
+    "discovery_url": "https://ucm.one/en/cinenet/",
+    "language_hint": "es",
+    "priority": 0,
+    "status": "CANDIDATE",
+    "owner": "UCM.ONE",
+    "scan_pages": 30
+  },
+  {
+    "name": "CiNENET Latino",
+    "group": "Cinema em espanhol",
+    "channel_id": "UCPX0EO7bpnsSVNFFYQGjFKw",
+    "handle": "@CiNENET-LA",
+    "discovery_url": "https://ucm.one/en/cinenet/",
+    "language_hint": "es",
+    "priority": 0,
+    "status": "CANDIDATE",
+    "owner": "UCM.ONE",
+    "scan_pages": 30
+  },
+  {
+    "name": "Suspenso Channel",
+    "group": "Cinema em espanhol",
+    "channel_id": null,
+    "handle": "@suspensochannel",
+    "discovery_url": "https://channeldb.com/es/c/@cantodelcine/similar",
+    "language_hint": "es",
+    "priority": 1,
+    "status": "CANDIDATE",
+    "owner": null,
+    "scan_pages": 30
+  },
+  {
+    "name": "Pelixo",
+    "group": "Cinema em espanhol",
+    "channel_id": null,
+    "handle": "@pelixo.peliculas",
+    "discovery_url": "https://channeldb.com/es/c/@cantodelcine/similar",
+    "language_hint": "es",
+    "priority": 1,
+    "status": "CANDIDATE",
+    "owner": null,
+    "scan_pages": 30
+  },
+  {
+    "name": "MILLION DOLLAR CINEMA STUDIO",
+    "group": "Cinema em espanhol",
+    "channel_id": null,
+    "handle": "@milliondollarcinemastudio",
+    "discovery_url": "https://channeldb.com/es/c/@cantodelcine/similar",
+    "language_hint": "es",
+    "priority": 1,
+    "status": "CANDIDATE",
+    "owner": null,
+    "scan_pages": 30
+  },
+  {
+    "name": "Panda Cine",
+    "group": "Cinema em espanhol",
+    "channel_id": null,
+    "handle": "@panda_cine",
+    "discovery_url": "https://channeldb.com/es/c/@cantodelcine/similar",
+    "language_hint": "es",
+    "priority": 1,
+    "status": "CANDIDATE",
+    "owner": null,
+    "scan_pages": 30
+  },
+  {
+    "name": "Mundo Película",
+    "group": "Cinema em espanhol",
+    "channel_id": null,
+    "handle": "@mundopelicula-yx1jj",
+    "discovery_url": "https://channeldb.com/es/c/@cantodelcine/similar",
+    "language_hint": "es",
+    "priority": 1,
+    "status": "CANDIDATE",
+    "owner": null,
+    "scan_pages": 30
+  },
+  {
+    "name": "Películas de la Libertad",
+    "group": "Cinema em espanhol",
+    "channel_id": null,
+    "handle": "@peliculasdelalibertad",
+    "discovery_url": "https://channeldb.com/es/c/@cantodelcine/similar",
+    "language_hint": "es",
+    "priority": 1,
+    "status": "CANDIDATE",
+    "owner": null,
+    "scan_pages": 30
+  },
+  {
+    "name": "La Filmecueva",
+    "group": "Cinema em espanhol",
+    "channel_id": null,
+    "handle": "@lafilmecueva",
+    "discovery_url": "https://channeldb.com/es/c/@cantodelcine/similar",
+    "language_hint": "es",
+    "priority": 1,
+    "status": "CANDIDATE",
+    "owner": null,
+    "scan_pages": 30
+  },
+  {
+    "name": "Puerta del Sol Cine",
+    "group": "Cinema em espanhol",
+    "channel_id": null,
+    "handle": "@puertadelsolcine",
+    "discovery_url": "https://channeldb.com/es/c/@cantodelcine/similar",
+    "language_hint": "es",
+    "priority": 1,
+    "status": "CANDIDATE",
+    "owner": null,
+    "scan_pages": 30
+  },
+  {
+    "name": "Film Plus Action Español",
+    "group": "Cinema em espanhol",
+    "channel_id": null,
+    "handle": "@filmplusactionespanol",
+    "discovery_url": "https://channeldb.com/es/c/@cantodelcine/similar",
+    "language_hint": "es",
+    "priority": 1,
+    "status": "CANDIDATE",
+    "owner": null,
+    "scan_pages": 30
+  },
+  {
+    "name": "Películas Globales ES",
+    "group": "Cinema em espanhol",
+    "channel_id": null,
+    "handle": "@peliculasglobaleses",
+    "discovery_url": "https://channeldb.com/es/c/@cantodelcine/similar",
+    "language_hint": "es",
+    "priority": 1,
+    "status": "CANDIDATE",
+    "owner": null,
+    "scan_pages": 30
+  },
+  {
+    "name": "Vertex Lane",
+    "group": "Cinema em espanhol",
+    "channel_id": null,
+    "handle": "@vertexlane",
+    "discovery_url": "https://channeldb.com/es/c/@cantodelcine/similar",
+    "language_hint": "es",
+    "priority": 1,
+    "status": "CANDIDATE",
+    "owner": null,
+    "scan_pages": 30
+  },
+  {
+    "name": "Fulgor Cine",
+    "group": "Cinema em espanhol",
+    "channel_id": null,
+    "handle": "@fulgorcine",
+    "discovery_url": "https://channeldb.com/es/c/@cantodelcine/similar",
+    "language_hint": "es",
+    "priority": 1,
+    "status": "CANDIDATE",
+    "owner": null,
+    "scan_pages": 30
+  },
+  {
+    "name": "GranPlano TV",
+    "group": "Cinema em espanhol",
+    "channel_id": null,
+    "handle": "@granplano_tv",
+    "discovery_url": "https://channeldb.com/es/c/@cantodelcine/similar",
+    "language_hint": "es",
+    "priority": 1,
+    "status": "CANDIDATE",
+    "owner": null,
+    "scan_pages": 30
+  },
+  {
+    "name": "Canto del Cine",
+    "group": "Cinema em espanhol",
+    "channel_id": null,
+    "handle": "@cantodelcine",
+    "discovery_url": "https://channeldb.com/es/c/@cantodelcine/similar",
+    "language_hint": "es",
+    "priority": 1,
+    "status": "CANDIDATE",
+    "owner": null,
     "scan_pages": 30
   }
 ]

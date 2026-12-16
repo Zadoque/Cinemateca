@@ -53,3 +53,7 @@ O catálogo público admite somente versões com áudio ou legenda documentados 
 ### Pesquisa direcionada PT/ES
 
 Adicionadas 36 fontes candidatas e corrigidos 3 registros existentes com endereços pesquisados. Prioridade para IDs/handles diretos, evitando consumir cota de busca em nomes antes de resolver fontes identificadas. Fontes especializadas podem escanear até 1.500 uploads; os demais candidatos continuam limitados a 300. A lista não representa aprovação automática: identidade e sinais de distribuição/licenciamento no canal continuam obrigatórios. Declarações em espanhol e português, inclusive Unicode estilizado, são reconhecidas. Evidência de idioma permanece por vídeo.
+
+### Expansão ibero-americana — fontes e prospectos
+
+22 novos candidatos a canais e 5 correções de handles/IDs. Mais 241 organizações identificadas nominalmente em associações e diretórios de cinema, separadas em pipeline/organization-prospects.json. Essas organizações NÃO são canais confirmados; resolução por nome exato e sinal de direitos continua obrigatória. UCM.ONE/CiNENET e CINDIE possuem evidências institucionais específicas e identificadores pesquisados. Consultas YouTube têm cadência de no máximo 2,5/s, buscas por nome no máximo uma a cada dois segundos e 20 por execução, interrompidas em caso de HTTP 429. A descoberta preserva os canais já resolvidos. As regras de idioma, região, duração, data e deduplicação não mudaram.

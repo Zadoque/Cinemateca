@@ -49,7 +49,16 @@ def available_video(v,channel_id):
       and s.get('liveBroadcastContent','none')=='none' and c.get('contentRating',{}).get('ytRating')!='ytAgeRestricted'
       and ('allowed' not in region or 'BR' in region['allowed']) and 'BR' not in region.get('blocked',[])
       and duration(c.get('duration'))>=MIN_RUNTIME_SECONDS)
+_last_yt_request=0.
+_last_yt_search=0.
 def yt(api,key,**params):
+    global _last_yt_request,_last_yt_search
+    now=time.monotonic()
+    wait=max(0,.4-(now-_last_yt_request))
+    if api=='search':wait=max(wait,2-(now-_last_yt_search))
+    if wait:time.sleep(wait)
+    _last_yt_request=time.monotonic()
+    if api=='search':_last_yt_search=_last_yt_request
     try:return read_url('https://www.googleapis.com/youtube/v3/'+api,{'key':key,**params})
     except HTTPError as e:
         # Never echo a request URL containing the credential.
