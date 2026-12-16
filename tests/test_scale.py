@@ -139,3 +139,30 @@ class ScaleTests(unittest.TestCase):
         inactive=json.loads((root/'pipeline/archived-channels.json').read_text())
         active=CANDIDATES+json.loads((root/'pipeline/official-channels.json').read_text())
         self.assertFalse({norm(c['name']) for c in inactive}&{norm(c['name']) for c in active})
+
+    def test_channel_batch_and_pending_rotation(self):
+        from unittest.mock import patch
+        from channel_discovery import resolve_candidates
+        candidates=[{'name':'Studio '+str(i),'group':'test','discovery_url':'https://example.org','channel_id':'id'+str(i)} for i in range(51)]
+        candidates.extend({'name':'Pending '+str(i),'group':'test','discovery_url':'https://example.org','priority':0 if i==0 else 2} for i in range(42))
+        calls=[]
+        def yt(api,key,**kw):
+            calls.append((api,kw))
+            if api=='channels':
+                return {'items':[{'id':i,'snippet':{'title':'Studio '+i[2:],'description':'All movies legally licensed'},'contentDetails':{'relatedPlaylists':{'uploads':'up'+i}}} for i in kw['id'].split(',')]}
+            return {'items':[]}
+        with patch('channel_discovery.CANDIDATES',candidates):
+            approved,registry=resolve_candidates('key',yt,{'Pending 0':{'attempts':4,'status':'NOT_RESOLVED'}},set())
+        self.assertEqual(len(approved),51)
+        self.assertEqual(sum(a=='channels' for a,_ in calls),2)
+        names=[p['q'] for a,p in calls if a=='search']
+        self.assertEqual(len(names),40)
+        self.assertNotIn('Pending 0',names)
+        self.assertEqual(registry['Pending 1']['attempts'],1)
+
+    def test_researched_id_needs_identity(self):
+        c={'name':'Studio A','channel_id':'id','research_source':'gemini'}
+        row={'id':'id','snippet':{'title':'Unrelated','description':'All movies legally licensed'},'contentDetails':{'relatedPlaylists':{'uploads':'up'}}}
+        self.assertFalse(accept(c,row))
+        row['snippet']['title']='Studio A'
+        self.assertTrue(accept(c,row))

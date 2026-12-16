@@ -18,6 +18,9 @@ def accept(candidate,row):
     s=row.get('snippet',{})
     # Exact directory name OR explicitly researched channel ID/handle; require a live rights statement.
     identity=(candidate.get('channel_id')==row.get('id') or (candidate.get('handle') and norm(candidate['handle'])==norm(s.get('customUrl',''))) or exact_name(candidate,row))
+    # A researched ID alone does not prove a Gemini-proposed channel's identity.
+    if candidate.get('research_source'):
+        identity=identity and (exact_name(candidate,row) or bool(candidate.get('handle') and norm(candidate['handle'])==norm(s.get('customUrl',''))))
     # Explicitly linked channels from a distributor's own network page, not generic directory memberships.
     official_ucm={'@cinenet-br','@cinenet-pt','@cinenet-es','@cinenet-mx','@cinenet-la'}
     corroborated=(candidate.get('discovery_url')=='https://ucm.one/en/cinenet/' and (candidate.get('handle') or '').lower() in official_ucm and norm(s.get('customUrl',''))==norm(candidate.get('handle')))
@@ -26,39 +29,60 @@ def accept(candidate,row):
     return bool(identity and (corroborated or rights_signal(s.get('description',''))) and row.get('contentDetails',{}).get('relatedPlaylists',{}).get('uploads'))
 def resolve_candidates(key,yt,prior,used):
     registry={c['name']:{**prior.get(c['name'],{}),'group':c['group'],'discovery_url':c['discovery_url']} for c in CANDIDATES}
-    approved={};searches=0;search_paused=False
-    # Reuse prior resolved IDs and alternate pending sources on each run.
+    approved={}
     def language_priority(c):
         name=norm(c['name'])
         return 0 if c.get('language_hint') in ('pt','es') or c.get('group')=='Brasil e português' or re.search(r'espa[nñ]?[oó]l|pel[ií]culas|pel[ií]s|latino|castellano|portugu[eê]s|brasil',name) else 1
-    order=sorted(CANDIDATES,key=lambda c:(not bool(c.get('channel_id') or c.get('handle') or prior.get(c['name'],{}).get('channel_id')),language_priority(c),c.get('priority',2),prior.get(c['name'],{}).get('attempts',0),CANDIDATES.index(c)))
-    for c in order:
-        n=c['name'];r=registry[n];cid=c.get('channel_id') or r.get('channel_id')
+    def process(c,items):
+        n=c['name'];r=registry[n]
+        r['attempts']=r.get('attempts',0)+1
+        r.pop('error',None)
+        choices=[x for x in items if accept(c,x)]
+        if len(choices)!=1:
+            r['status']='RIGHTS_OR_IDENTITY_REVIEW' if items else 'NOT_RESOLVED'
+            return
+        x=choices[0];cid=x['id'];r['channel_id']=cid
+        if cid in used:r['status']='DUPLICATE_CHANNEL';return
+        used.add(cid)
+        r['status']='APPROVED_CHANNEL_SIGNAL'
+        approved[n]={'name':n,'channel_id':cid,'uploads':x['contentDetails']['relatedPlaylists']['uploads'],'evidence':c['discovery_url'] if c.get('owner') in ('UCM.ONE','CINDIE') else 'https://www.youtube.com/channel/'+cid+'/about','discovery_url':c['discovery_url'],'scan_pages':c.get('scan_pages',6)}
+    def failed(c,e):
+        r=registry[c['name']]
+        r['status']='API_ERROR';r['error']=str(e)
+    def cid(c):return c.get('channel_id') or prior.get(c['name'],{}).get('channel_id')
+    # Revalidate known IDs in batches; never use an old approval as live evidence.
+    known=sorted((c for c in CANDIDATES if cid(c)),key=lambda c:(prior.get(c['name'],{}).get('status')!='APPROVED_CHANNEL_SIGNAL',language_priority(c),c.get('priority',2)))
+    stopped=False
+    for start in range(0,len(known),50):
+        batch=known[start:start+50]
         try:
-            if cid:items=yt('channels',key,part='id,snippet,contentDetails',id=cid).get('items',[])
-            elif c.get('handle'):items=yt('channels',key,part='id,snippet,contentDetails',forHandle=c['handle']).get('items',[])
-            elif not search_paused and searches<20:
-                searches+=1
-                hits=yt('search',key,part='snippet',type='channel',q=n,maxResults=5).get('items',[])
-                ids=[x['id']['channelId'] for x in hits if norm(x.get('snippet',{}).get('title',''))==norm(n)]
-                items=yt('channels',key,part='id,snippet,contentDetails',id=','.join(ids)).get('items',[]) if ids else []
-            else:
-                r.setdefault('status','PENDING_QUOTA');continue
-            r['attempts']=r.get('attempts',0)+1
-            choices=[x for x in items if accept(c,x)]
-            if len(choices)!=1:
-                r['status']='RIGHTS_OR_IDENTITY_REVIEW' if items else 'NOT_RESOLVED'
-                continue
-            x=choices[0];cid=x['id'];r['channel_id']=cid
-            if cid in used:r['status']='DUPLICATE_CHANNEL';continue
-            used.add(cid)
-            r['status']='APPROVED_CHANNEL_SIGNAL'
-            r.pop('error',None)
-            approved[n]={'name':n,'channel_id':cid,'uploads':x['contentDetails']['relatedPlaylists']['uploads'],'evidence':c['discovery_url'] if c.get('owner') in ('UCM.ONE','CINDIE') else 'https://www.youtube.com/channel/'+cid+'/about','discovery_url':c['discovery_url'],'scan_pages':c.get('scan_pages',6)}
+            ids=list(dict.fromkeys(cid(c) for c in batch))
+            items=yt('channels',key,part='id,snippet,contentDetails',id=','.join(ids)).get('items',[])
+            by_id={x['id']:x for x in items}
+            for c in batch:process(c,[by_id[cid(c)]] if cid(c) in by_id else [])
         except RuntimeError as e:
-            r['status']='API_ERROR'
-            r['error']=str(e)
-            if 'HTTP 429' in str(e):search_paused=True
-            if 'quota' in str(e).lower():break
-    for r in registry.values():r.setdefault('status','PENDING')
+            for c in batch:failed(c,e)
+            stopped=True
+            break
+    # Handle lookup is cheap. A name search is expensive and must rotate across
+    # never-attempted candidates before retrying the same unsuccessful names.
+    pending=sorted((c for c in CANDIDATES if not cid(c)),key=lambda c:(not bool(c.get('handle')),prior.get(c['name'],{}).get('attempts',0),language_priority(c),c.get('priority',2)))
+    searches=0
+    for c in pending:
+        if stopped:break
+        try:
+            if c.get('handle'):
+                items=yt('channels',key,part='id,snippet,contentDetails',forHandle=c['handle']).get('items',[])
+            elif searches<40:
+                searches+=1
+                hits=yt('search',key,part='snippet',type='channel',q=c['name'],maxResults=5).get('items',[])
+                ids=list(dict.fromkeys(x['id']['channelId'] for x in hits if norm(x.get('snippet',{}).get('title',''))==norm(c['name'])))
+                items=yt('channels',key,part='id,snippet,contentDetails',id=','.join(ids)).get('items',[]) if ids else []
+            else:continue
+            process(c,items)
+        except RuntimeError as e:
+            failed(c,e)
+            # Do not hammer the API during quota/rate/network failures.
+            stopped=True
+    for r in registry.values():r.setdefault('status','PENDING_QUOTA')
     return approved,registry

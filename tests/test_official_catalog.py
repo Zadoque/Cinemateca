@@ -36,3 +36,27 @@ class OfficialCatalogTest(unittest.TestCase):
         c={'video_id':'Q3hBLv-HLEc','title':'Test','year':1979,'runtime':162,'channel':'Mosfilm','evidence':'https://www.mosfilm.ru/'}
         self.assertEqual(candidate_record(c)['source']['region_status'],'UNVERIFIED_BR')
         self.assertEqual(candidate_record(c,9720,'YOUTUBE_API_EMBEDDABLE_BR')['source']['region_status'],'API_AVAILABLE_BR')
+
+    def test_marketing_title_cleanup(self):
+        from official_catalog import title_options
+        self.assertEqual(clean_video_title('🎬 Americano 🎞️ Filme Completo Dublado 🎞️ Filme de COMÉDIA | VideoFlix','Video Flix'),('Americano',None))
+        self.assertEqual(clean_video_title('Super Urso (2019) • Filme Completo | Cine Família','Cine Família'),('Super Urso',2019))
+        self.assertIn('The Perfect Wave',title_options('A Onda Perfeita // Filme Completo Dublado','Título Original: The Perfect Wave','Film Plus Family'))
+
+    def test_tmdb_homonym_runtime_disambiguation(self):
+        from unittest.mock import patch
+        from official_catalog import tmdb_match
+        def api(path,**kwargs):
+            if path=='search/movie':
+                return {'results':[{'id':i,'title':'Test Film','release_date':'2000-01-01'} for i in (1,2)]}
+            mid=int(path.split('/')[-1])
+            return {'id':mid,'title':'Test Film','original_title':'Test Film','release_date':'2000-01-01','runtime':90 if mid==1 else 145,'genres':[]}
+        with patch('official_catalog.tmdb_api',side_effect=api):
+            self.assertEqual(tmdb_match('Test Film',2000,91,'token')['tmdb_id'],1)
+            self.assertIsNone(tmdb_match('Test Film',1960,91,'token'))
+        def ambiguous(path,**kwargs):
+            row=api(path,**kwargs)
+            if path!='search/movie':row['runtime']=90
+            return row
+        with patch('official_catalog.tmdb_api',side_effect=ambiguous):
+            self.assertIsNone(tmdb_match('Test Film',2000,91,'token'))

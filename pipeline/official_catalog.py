@@ -155,6 +155,13 @@ def parse_filmelier_page(soup,page):
     runtime=int(r[1] or 0)*60+int(r[2])
     if int(yr[1])<1965 or runtime<40:return None
     return {'video_id':next(iter(found)),'title':name.get_text(strip=True),'original_title':orig[1].strip() if orig else name.get_text(strip=True),'production_year':int(yr[1]),'runtime':runtime,'channel':'Filmelier TV BR','evidence':page,'discovery':'official_title_page'}
+MATCH_VERSION=2
+RECOVERY_LIMIT=750
+def title_text(value):
+    # Preserve letters/numbers, internal punctuation and accents; strip decorative
+    # Unicode symbols at the edges (not parts of film names).
+    return re.sub(r'^[^\w]+|[^\w]+$','',value.strip(),flags=re.UNICODE).strip()
+
 def clean_video_title(title,channel):
     if EXCLUDE.search(title):return None
     if channel=='Korean Classic Film':
@@ -163,42 +170,71 @@ def clean_video_title(title,channel):
         return re.sub(r'\s*\([^)]*\)\s*$','',m[2]).strip(),int(m[1])
     if not FULL.search(title):return None
     title=re.sub(r'^\[4K\]\s*','',title,flags=re.I)
-    title=re.split(r'\s*\|\s*|\s+-\s+(?:filme|full|pel[ií]cula|dublado|legendado)',title,maxsplit=1,flags=re.I)[0]
-    title=FULL.sub('',title).strip(' -:|')
+    # Pipe, double slash and promotional bullets are common distributor formats.
+    title=re.split(r'\s*(?:\||//|[•🎬🎞🧨])\s*|\s+-\s+(?:filme|full|pel[ií]cula|dublado|legendado)',title_text(title),maxsplit=1,flags=re.I)[0]
+    title=FULL.sub('',title)
     title=re.sub(r'^Mazzaropi\s*-\s*','',title,flags=re.I)
     y=re.search(r'\((19\d{2}|20\d{2})\)',title)
-    if y:title=title[:y.start()].strip()
+    if y:title=title[:y.start()]
+    title=title_text(title)
     return (title,int(y[1]) if y else None) if len(title)>=3 else None
+
+def title_options(title,description,channel):
+    options=[]
+    # Only structured original/localized-title declarations are trusted as
+    # additional queries; never use an arbitrary cast name as a film title.
+    for m in re.finditer(r'^\s*(?:t[ií]tulo original|original title|t[ií]tulo em portugu[eê]s|t[ií]tulo en espa[nñ]ol|t[ií]tulo de la pel[ií]cula)\s*:\s*([^\r\n]{3,150})',description or '',re.I|re.M):
+        value=title_text(m[1])
+        if value and not EXCLUDE.search(value):options.append(value)
+    cleaned=clean_video_title(title,channel)
+    if cleaned:options.append(cleaned[0])
+    # A literal segment preceding the full-film label is preferable to the
+    # marketing headline, e.g. "Watch now | Mortdecai | Filme Completo".
+    parts=re.split(r'\s*(?:\||//|[•🎬🎞🧨])\s*',title)
+    for i,p in enumerate(parts):
+        if i and FULL.search(p):
+            v=title_text(re.sub(r'\s*\((?:19|20)\d{2}\)\s*$','',parts[i-1]))
+            if len(v)>=3 and not FULL.search(v) and not EXCLUDE.search(v):options.append(v)
+    return list(dict.fromkeys(options))[:3]
+
 def tmdb_match(title,year_hint,runtime,token,original=None,prefer_spanish=False):
     if not token:return None
-    headers={'Authorization':'Bearer '+token}
-    query=original or title
-    try:
-        keys={norm(title),norm(query)}
-        matches=[]
-        # Spanish localized title search, only for Spanish-language candidates.
-        for locale in (('es-MX','es-ES','pt-BR') if prefer_spanish else ('pt-BR',)):
+    keys={norm(title),norm(original or title)}-{''}
+    locales=('es-MX','es-ES','pt-BR') if prefer_spanish else ('pt-BR','pt-PT')
+    for query in dict.fromkeys((original or title,title)):
+        for locale in locales:
             data=tmdb_api('search/movie',query=query,language=locale,include_adult='false')
-            matches=[]
+            matches={}
             for row in data.get('results',[]):
                 if not keys.intersection({norm(row.get('title')),norm(row.get('original_title'))}):continue
                 if not re.match(r'\d{4}',row.get('release_date') or ''):continue
                 year=int(row['release_date'][:4])
                 if year<1965 or (year_hint and abs(year-year_hint)>1):continue
-                matches.append(row)
-            if len(matches)==1:break
-            if len(matches)>1:return None
-        if len(matches)!=1:return None
-        d=tmdb_api('movie/'+str(matches[0]['id']),language='pt-BR',append_to_response='credits,keywords,images',include_image_language='pt,en,null')
-        minutes=d.get('runtime') or 0
-        if minutes<40 or abs(minutes-runtime)>max(8,minutes*.12):return None
-        return {'title':d.get('title') or title,'original_title':d.get('original_title') or query,'year':int(d['release_date'][:4]),'runtime':runtime,'genres':[g['name'] for g in d.get('genres',[])],'tmdb_id':d['id'],'poster':'https://image.tmdb.org/t/p/w342'+d['poster_path'] if d.get('poster_path') else None}
-    except (HTTPError,URLError,TimeoutError,ValueError,KeyError):return None
+                matches[row['id']]=row
+            # Reject very broad homonyms rather than guessing or spending
+            # an unbounded number of requests.
+            if len(matches)>4:return None
+            valid=[]
+            for mid in matches:
+                d=tmdb_api('movie/'+str(mid),language='pt-BR',append_to_response='credits,keywords,images',include_image_language='pt,en,null')
+                minutes=d.get('runtime') or 0
+                date=d.get('release_date') or ''
+                if not re.match(r'\d{4}',date):continue
+                year=int(date[:4])
+                if d.get('id')!=mid or year<1965 or (year_hint and abs(year-year_hint)>1):continue
+                if minutes<40 or abs(minutes-runtime)>max(8,minutes*.12):continue
+                valid.append(d)
+            if len(valid)>1:return None
+            if len(valid)==1:
+                d=valid[0]
+                return {'title':d.get('title') or title,'original_title':d.get('original_title') or query,'year':int(d['release_date'][:4]),'runtime':runtime,'genres':[g['name'] for g in d.get('genres',[])],'tmdb_id':d['id'],'poster':'https://image.tmdb.org/t/p/w342'+d['poster_path'] if d.get('poster_path') else None}
+    return None
 def discover_api(key,token,resolved,known_ids=None,queue_report=None,prior_outcomes=None):
     results=[]
     seen_video=set(known_ids or ())
     scan_stats={}
     language_excluded=0
+    recovery_count=0
     prior_outcomes=prior_outcomes or {}
     cutoff=time.time()-7*86400
     for name,c in resolved.items():
@@ -220,12 +256,14 @@ def discover_api(key,token,resolved,known_ids=None,queue_report=None,prior_outco
                     continue
                 s=v['snippet']
                 old=prior_outcomes.get(v['id'],{})
-                if old.get('status') in ('NO_MATCH','BAD_RESPONSE') and old.get('ts',0)>cutoff and old.get('title')==s.get('title'):continue
+                if old.get('ts',0)>cutoff and old.get('title')==s.get('title'):
+                    if old.get('status')=='BAD_RESPONSE':continue
+                    if old.get('status')=='NO_MATCH' and old.get('match_version',1)>=MATCH_VERSION:continue
                 t=clean_video_title(s.get('title',''),name)
                 if not t:continue
                 title,year=t
                 desc=s.get('description','')
-                hint=re.search(r'(?:Year of production|Ano de produ[cç][aã]o|Ano de lan[cç]amento)\s*:\s*(\d{4})',desc,re.I)
+                hint=re.search(r'(?:Year of production|Ano de produ[cç][aã]o|Ano de lan[cç]amento|Año de producci[oó]n|Año de estreno)\s*:\s*(\d{4})',desc,re.I)
                 if hint:year=int(hint[1])
                 seconds=duration(v['contentDetails']['duration'])
                 results.append((v,c,title,year,seconds))
@@ -234,11 +272,11 @@ def discover_api(key,token,resolved,known_ids=None,queue_report=None,prior_outco
     def match(x):
         v,c,title,year,seconds=x
         # Marketing titles often put the actual film after a pipe.
-        options=[title]+[p.strip() for p in v['snippet'].get('title','').split('|') if not FULL.search(p) and 2<len(p.strip())<100]
+        options=title_options(v['snippet'].get('title',''),v['snippet'].get('description',''),c['name'])
         info=video_languages(v)
         spanish='es' in info['audio_languages'] or 'es' in info['subtitle_languages']
         data=None
-        for option in list(dict.fromkeys(options))[:3]:
+        for option in options:
             data=tmdb_match(option,year,seconds/60,token,prefer_spanish=spanish)
             if data:break
         if not data:return None
@@ -254,16 +292,32 @@ def discover_api(key,token,resolved,known_ids=None,queue_report=None,prior_outco
             ordered.append(buckets[name].pop(0))
             if not buckets[name]:del buckets[name]
     # Stable priority: Portuguese/Spanish evidence first, then other/unknown; preserve round-robin.
-    ordered.sort(key=lambda x:not preferred_language(video_languages(x[0])))
+    # Fresh candidates retain precedence; recover old negatives gradually.
+    fresh=[];recovery=[]
+    for x in ordered:
+        old=prior_outcomes.get(x[0]['id'],{})
+        if old.get('status')=='NO_MATCH' and old.get('match_version',1)<MATCH_VERSION:recovery.append(x)
+        else:fresh.append(x)
+    selected_recovery=recovery[:RECOVERY_LIMIT]
+    recovery_count=len(selected_recovery)
+    # Interleave recovery with fresh candidates so either class can progress
+    # even when the shared TMDB budget is reached.
+    ordered=[]
+    from collections import deque
+    f=deque(fresh);r=deque(selected_recovery)
+    while f or r:
+        for _ in range(3):
+            if f:ordered.append(f.popleft())
+        if r:ordered.append(r.popleft())
     print('TMDB matching started:',len(ordered),'candidates;',sum(preferred_language(video_languages(x[0])) for x in ordered),'PT/ES priority',flush=True)
     done,q=run_queue(ordered,match,key=lambda x:x[0]['id'],label='TMDB discovery',stats=tmdb_client().stats,workers=int(os.getenv('TMDB_WORKERS','16')))
     outcomes={vid:o for vid,o in prior_outcomes.items() if o.get('ts',0)>cutoff}
     titles={x[0]['id']:x[0]['snippet'].get('title') for x in ordered}
     for x,m in done:
-        outcomes[x[0]['id']]={'status':'MATCHED' if m else 'NO_MATCH','ts':time.time(),'title':titles[x[0]['id']]}
+        outcomes[x[0]['id']]={'status':'MATCHED' if m else 'NO_MATCH','ts':time.time(),'title':titles[x[0]['id']],'match_version':MATCH_VERSION}
     for failure in q['bad']:
-        outcomes[failure['id']]={'status':'BAD_RESPONSE','ts':time.time(),'title':titles[failure['id']],'reason':failure['reason']}
-    if queue_report is not None:queue_report.update(q,video_outcomes=outcomes,scanned_by_channel=scan_stats,scanned_uploads=sum(scan_stats.values()),language_excluded_before_tmdb=language_excluded)
+        outcomes[failure['id']]={'status':'BAD_RESPONSE','ts':time.time(),'title':titles[failure['id']],'reason':failure['reason'],'match_version':MATCH_VERSION}
+    if queue_report is not None:queue_report.update(q,video_outcomes=outcomes,scanned_by_channel=scan_stats,scanned_uploads=sum(scan_stats.values()),language_excluded_before_tmdb=language_excluded,match_version=MATCH_VERSION,recovery_queued=recovery_count,recovery_waiting=max(0,len(recovery)-recovery_count))
     return [m for _,m in done if m]
 
 def main():
