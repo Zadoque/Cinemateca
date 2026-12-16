@@ -1,7 +1,8 @@
 {
   "mode": "open-only",
+  "minimum_release_year": 1965,
   "minimum_runtime_minutes": 40,
-  "previous_count": 1607,
-  "catalog_count": 707,
-  "removed": 900
+  "previous_count": 707,
+  "catalog_count": 7,
+  "removed": 700
 }

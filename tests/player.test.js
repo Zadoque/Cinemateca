@@ -12,3 +12,6 @@ test('Commons native video accepts only known media origins',()=>{assert.equal(c
 
 import {eligibleRuntime} from '../site/catalog-policy.js';
 test('minimum 40 minutes without rounding up',()=>{assert.equal(eligibleRuntime({runtime:39}),false);assert.equal(eligibleRuntime({runtime:40,duration_seconds:2399.999}),false);assert.equal(eligibleRuntime({runtime:40,duration_seconds:2400}),true);assert.equal(eligibleRuntime({}),false);});
+
+import {eligibleYear,eligibleMovie} from '../site/catalog-policy.js';
+test('release year 1965 inclusive',()=>{assert.equal(eligibleYear({year:1964}),false);assert.equal(eligibleYear({}),false);assert.equal(eligibleYear({year:'1965'}),false);assert.equal(eligibleMovie({year:1965,runtime:40}),true);assert.equal(eligibleMovie({year:1965,runtime:39}),false);});

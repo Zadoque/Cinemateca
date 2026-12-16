@@ -3,7 +3,7 @@ from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'pipeline'))
 from open_catalog import approved_license,build
-from catalog_policy import eligible_runtime
+from catalog_policy import eligible_runtime, eligible_year, eligible_movie
 class OpenCatalogTest(unittest.TestCase):
     def test_every_public_record_has_source(self):
         a=json.loads((ROOT/'site/data/catalog.json').read_text())
@@ -12,7 +12,7 @@ class OpenCatalogTest(unittest.TestCase):
         self.assertEqual({m['id'] for m in a},{m['id'] for m in b})
         self.assertEqual(len(a),len({m['id'] for m in a}))
         for m in a:
-            self.assertTrue(eligible_runtime(m))
+            self.assertTrue(eligible_movie(m))
             self.assertTrue(m['source']['authorized'])
             self.assertTrue(m['source']['rights_evidence'])
             self.assertIn(m['source']['type'],('commons','youtube','drive'))
@@ -22,8 +22,8 @@ class OpenCatalogTest(unittest.TestCase):
         self.assertIsNone(approved_license({'LicenseUrl':{'value':'https://example.org/cc'}},1920))
         self.assertTrue(approved_license({'LicenseUrl':{'value':'https://creativecommons.org/licenses/by/4.0/'}},2020))
     def test_mismatched_duration_excluded(self):
-        row={k:{'value':v} for k,v in {'film':'http://www.wikidata.org/entity/Q123','video':'https://commons.wikimedia.org/wiki/Special:FilePath/Film.webm','year':'1920','filmLabel':'Film','minutes':'80','directorLabel':'Director'}.items()}
-        info={'mime':'video/webm','duration':60,'url':'https://upload.wikimedia.org/wikipedia/commons/a/ab/Film.webm','extmetadata':{'LicenseShortName':{'value':'Public domain'}}}
+        row={k:{'value':v} for k,v in {'film':'http://www.wikidata.org/entity/Q123','video':'https://commons.wikimedia.org/wiki/Special:FilePath/Film.webm','year':'1965','filmLabel':'Film','minutes':'80','directorLabel':'Director'}.items()}
+        info={'mime':'video/webm','duration':60,'url':'https://upload.wikimedia.org/wikipedia/commons/a/ab/Film.webm','extmetadata':{'LicenseUrl':{'value':'https://creativecommons.org/licenses/by/4.0/'}}}
         self.assertEqual(build([row],{'film.webm':info}),[])
         info['duration']=4800
         self.assertEqual(len(build([row],{'film.webm':info})),1)
@@ -33,8 +33,21 @@ class OpenCatalogTest(unittest.TestCase):
             self.assertFalse(eligible_runtime(bad))
         self.assertTrue(eligible_runtime({'runtime':40,'duration_seconds':2400}))
     def test_import_exact_minimum(self):
-        row={k:{'value':v} for k,v in {'film':'http://www.wikidata.org/entity/Q123','video':'https://commons.wikimedia.org/wiki/Special:FilePath/Film.webm','year':'1920','filmLabel':'Film','directorLabel':'Director'}.items()}
-        info={'mime':'video/webm','duration':2399.999,'url':'https://upload.wikimedia.org/wikipedia/commons/a/ab/Film.webm','extmetadata':{'LicenseShortName':{'value':'Public domain'}}}
+        row={k:{'value':v} for k,v in {'film':'http://www.wikidata.org/entity/Q123','video':'https://commons.wikimedia.org/wiki/Special:FilePath/Film.webm','year':'1965','filmLabel':'Film','directorLabel':'Director'}.items()}
+        info={'mime':'video/webm','duration':2399.999,'url':'https://upload.wikimedia.org/wikipedia/commons/a/ab/Film.webm','extmetadata':{'LicenseUrl':{'value':'https://creativecommons.org/licenses/by/4.0/'}}}
         self.assertEqual(build([row],{'film.webm':info}),[])
         info['duration']=2400
         self.assertEqual(build([row],{'film.webm':info})[0]['runtime'],40)
+
+    def test_release_year_boundary(self):
+        for year in (1964, None, '1965', 1965.5, True):
+            self.assertFalse(eligible_year({'year':year}))
+        self.assertTrue(eligible_year({'year':1965}))
+        self.assertTrue(eligible_movie({'year':1965,'runtime':40}))
+        self.assertFalse(eligible_movie({'year':1965,'runtime':39}))
+    def test_rerelease_does_not_admit_old_film(self):
+        row={k:{'value':v} for k,v in {'film':'http://www.wikidata.org/entity/Q123','video':'https://commons.wikimedia.org/wiki/Special:FilePath/Film.webm','year':'1965','filmLabel':'Film','directorLabel':'Director'}.items()}
+        info={'mime':'video/webm','duration':2400,'url':'https://upload.wikimedia.org/wikipedia/commons/a/ab/Film.webm','extmetadata':{'LicenseUrl':{'value':'https://creativecommons.org/licenses/by/4.0/'}}}
+        self.assertEqual(len(build([row],{'film.webm':info})),1)
+        older=dict(row,year={'value':'1964'})
+        self.assertEqual(build([row,older],{'film.webm':info}),[])

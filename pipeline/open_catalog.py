@@ -4,7 +4,7 @@ No third-party Drive or unreviewed YouTube links are imported.
 """
 import html,json,re,time,urllib.parse,urllib.request,urllib.error
 from pathlib import Path
-from catalog_policy import MIN_RUNTIME_SECONDS, eligible_runtime
+from catalog_policy import MIN_RUNTIME_SECONDS, eligible_movie, eligible_year
 ROOT=Path(__file__).resolve().parents[1]
 DATA=ROOT/'site/data'
 SEED=ROOT/'pipeline/open-seed.json'
@@ -48,13 +48,20 @@ def media_host(url):
     return u.scheme=='https' and u.netloc=='upload.wikimedia.org' and u.path.startswith('/wikipedia/commons/')
 def build(rows,lookup):
     films={}
+    release_years={}
+    # Use earliest known release across all candidate rows, not a later re-release.
+    for row in rows:
+        qid=value(row,'film').rsplit('/',1)[-1]
+        try: year=int(value(row,'year'))
+        except ValueError: continue
+        release_years[qid]=min(year,release_years.get(qid,year))
     for row in rows:
         qid=value(row,'film').rsplit('/',1)[-1]
         filename=urllib.parse.unquote(value(row,'video').rsplit('/',1)[-1]).replace('_',' ')
         if not re.fullmatch(r'Q\d+',qid) or not re.search(r'\.(webm|ogv|ogg|mp4)$',filename,re.I):continue
         if re.search(r'\b(trailer|teaser|fragment|excerpt|clip|part \d|making.of|preview)\b',filename,re.I):continue
-        try: year=int(value(row,'year'))
-        except ValueError: continue
+        year=release_years.get(qid)
+        if not eligible_year({'year':year}):continue
         title=value(row,'filmLabel')
         if not title or title==qid:continue
         key=(qid,filename)
@@ -90,8 +97,15 @@ def build(rows,lookup):
         results[qid]=m
     return list(results.values())
 def main():
-    seed=[m for m in json.loads(SEED.read_text(encoding='utf-8')) if eligible_runtime(m)]
+    seed=[m for m in json.loads(SEED.read_text(encoding='utf-8')) if eligible_movie(m)]
     rows=get('https://query.wikidata.org/sparql',{'query':QUERY,'format':'json'})['results']['bindings']
+    release_years={}
+    for row in rows:
+        qid=value(row,'film')
+        try: year=int(value(row,'year'))
+        except ValueError: continue
+        release_years[qid]=min(year,release_years.get(qid,year))
+    rows=[row for row in rows if eligible_year({'year':release_years.get(value(row,'film'))})]
     names=sorted({urllib.parse.unquote(value(r,'video').rsplit('/',1)[-1]).replace('_',' ') for r in rows if value(r,'video')})
     lookup={}
     for i in range(0,len(names),25):
@@ -107,7 +121,7 @@ def main():
         identity=(m['source']['rights_evidence'].casefold(),m['year'])
         if identity not in seen:
             result.append(m);seen.add(identity)
-    result=[m for m in result if eligible_runtime(m)]
+    result=[m for m in result if eligible_movie(m)]
     result.sort(key=lambda m:(m['title'].casefold(),m['year']))
     if len(result)<=len(seed):raise RuntimeError('No additional validated films; retaining published catalog.')
     for name in ('catalog.json','playable.json'):

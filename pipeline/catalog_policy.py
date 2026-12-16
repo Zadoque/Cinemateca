@@ -1,6 +1,7 @@
-"""Public catalog duration rule: at least 40 minutes, without rounding up."""
+"""Public catalog rules: at least 40 minutes and release year >= 1965."""
 import math
 
+MIN_RELEASE_YEAR = 1965
 MIN_RUNTIME_MINUTES = 40
 MIN_RUNTIME_SECONDS = MIN_RUNTIME_MINUTES * 60
 
@@ -12,3 +13,11 @@ def eligible_runtime(movie):
     if seconds is not None:
         return isinstance(seconds, (int, float)) and not isinstance(seconds, bool) and math.isfinite(seconds) and seconds >= MIN_RUNTIME_SECONDS
     return True
+
+
+def eligible_year(movie):
+    year = movie.get('year')
+    return type(year) is int and year >= MIN_RELEASE_YEAR
+
+def eligible_movie(movie):
+    return eligible_year(movie) and eligible_runtime(movie)
