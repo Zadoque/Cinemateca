@@ -241,7 +241,7 @@ def discover_api(key,token,resolved,known_ids=None,queue_report=None,prior_outco
     # Stable priority: Portuguese/Spanish evidence first, then other/unknown; preserve round-robin.
     ordered.sort(key=lambda x:not preferred_language(video_languages(x[0])))
     print('TMDB matching started:',len(ordered),'candidates;',sum(preferred_language(video_languages(x[0])) for x in ordered),'PT/ES priority',flush=True)
-    done,q=run_queue(ordered,match,key=lambda x:x[0]['id'],label='TMDB discovery',stats=tmdb_client().stats)
+    done,q=run_queue(ordered,match,key=lambda x:x[0]['id'],label='TMDB discovery',stats=tmdb_client().stats,workers=int(os.getenv('TMDB_WORKERS','16')))
     outcomes={vid:o for vid,o in prior_outcomes.items() if o.get('ts',0)>cutoff}
     titles={x[0]['id']:x[0]['snippet'].get('title') for x in ordered}
     for x,m in done:
@@ -271,7 +271,7 @@ def main():
         discovered=filmelier_discovery()
         report['official_page_discovered']=len(discovered)
         candidates=[c for c in discovered if c['video_id'] not in curated and not blocked_br(c['video_id'])]
-        done,report['filmelier_queue']=run_queue(candidates,lambda c:tmdb_match(c['title'],c['production_year'],c['runtime'],token,c.get('original_title')),key=lambda c:c['video_id'],label='Filmelier metadata',stats=tmdb_client().stats)
+        done,report['filmelier_queue']=run_queue(candidates,lambda c:tmdb_match(c['title'],c['production_year'],c['runtime'],token,c.get('original_title')),key=lambda c:c['video_id'],label='Filmelier metadata',stats=tmdb_client().stats,workers=int(os.getenv('TMDB_WORKERS','16')))
         for c,m in done:
             if m:curated[c['video_id']]={**c,**m}
     except Exception as e:

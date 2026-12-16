@@ -1,5 +1,5 @@
 """Enrich published films from TMDB without changing their playback source."""
-import concurrent.futures,json,re
+import concurrent.futures,json,re,os
 from collections import Counter
 from pathlib import Path
 from enrich import api,normalize
@@ -60,7 +60,7 @@ def main():
     movies=json.loads((DATA/'catalog.json').read_text())
     if not movies or not all(eligible_movie(m) for m in movies):raise RuntimeError('Catalog policy violation')
     tasks=[m for m in movies if not (m.get('tmdb_metadata_status')=='MATCHED' and m.get('poster_source')=='TMDB')]
-    done,q=run_queue(tasks,enrich_movie,key=lambda m:m['id'],label='TMDB metadata',stats=client().stats)
+    done,q=run_queue(tasks,enrich_movie,key=lambda m:m['id'],label='TMDB metadata',stats=client().stats,workers=int(os.getenv('TMDB_WORKERS','16')))
     updated={m['id']:out for m,out in done}
     for failure in q['bad']:
         updated[failure['id']]={**next(m for m in tasks if m['id']==failure['id']),'tmdb_metadata_status':'BAD_RESPONSE'}
