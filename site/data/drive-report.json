@@ -1,0 +1,550 @@
+{
+  "input_counts": {
+    "A": 12,
+    "B": 21,
+    "C": 13,
+    "D": 4,
+    "E": 50
+  },
+  "sources": [
+    {
+      "source_id": "SRC-001",
+      "name": "UFPB — Memórias de Mataraca",
+      "gemini_class": "A",
+      "files": [],
+      "folder_statuses": [
+        "LISTED"
+      ],
+      "status": "NO_FILE_METADATA"
+    },
+    {
+      "source_id": "SRC-002",
+      "name": "UFPA — No tempo do pega",
+      "gemini_class": "A",
+      "files": [
+        {
+          "file_ref": "f08892cc61522657",
+          "status": "NOT_FOUND_OR_PRIVATE"
+        }
+      ],
+      "folder_statuses": [],
+      "status": "SCANNED"
+    },
+    {
+      "source_id": "SRC-003",
+      "name": "IFTM — Memórias Históricas do Curso Normal",
+      "gemini_class": "A",
+      "files": [
+        {
+          "file_ref": "c8b675c5942399d2",
+          "status": "NOT_FOUND_OR_PRIVATE"
+        }
+      ],
+      "folder_statuses": [],
+      "status": "SCANNED"
+    },
+    {
+      "source_id": "SRC-004",
+      "name": "UFAM — Doenças negligenciadas",
+      "gemini_class": "A",
+      "files": [
+        {
+          "file_ref": "115eee87cde845df",
+          "status": "NOT_FOUND_OR_PRIVATE"
+        },
+        {
+          "file_ref": "70d4d272ebc4fe8c",
+          "status": "NOT_FOUND_OR_PRIVATE"
+        }
+      ],
+      "folder_statuses": [],
+      "status": "SCANNED"
+    },
+    {
+      "source_id": "SRC-005",
+      "name": "UNIRIO — Festival do Minuto",
+      "gemini_class": "A",
+      "files": [],
+      "folder_statuses": [],
+      "status": "BELOW_MINIMUM"
+    },
+    {
+      "source_id": "SRC-006",
+      "name": "Universidad de Sevilla — 68 escalones",
+      "gemini_class": "A",
+      "files": [
+        {
+          "file_ref": "e6929a8a5f7d5699",
+          "duration_seconds": 1551.4,
+          "status": "BELOW_MINIMUM"
+        }
+      ],
+      "folder_statuses": [],
+      "status": "SCANNED"
+    },
+    {
+      "source_id": "SRC-007",
+      "name": "PDLI — Copiad, malditos",
+      "gemini_class": "A",
+      "files": [],
+      "folder_statuses": [],
+      "status": "NO_DIRECT_ASSET"
+    },
+    {
+      "source_id": "SRC-008",
+      "name": "Gobierno de San Juan — Áreas Protegidas",
+      "gemini_class": "A",
+      "files": [
+        {
+          "file_ref": "7a3987eb5c3e5524",
+          "duration_seconds": 183.84,
+          "status": "BELOW_MINIMUM"
+        },
+        {
+          "file_ref": "295b4e786388b1b4",
+          "duration_seconds": 163.599,
+          "status": "BELOW_MINIMUM"
+        },
+        {
+          "file_ref": "5929f318a397c566",
+          "duration_seconds": 169.624,
+          "status": "BELOW_MINIMUM"
+        },
+        {
+          "file_ref": "359ef430ffc12669",
+          "duration_seconds": 161.333,
+          "status": "BELOW_MINIMUM"
+        },
+        {
+          "file_ref": "9f78cce68f4bd4f3",
+          "duration_seconds": 140.499,
+          "status": "BELOW_MINIMUM"
+        },
+        {
+          "file_ref": "f285fa95d5d161d4",
+          "duration_seconds": 277.791,
+          "status": "BELOW_MINIMUM"
+        },
+        {
+          "file_ref": "519ddd1f3a31e403",
+          "duration_seconds": 250.319,
+          "status": "BELOW_MINIMUM"
+        },
+        {
+          "file_ref": "cdda314daeab5aaa",
+          "duration_seconds": 142.8,
+          "status": "BELOW_MINIMUM"
+        },
+        {
+          "file_ref": "64dd304b6c979244",
+          "duration_seconds": 153.0,
+          "status": "BELOW_MINIMUM"
+        },
+        {
+          "file_ref": "93cc8b1285b4b482",
+          "duration_seconds": 156.36,
+          "status": "BELOW_MINIMUM"
+        },
+        {
+          "file_ref": "8cf67f59a04e0008",
+          "duration_seconds": 236.0,
+          "status": "BELOW_MINIMUM"
+        }
+      ],
+      "folder_statuses": [
+        "LISTED"
+      ],
+      "status": "SCANNED"
+    },
+    {
+      "source_id": "SRC-009",
+      "name": "UNAL — Gestores Culturales",
+      "gemini_class": "A",
+      "files": [
+        {
+          "file_ref": "4599bb02f478005a",
+          "duration_seconds": 1138.554,
+          "status": "BELOW_MINIMUM"
+        }
+      ],
+      "folder_statuses": [],
+      "status": "SCANNED"
+    },
+    {
+      "source_id": "SRC-010",
+      "name": "UNCUYO — Liceo Agrícola y Enológico",
+      "gemini_class": "A",
+      "files": [],
+      "folder_statuses": [],
+      "status": "EMBED_REVIEW_REQUIRED"
+    },
+    {
+      "source_id": "SRC-011",
+      "name": "FICVAC Ojo al Sancocho",
+      "gemini_class": "A",
+      "files": [],
+      "folder_statuses": [
+        "LISTED"
+      ],
+      "status": "NO_FILE_METADATA"
+    },
+    {
+      "source_id": "SRC-012",
+      "name": "UNAD — Repositorio de Eventos",
+      "gemini_class": "A",
+      "files": [],
+      "folder_statuses": [],
+      "status": "EMBED_REVIEW_REQUIRED"
+    },
+    {
+      "source_id": "SRC-013",
+      "name": "CAT-ES — Funcultura",
+      "gemini_class": "B",
+      "files": [],
+      "folder_statuses": [
+        "LISTED"
+      ],
+      "status": "NO_FILE_METADATA"
+    },
+    {
+      "source_id": "SRC-014",
+      "name": "Cacica Jaqueline Haywã",
+      "gemini_class": "B",
+      "files": [],
+      "folder_statuses": [],
+      "status": "RIGHTS_REVIEW_REQUIRED"
+    },
+    {
+      "source_id": "SRC-015",
+      "name": "MAPFilmes — Marco Antônio Poubel",
+      "gemini_class": "B",
+      "files": [
+        {
+          "file_ref": "ddd5fb88eac81f46",
+          "duration_seconds": 947.749,
+          "status": "BELOW_MINIMUM"
+        },
+        {
+          "file_ref": "9c8cc74a59afb5f5",
+          "duration_seconds": 2686.208,
+          "status": "INDIVIDUAL_REVIEW_REQUIRED"
+        },
+        {
+          "file_ref": "5899a15def769644",
+          "duration_seconds": 3003.625,
+          "status": "INDIVIDUAL_REVIEW_REQUIRED"
+        },
+        {
+          "file_ref": "59aebf1b76e0eb1e",
+          "status": "NOT_FOUND_OR_PRIVATE"
+        },
+        {
+          "file_ref": "9741bd197787e766",
+          "duration_seconds": 5704.166,
+          "status": "INDIVIDUAL_REVIEW_REQUIRED"
+        }
+      ],
+      "folder_statuses": [],
+      "status": "SCANNED"
+    },
+    {
+      "source_id": "SRC-016",
+      "name": "Projeto Portinari",
+      "gemini_class": "B",
+      "files": [
+        {
+          "file_ref": "5cffcf858d7d3e43",
+          "duration_seconds": 2470.185,
+          "status": "INDIVIDUAL_REVIEW_REQUIRED"
+        },
+        {
+          "file_ref": "aeb0d8d51c9a326a",
+          "duration_seconds": 226.766,
+          "status": "BELOW_MINIMUM"
+        },
+        {
+          "file_ref": "6704e9e15054674e",
+          "status": "DURATION_UNKNOWN"
+        }
+      ],
+      "folder_statuses": [
+        "LISTED",
+        "LISTED",
+        "LISTED"
+      ],
+      "status": "SCANNED"
+    },
+    {
+      "source_id": "SRC-017",
+      "name": "Ecotopia Activa",
+      "gemini_class": "B",
+      "files": [
+        {
+          "file_ref": "1a72ae232685c39d",
+          "status": "DURATION_UNKNOWN"
+        },
+        {
+          "file_ref": "97d3dc19dc724f73",
+          "duration_seconds": 1162.519,
+          "status": "BELOW_MINIMUM"
+        }
+      ],
+      "folder_statuses": [
+        "LISTED",
+        "LISTED"
+      ],
+      "status": "SCANNED"
+    },
+    {
+      "source_id": "SRC-018",
+      "name": "UFPA — Caminhos que alimentam",
+      "gemini_class": "B",
+      "files": [
+        {
+          "file_ref": "47fca00065007848",
+          "status": "NOT_VIDEO"
+        }
+      ],
+      "folder_statuses": [],
+      "status": "SCANNED"
+    },
+    {
+      "source_id": "SRC-019",
+      "name": "Fundação Conscienciarte — Vozes de Paracatu",
+      "gemini_class": "B",
+      "files": [
+        {
+          "file_ref": "9a1443e483ec01cf",
+          "duration_seconds": 294.521,
+          "status": "BELOW_MINIMUM"
+        }
+      ],
+      "folder_statuses": [],
+      "status": "SCANNED"
+    },
+    {
+      "source_id": "SRC-020",
+      "name": "UFPB — Secretariado Executivo",
+      "gemini_class": "B",
+      "files": [
+        {
+          "file_ref": "7433e1ecbf43f967",
+          "duration_seconds": 3056.533,
+          "status": "INDIVIDUAL_REVIEW_REQUIRED"
+        }
+      ],
+      "folder_statuses": [],
+      "status": "SCANNED"
+    },
+    {
+      "source_id": "SRC-021",
+      "name": "IFPR — Replay",
+      "gemini_class": "B",
+      "files": [
+        {
+          "file_ref": "5ac96b0229f7de60",
+          "duration_seconds": 1032.766,
+          "status": "BELOW_MINIMUM"
+        },
+        {
+          "file_ref": "66f11919359a4d31",
+          "duration_seconds": 173.133,
+          "status": "BELOW_MINIMUM"
+        },
+        {
+          "file_ref": "4cd9e74151585efe",
+          "duration_seconds": 278.999,
+          "status": "BELOW_MINIMUM"
+        }
+      ],
+      "folder_statuses": [],
+      "status": "SCANNED"
+    },
+    {
+      "source_id": "SRC-022",
+      "name": "PUC Minas — Do seu para sempre o mesmo",
+      "gemini_class": "B",
+      "files": [],
+      "folder_statuses": [],
+      "status": "BELOW_MINIMUM"
+    },
+    {
+      "source_id": "SRC-023",
+      "name": "Saúva/Jataí — A Sombra da Água",
+      "gemini_class": "B",
+      "files": [],
+      "folder_statuses": [],
+      "status": "BELOW_MINIMUM"
+    },
+    {
+      "source_id": "SRC-024",
+      "name": "Javeriana — Fihizca uac",
+      "gemini_class": "B",
+      "files": [],
+      "folder_statuses": [],
+      "status": "DURATION_REVIEW_REQUIRED"
+    },
+    {
+      "source_id": "SRC-025",
+      "name": "Universidad Colegio Mayor — SONIVILANDIA",
+      "gemini_class": "B",
+      "files": [
+        {
+          "file_ref": "b57f3df0bceb516e",
+          "duration_seconds": 980.295,
+          "status": "BELOW_MINIMUM"
+        },
+        {
+          "file_ref": "9002e2c1d0db68e5",
+          "status": "NOT_VIDEO"
+        }
+      ],
+      "folder_statuses": [],
+      "status": "SCANNED"
+    },
+    {
+      "source_id": "SRC-026",
+      "name": "ADN Argentina",
+      "gemini_class": "B",
+      "files": [],
+      "folder_statuses": [],
+      "status": "NOT_DIRECT_FILM"
+    },
+    {
+      "source_id": "SRC-027",
+      "name": "Chirapaq CENDOC",
+      "gemini_class": "B",
+      "files": [
+        {
+          "file_ref": "2fc350d6c1bdc760",
+          "status": "NOT_VIDEO"
+        },
+        {
+          "file_ref": "e1f77cef73cc5b9b",
+          "status": "NOT_VIDEO"
+        },
+        {
+          "file_ref": "8513f577aafef1c5",
+          "status": "NOT_VIDEO"
+        },
+        {
+          "file_ref": "445cfefa67b12cf5",
+          "status": "NOT_VIDEO"
+        },
+        {
+          "file_ref": "a3d22eac6ee25f42",
+          "status": "NOT_VIDEO"
+        }
+      ],
+      "folder_statuses": [],
+      "status": "SCANNED"
+    },
+    {
+      "source_id": "SRC-028",
+      "name": "UNIMA Argentina — SARAH",
+      "gemini_class": "B",
+      "files": [
+        {
+          "file_ref": "93c9bd90bef8ac2b",
+          "status": "NOT_VIDEO"
+        }
+      ],
+      "folder_statuses": [],
+      "status": "SCANNED"
+    },
+    {
+      "source_id": "SRC-029",
+      "name": "Jorge Fierro — La caída de las campanas",
+      "gemini_class": "B",
+      "files": [
+        {
+          "file_ref": "7a2245f150c8fac4",
+          "status": "NOT_FOUND_OR_PRIVATE"
+        }
+      ],
+      "folder_statuses": [],
+      "status": "SCANNED"
+    },
+    {
+      "source_id": "SRC-030",
+      "name": "UNRN — El Turbio",
+      "gemini_class": "B",
+      "files": [],
+      "folder_statuses": [
+        "LISTED"
+      ],
+      "status": "NO_FILE_METADATA"
+    },
+    {
+      "source_id": "SRC-031",
+      "name": "Universidad de Sevilla — Cuestión de mirada",
+      "gemini_class": "B",
+      "files": [
+        {
+          "file_ref": "5cf72d545c46bfc8",
+          "duration_seconds": 880.466,
+          "status": "BELOW_MINIMUM"
+        }
+      ],
+      "folder_statuses": [],
+      "status": "SCANNED"
+    },
+    {
+      "source_id": "SRC-032",
+      "name": "Ayuntamiento de Longás",
+      "gemini_class": "B",
+      "files": [
+        {
+          "file_ref": "fec5942ec4ac96a8",
+          "duration_seconds": 2536.519,
+          "status": "INDIVIDUAL_REVIEW_REQUIRED"
+        }
+      ],
+      "folder_statuses": [
+        "LISTED"
+      ],
+      "status": "SCANNED"
+    },
+    {
+      "source_id": "SRC-033",
+      "name": "Museo de Bellas Artes de Valencia",
+      "gemini_class": "B",
+      "files": [
+        {
+          "file_ref": "35f0a0a188266048",
+          "duration_seconds": 1085.039,
+          "status": "BELOW_MINIMUM"
+        },
+        {
+          "file_ref": "58db54bcb1fdcdec",
+          "duration_seconds": 438.8,
+          "status": "BELOW_MINIMUM"
+        }
+      ],
+      "folder_statuses": [],
+      "status": "SCANNED"
+    }
+  ],
+  "source_status_counts": {
+    "NO_FILE_METADATA": 4,
+    "SCANNED": 20,
+    "BELOW_MINIMUM": 3,
+    "NO_DIRECT_ASSET": 1,
+    "EMBED_REVIEW_REQUIRED": 2,
+    "RIGHTS_REVIEW_REQUIRED": 1,
+    "DURATION_REVIEW_REQUIRED": 1,
+    "NOT_DIRECT_FILM": 1
+  },
+  "file_status_counts": {
+    "NOT_FOUND_OR_PRIVATE": 6,
+    "BELOW_MINIMUM": 24,
+    "INDIVIDUAL_REVIEW_REQUIRED": 6,
+    "DURATION_UNKNOWN": 2,
+    "NOT_VIDEO": 8
+  },
+  "individual_approvals": 0,
+  "metadata_eligible_approved": 0,
+  "drive_published_before_tmdb_dedup": 0,
+  "drive_new": 0,
+  "playback_verified_this_run": 0
+}

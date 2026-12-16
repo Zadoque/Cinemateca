@@ -1,226 +1,5 @@
 [
   {
-    "id": "yt-FdIItww0eqk",
-    "title": "Στη Μάχη Της Κρήτης",
-    "original_title": "Στη Μάχη Της Κρήτης",
-    "year": 1970,
-    "runtime": 78,
-    "genres": [
-      "Guerra",
-      "Drama"
-    ],
-    "directors": [
-      "Βασίλης Γεωργιάδης"
-    ],
-    "metadata_status": "matched",
-    "playback_status": "NOT_TESTED",
-    "languages": {
-      "audio_languages": [
-        "es"
-      ],
-      "subtitle_languages": [],
-      "audio_language_evidence": {
-        "es": "YOUTUBE_DEFAULT_AUDIO"
-      },
-      "subtitle_language_evidence": {},
-      "captions_available": false,
-      "language_status": "DOCUMENTED"
-    },
-    "duration_seconds": 4665,
-    "poster": "https://image.tmdb.org/t/p/w342/ePTFxKbmzGPNcvdaTDHwFqHDBdw.jpg",
-    "source": {
-      "type": "youtube",
-      "video_id": "FdIItww0eqk",
-      "authorized": true,
-      "license": "Publicação oficial; direitos reservados",
-      "credit": "MERCURY FILMS | Películas Completas en Español",
-      "collection": "MERCURY FILMS | Películas Completas en Español",
-      "rights_evidence": "https://www.youtube.com/channel/UC691F68SjSGB_p69kedunUQ/about",
-      "status": "AUTHORIZED_EMBED",
-      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
-      "official_channel": "MERCURY FILMS | Películas Completas en Español",
-      "region_status": "API_AVAILABLE_BR"
-    },
-    "tmdb_id": 219326,
-    "tmdb_metadata_status": "MATCHED",
-    "tmdb_runtime": 82,
-    "tmdb_release_year": 1970,
-    "cast": [
-      "Χρήστος Πολίτης",
-      "Στέφανος Στρατηγός",
-      "Γιώργος Τζώρτζης",
-      "Γιώτα Σοϊμοίρη",
-      "Maria Pia Conte",
-      "Paolo Casella",
-      "Ángel del Pozo",
-      "Fernando Sancho"
-    ],
-    "writers": [
-      "Juliana San José de la Fuente",
-      "Ignacio F. Iquino"
-    ],
-    "keywords": [
-      "guerrilla warfare",
-      "spy",
-      "world war ii",
-      "crete",
-      "greek resistance",
-      "battle of crete"
-    ],
-    "countries": [
-      "Spain",
-      "Greece",
-      "Italy"
-    ],
-    "rating": 8.0,
-    "vote_count": 5,
-    "poster_source": "TMDB"
-  },
-  {
-    "id": "yt-Hx7njNI0k_0",
-    "title": "Конотопська відьма",
-    "original_title": "Конотопська відьма",
-    "year": 2024,
-    "runtime": 94,
-    "genres": [
-      "Terror",
-      "Fantasia",
-      "Guerra",
-      "Drama"
-    ],
-    "directors": [
-      "Андрій Колесник"
-    ],
-    "metadata_status": "matched",
-    "playback_status": "NOT_TESTED",
-    "languages": {
-      "audio_languages": [
-        "es"
-      ],
-      "subtitle_languages": [],
-      "audio_language_evidence": {
-        "es": "YOUTUBE_DEFAULT_AUDIO"
-      },
-      "subtitle_language_evidence": {},
-      "captions_available": false,
-      "language_status": "DOCUMENTED"
-    },
-    "duration_seconds": 5618,
-    "poster": "https://image.tmdb.org/t/p/w342/wrkzJ1G2WmwFQWluNOGThweL9ZA.jpg",
-    "source": {
-      "type": "youtube",
-      "video_id": "Hx7njNI0k_0",
-      "authorized": true,
-      "license": "Publicação oficial; direitos reservados",
-      "credit": "CiNENET Latino",
-      "collection": "CiNENET Latino",
-      "rights_evidence": "https://ucm.one/en/cinenet/",
-      "status": "AUTHORIZED_EMBED",
-      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
-      "official_channel": "CiNENET Latino",
-      "region_status": "API_AVAILABLE_BR"
-    },
-    "tmdb_id": 1231828,
-    "tmdb_metadata_status": "MATCHED",
-    "tmdb_runtime": 100,
-    "tmdb_release_year": 2024,
-    "overview": "Acompanha uma bruxa de Konotop que busca vingança contra os soldados russos responsáveis pela morte de seu noivo após a invasão da Ucrânia em fevereiro de 2022.",
-    "cast": [
-      "Тетяна Малкова",
-      "Тарас Цимбалюк",
-      "Олена Хохлаткіна",
-      "Павло Вишняков",
-      "Сергій Сосновцев",
-      "Іван Шаран",
-      "Артем Сагітов",
-      "Микола Головчак",
-      "Ярослав Шахторін",
-      "Віктор Жданов",
-      "Ірина Рождественська",
-      "Володимир Ращук",
-      "Даніель Салем",
-      "Назар Грабар",
-      "Олександр Печериця"
-    ],
-    "writers": [
-      "Yaroslav Voytseshek"
-    ],
-    "keywords": [
-      "witch",
-      "winter",
-      "revenge",
-      "curse",
-      "folk horror",
-      "local legend",
-      "war",
-      "witch legend",
-      "witch horror"
-    ],
-    "countries": [
-      "Ukraine"
-    ],
-    "rating": 6.5,
-    "vote_count": 43,
-    "poster_source": "TMDB"
-  },
-  {
-    "id": "yt-T0JZG9ZHLLk",
-    "title": "孤勇者",
-    "original_title": "孤勇者",
-    "year": 2025,
-    "runtime": 87,
-    "genres": [
-      "Crime"
-    ],
-    "directors": [
-      "王清亭"
-    ],
-    "metadata_status": "matched",
-    "playback_status": "NOT_TESTED",
-    "languages": {
-      "audio_languages": [
-        "es"
-      ],
-      "subtitle_languages": [],
-      "audio_language_evidence": {
-        "es": "YOUTUBE_DEFAULT_AUDIO"
-      },
-      "subtitle_language_evidence": {},
-      "captions_available": false,
-      "language_status": "DOCUMENTED"
-    },
-    "duration_seconds": 5195,
-    "poster": "https://image.tmdb.org/t/p/w342/q9WxbMmgzcwctTU8oST1mMakrp4.jpg",
-    "source": {
-      "type": "youtube",
-      "video_id": "T0JZG9ZHLLk",
-      "authorized": true,
-      "license": "Publicação oficial; direitos reservados",
-      "credit": "CiNENET España",
-      "collection": "CiNENET España",
-      "rights_evidence": "https://ucm.one/en/cinenet/",
-      "status": "AUTHORIZED_EMBED",
-      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
-      "official_channel": "CiNENET España",
-      "region_status": "API_AVAILABLE_BR"
-    },
-    "tmdb_id": 1512912,
-    "tmdb_metadata_status": "MATCHED",
-    "tmdb_runtime": 80,
-    "tmdb_release_year": 2025,
-    "cast": [
-      "王清亭",
-      "林威",
-      "李炳雷"
-    ],
-    "countries": [
-      "China"
-    ],
-    "rating": 5.5,
-    "vote_count": 2,
-    "poster_source": "TMDB"
-  },
-  {
     "id": "yt-3hmuDwK_Q6k",
     "title": "10.000 Dólares para Django",
     "original_title": "10.000 dollari per un massacro",
@@ -1180,71 +959,6 @@
     "poster_source": "TMDB"
   },
   {
-    "id": "yt-B7fosPvRwpA",
-    "title": "暗杀1932",
-    "original_title": "暗杀1932",
-    "year": 2026,
-    "runtime": 96,
-    "genres": [
-      "História",
-      "Guerra",
-      "Drama",
-      "Ação"
-    ],
-    "directors": [
-      "周九钦"
-    ],
-    "metadata_status": "matched",
-    "playback_status": "NOT_TESTED",
-    "languages": {
-      "audio_languages": [
-        "es"
-      ],
-      "subtitle_languages": [],
-      "audio_language_evidence": {
-        "es": "YOUTUBE_DEFAULT_AUDIO"
-      },
-      "subtitle_language_evidence": {},
-      "captions_available": true,
-      "language_status": "DOCUMENTED"
-    },
-    "duration_seconds": 5750,
-    "poster": "https://image.tmdb.org/t/p/w342/jWnXwxQ8ddiwfTXtORID1HhAyWL.jpg",
-    "source": {
-      "type": "youtube",
-      "video_id": "B7fosPvRwpA",
-      "authorized": true,
-      "license": "Publicação oficial; direitos reservados",
-      "credit": "Artflix - Pelculas Clsicas",
-      "collection": "Artflix - Pelculas Clsicas",
-      "rights_evidence": "https://www.youtube.com/channel/UCO7swxrJsImdC1k5WsXxANA/about",
-      "status": "AUTHORIZED_EMBED",
-      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
-      "official_channel": "Artflix - Pelculas Clsicas",
-      "region_status": "API_AVAILABLE_BR"
-    },
-    "tmdb_id": 1528547,
-    "tmdb_metadata_status": "MATCHED",
-    "tmdb_runtime": 90,
-    "tmdb_release_year": 2026,
-    "cast": [
-      "Wang Ming",
-      "呂良偉",
-      "Cheng Qi",
-      "锦泷",
-      "唐浩渊"
-    ],
-    "writers": [
-      "Huang Lin"
-    ],
-    "countries": [
-      "China"
-    ],
-    "rating": 7.0,
-    "vote_count": 2,
-    "poster_source": "TMDB"
-  },
-  {
     "id": "yt-pFWPmjqiHjc",
     "title": "1956 മധ്യതിരുവിതാംകൂർ",
     "original_title": "1956 മധ്യതിരുവിതാംകൂർ",
@@ -1365,88 +1079,6 @@
     ],
     "rating": 2.0,
     "vote_count": 1,
-    "poster_source": "TMDB"
-  },
-  {
-    "id": "yt-XQ-uq88HbDE",
-    "title": "特警新人類2",
-    "original_title": "特警新人類2",
-    "year": 2000,
-    "runtime": 75,
-    "genres": [
-      "Ação",
-      "Ficção científica",
-      "Thriller",
-      "Crime"
-    ],
-    "directors": [
-      "陳木勝"
-    ],
-    "metadata_status": "matched",
-    "playback_status": "NOT_TESTED",
-    "languages": {
-      "audio_languages": [
-        "es"
-      ],
-      "subtitle_languages": [],
-      "audio_language_evidence": {
-        "es": "YOUTUBE_DEFAULT_AUDIO"
-      },
-      "subtitle_language_evidence": {},
-      "captions_available": false,
-      "language_status": "DOCUMENTED"
-    },
-    "duration_seconds": 4527,
-    "poster": "https://image.tmdb.org/t/p/w342/28ogVAXiUjUwUIHXXh99UWfgpwj.jpg",
-    "source": {
-      "type": "youtube",
-      "video_id": "XQ-uq88HbDE",
-      "authorized": true,
-      "license": "Publicação oficial; direitos reservados",
-      "credit": "CiNENET México",
-      "collection": "CiNENET México",
-      "rights_evidence": "https://ucm.one/en/cinenet/",
-      "status": "AUTHORIZED_EMBED",
-      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
-      "official_channel": "CiNENET México",
-      "region_status": "API_AVAILABLE_BR"
-    },
-    "tmdb_id": 49514,
-    "tmdb_metadata_status": "MATCHED",
-    "tmdb_runtime": 85,
-    "tmdb_release_year": 2000,
-    "cast": [
-      "陳冠希",
-      "馮德倫",
-      "李燦森",
-      "Paul Rudd",
-      "孫國豪",
-      "Maggie Q",
-      "鍾麗緹",
-      "張達明",
-      "黃秋生",
-      "葛民輝",
-      "谷德昭",
-      "顏穎思",
-      "李力持",
-      "Hyper BB",
-      "Mark Hicks"
-    ],
-    "writers": [
-      "Bey Logan",
-      "莊文強",
-      "陳翹英"
-    ],
-    "keywords": [
-      "martial arts"
-    ],
-    "countries": [
-      "Germany",
-      "Hong Kong SAR China",
-      "United States"
-    ],
-    "rating": 4.5,
-    "vote_count": 27,
     "poster_source": "TMDB"
   },
   {
@@ -71169,90 +70801,6 @@
     "poster_source": "TMDB"
   },
   {
-    "id": "yt-vPRsE-Jd-Rw",
-    "title": "Küß mich, Monster",
-    "original_title": "Küß mich, Monster",
-    "year": 1969,
-    "runtime": 81,
-    "genres": [
-      "Comédia",
-      "Ficção científica",
-      "Mistério",
-      "Thriller",
-      "Terror"
-    ],
-    "directors": [
-      "Jesús Franco"
-    ],
-    "metadata_status": "matched",
-    "playback_status": "NOT_TESTED",
-    "languages": {
-      "audio_languages": [
-        "es"
-      ],
-      "subtitle_languages": [],
-      "audio_language_evidence": {
-        "es": "YOUTUBE_DEFAULT_AUDIO"
-      },
-      "subtitle_language_evidence": {},
-      "captions_available": false,
-      "language_status": "DOCUMENTED"
-    },
-    "duration_seconds": 4887,
-    "poster": "https://image.tmdb.org/t/p/w342/8LQMK9pTheLCXbdm8vgXQRhXiSh.jpg",
-    "source": {
-      "type": "youtube",
-      "video_id": "vPRsE-Jd-Rw",
-      "authorized": true,
-      "license": "Publicação oficial; direitos reservados",
-      "credit": "MERCURY FILMS | Películas Completas en Español",
-      "collection": "MERCURY FILMS | Películas Completas en Español",
-      "rights_evidence": "https://www.youtube.com/channel/UC691F68SjSGB_p69kedunUQ/about",
-      "status": "AUTHORIZED_EMBED",
-      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
-      "official_channel": "MERCURY FILMS | Películas Completas en Español",
-      "region_status": "API_AVAILABLE_BR"
-    },
-    "tmdb_id": 125176,
-    "tmdb_metadata_status": "MATCHED",
-    "tmdb_runtime": 87,
-    "tmdb_release_year": 1969,
-    "cast": [
-      "Janine Reynaud",
-      "Rosanna Yanni",
-      "Chris Howland",
-      "Michel Lemoine",
-      "Manuel Velasco",
-      "Manolo Otero",
-      "Ana Casares",
-      "Adrian Hoven",
-      "Marta Reves",
-      "Barta Barri",
-      "María Antonia Redondo",
-      "Jesús Franco",
-      "Dorit Dom",
-      "Carlos Mendy",
-      "Nélida Quiroga"
-    ],
-    "writers": [
-      "Luis Revenga",
-      "Jesús Franco",
-      "Karl Heinz Mannchen"
-    ],
-    "keywords": [
-      "striptease",
-      "dead body",
-      "nightclub act"
-    ],
-    "countries": [
-      "Germany",
-      "Spain"
-    ],
-    "rating": 4.7,
-    "vote_count": 19,
-    "poster_source": "TMDB"
-  },
-  {
     "id": "yt-hqctfPEJUQc",
     "title": "Kursk: A Última Missão",
     "original_title": "Kursk",
@@ -71338,6 +70886,90 @@
     ],
     "rating": 6.6,
     "vote_count": 752,
+    "poster_source": "TMDB"
+  },
+  {
+    "id": "yt-vPRsE-Jd-Rw",
+    "title": "Küß mich, Monster",
+    "original_title": "Küß mich, Monster",
+    "year": 1969,
+    "runtime": 81,
+    "genres": [
+      "Comédia",
+      "Ficção científica",
+      "Mistério",
+      "Thriller",
+      "Terror"
+    ],
+    "directors": [
+      "Jesús Franco"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 4887,
+    "poster": "https://image.tmdb.org/t/p/w342/8LQMK9pTheLCXbdm8vgXQRhXiSh.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "vPRsE-Jd-Rw",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "MERCURY FILMS | Películas Completas en Español",
+      "collection": "MERCURY FILMS | Películas Completas en Español",
+      "rights_evidence": "https://www.youtube.com/channel/UC691F68SjSGB_p69kedunUQ/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "MERCURY FILMS | Películas Completas en Español",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 125176,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 87,
+    "tmdb_release_year": 1969,
+    "cast": [
+      "Janine Reynaud",
+      "Rosanna Yanni",
+      "Chris Howland",
+      "Michel Lemoine",
+      "Manuel Velasco",
+      "Manolo Otero",
+      "Ana Casares",
+      "Adrian Hoven",
+      "Marta Reves",
+      "Barta Barri",
+      "María Antonia Redondo",
+      "Jesús Franco",
+      "Dorit Dom",
+      "Carlos Mendy",
+      "Nélida Quiroga"
+    ],
+    "writers": [
+      "Luis Revenga",
+      "Jesús Franco",
+      "Karl Heinz Mannchen"
+    ],
+    "keywords": [
+      "striptease",
+      "dead body",
+      "nightclub act"
+    ],
+    "countries": [
+      "Germany",
+      "Spain"
+    ],
+    "rating": 4.7,
+    "vote_count": 19,
     "poster_source": "TMDB"
   },
   {
@@ -152724,6 +152356,374 @@
     ],
     "rating": 6.3,
     "vote_count": 24,
+    "poster_source": "TMDB"
+  },
+  {
+    "id": "yt-FdIItww0eqk",
+    "title": "Στη Μάχη Της Κρήτης",
+    "original_title": "Στη Μάχη Της Κρήτης",
+    "year": 1970,
+    "runtime": 78,
+    "genres": [
+      "Guerra",
+      "Drama"
+    ],
+    "directors": [
+      "Βασίλης Γεωργιάδης"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 4665,
+    "poster": "https://image.tmdb.org/t/p/w342/ePTFxKbmzGPNcvdaTDHwFqHDBdw.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "FdIItww0eqk",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "MERCURY FILMS | Películas Completas en Español",
+      "collection": "MERCURY FILMS | Películas Completas en Español",
+      "rights_evidence": "https://www.youtube.com/channel/UC691F68SjSGB_p69kedunUQ/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "MERCURY FILMS | Películas Completas en Español",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 219326,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 82,
+    "tmdb_release_year": 1970,
+    "cast": [
+      "Χρήστος Πολίτης",
+      "Στέφανος Στρατηγός",
+      "Γιώργος Τζώρτζης",
+      "Γιώτα Σοϊμοίρη",
+      "Maria Pia Conte",
+      "Paolo Casella",
+      "Ángel del Pozo",
+      "Fernando Sancho"
+    ],
+    "writers": [
+      "Juliana San José de la Fuente",
+      "Ignacio F. Iquino"
+    ],
+    "keywords": [
+      "guerrilla warfare",
+      "spy",
+      "world war ii",
+      "crete",
+      "greek resistance",
+      "battle of crete"
+    ],
+    "countries": [
+      "Spain",
+      "Greece",
+      "Italy"
+    ],
+    "rating": 8.0,
+    "vote_count": 5,
+    "poster_source": "TMDB"
+  },
+  {
+    "id": "yt-Hx7njNI0k_0",
+    "title": "Конотопська відьма",
+    "original_title": "Конотопська відьма",
+    "year": 2024,
+    "runtime": 94,
+    "genres": [
+      "Terror",
+      "Fantasia",
+      "Guerra",
+      "Drama"
+    ],
+    "directors": [
+      "Андрій Колесник"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 5618,
+    "poster": "https://image.tmdb.org/t/p/w342/wrkzJ1G2WmwFQWluNOGThweL9ZA.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "Hx7njNI0k_0",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "CiNENET Latino",
+      "collection": "CiNENET Latino",
+      "rights_evidence": "https://ucm.one/en/cinenet/",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "CiNENET Latino",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 1231828,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 100,
+    "tmdb_release_year": 2024,
+    "overview": "Acompanha uma bruxa de Konotop que busca vingança contra os soldados russos responsáveis pela morte de seu noivo após a invasão da Ucrânia em fevereiro de 2022.",
+    "cast": [
+      "Тетяна Малкова",
+      "Тарас Цимбалюк",
+      "Олена Хохлаткіна",
+      "Павло Вишняков",
+      "Сергій Сосновцев",
+      "Іван Шаран",
+      "Артем Сагітов",
+      "Микола Головчак",
+      "Ярослав Шахторін",
+      "Віктор Жданов",
+      "Ірина Рождественська",
+      "Володимир Ращук",
+      "Даніель Салем",
+      "Назар Грабар",
+      "Олександр Печериця"
+    ],
+    "writers": [
+      "Yaroslav Voytseshek"
+    ],
+    "keywords": [
+      "witch",
+      "winter",
+      "revenge",
+      "curse",
+      "folk horror",
+      "local legend",
+      "war",
+      "witch legend",
+      "witch horror"
+    ],
+    "countries": [
+      "Ukraine"
+    ],
+    "rating": 6.5,
+    "vote_count": 43,
+    "poster_source": "TMDB"
+  },
+  {
+    "id": "yt-T0JZG9ZHLLk",
+    "title": "孤勇者",
+    "original_title": "孤勇者",
+    "year": 2025,
+    "runtime": 87,
+    "genres": [
+      "Crime"
+    ],
+    "directors": [
+      "王清亭"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 5195,
+    "poster": "https://image.tmdb.org/t/p/w342/q9WxbMmgzcwctTU8oST1mMakrp4.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "T0JZG9ZHLLk",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "CiNENET España",
+      "collection": "CiNENET España",
+      "rights_evidence": "https://ucm.one/en/cinenet/",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "CiNENET España",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 1512912,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 80,
+    "tmdb_release_year": 2025,
+    "cast": [
+      "王清亭",
+      "林威",
+      "李炳雷"
+    ],
+    "countries": [
+      "China"
+    ],
+    "rating": 5.5,
+    "vote_count": 2,
+    "poster_source": "TMDB"
+  },
+  {
+    "id": "yt-B7fosPvRwpA",
+    "title": "暗杀1932",
+    "original_title": "暗杀1932",
+    "year": 2026,
+    "runtime": 96,
+    "genres": [
+      "História",
+      "Guerra",
+      "Drama",
+      "Ação"
+    ],
+    "directors": [
+      "周九钦"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": true,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 5750,
+    "poster": "https://image.tmdb.org/t/p/w342/jWnXwxQ8ddiwfTXtORID1HhAyWL.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "B7fosPvRwpA",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "Artflix - Pelculas Clsicas",
+      "collection": "Artflix - Pelculas Clsicas",
+      "rights_evidence": "https://www.youtube.com/channel/UCO7swxrJsImdC1k5WsXxANA/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "Artflix - Pelculas Clsicas",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 1528547,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 90,
+    "tmdb_release_year": 2026,
+    "cast": [
+      "Wang Ming",
+      "呂良偉",
+      "Cheng Qi",
+      "锦泷",
+      "唐浩渊"
+    ],
+    "writers": [
+      "Huang Lin"
+    ],
+    "countries": [
+      "China"
+    ],
+    "rating": 7.0,
+    "vote_count": 2,
+    "poster_source": "TMDB"
+  },
+  {
+    "id": "yt-XQ-uq88HbDE",
+    "title": "特警新人類2",
+    "original_title": "特警新人類2",
+    "year": 2000,
+    "runtime": 75,
+    "genres": [
+      "Ação",
+      "Ficção científica",
+      "Thriller",
+      "Crime"
+    ],
+    "directors": [
+      "陳木勝"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 4527,
+    "poster": "https://image.tmdb.org/t/p/w342/28ogVAXiUjUwUIHXXh99UWfgpwj.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "XQ-uq88HbDE",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "CiNENET México",
+      "collection": "CiNENET México",
+      "rights_evidence": "https://ucm.one/en/cinenet/",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "CiNENET México",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 49514,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 85,
+    "tmdb_release_year": 2000,
+    "cast": [
+      "陳冠希",
+      "馮德倫",
+      "李燦森",
+      "Paul Rudd",
+      "孫國豪",
+      "Maggie Q",
+      "鍾麗緹",
+      "張達明",
+      "黃秋生",
+      "葛民輝",
+      "谷德昭",
+      "顏穎思",
+      "李力持",
+      "Hyper BB",
+      "Mark Hicks"
+    ],
+    "writers": [
+      "Bey Logan",
+      "莊文強",
+      "陳翹英"
+    ],
+    "keywords": [
+      "martial arts"
+    ],
+    "countries": [
+      "Germany",
+      "Hong Kong SAR China",
+      "United States"
+    ],
+    "rating": 4.5,
+    "vote_count": 27,
     "poster_source": "TMDB"
   }
 ]

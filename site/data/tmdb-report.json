@@ -9,19 +9,19 @@
     "UNMATCHED": 6
   },
   "requests": {
-    "network_attempts_this_process": 14,
-    "network_attempts_run": 870,
-    "cache_hits": 69,
+    "network_attempts_this_process": 0,
+    "network_attempts_run": 0,
+    "cache_hits": 68,
     "retryable_failures": 0,
     "rate_per_second": 20.0,
     "budget": 10000,
     "max_rate_per_second": 30,
     "http_429": 0,
-    "peak_inflight": 10
+    "peak_inflight": 0
   },
   "queue": {
-    "total": 24,
-    "completed": 24,
+    "total": 9,
+    "completed": 9,
     "bad": [],
     "deferred": [],
     "requeues": 0
