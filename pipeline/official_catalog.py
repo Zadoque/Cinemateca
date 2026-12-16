@@ -1,0 +1,266 @@
+#!/usr/bin/env python3
+"""Discover official full films; keep provider players, ads and regional controls intact."""
+import concurrent.futures, html, json, os, re, sys, time, unicodedata
+from pathlib import Path
+from urllib.parse import urlencode,urlsplit,parse_qs,urljoin
+from urllib.request import Request,urlopen
+from urllib.error import HTTPError,URLError
+from catalog_policy import eligible_movie,MIN_RUNTIME_SECONDS
+ROOT=Path(__file__).resolve().parents[1]
+DATA=ROOT/'site/data'
+CHANNELS=json.loads((ROOT/'pipeline/official-channels.json').read_text())
+CANDIDATES=json.loads((ROOT/'pipeline/official-candidates.json').read_text())
+BY_NAME={c['name']:c for c in CHANNELS}
+UA='CinematecaOfficialCatalog/1.0 (https://github.com/Zadoque/Cinemateca)'
+FILMELIER=BY_NAME['Filmelier TV BR']['evidence']
+ID=re.compile(r'^[A-Za-z0-9_-]{11}$')
+FULL=re.compile(r'\b(?:full movie|full film|filme completo|longa completo|pel[ií]cula completa|filme na [ií]ntegra|filme brasileiro completo)\b',re.I)
+EXCLUDE=re.compile(r'\b(?:trailer|teaser|clip|clipe|making.of|episode|epis[oó]dio|part[ea]?\s+\d+|part (?:one|two|three|four)|temporada|season|shorts|commentary|entrevista|interview|compilation|compila[cç][aã]o)\b',re.I)
+def norm(s):
+    return ' '.join(re.sub(r'[^\w]+',' ',unicodedata.normalize('NFKD',s or '').encode('ascii','ignore').decode().casefold()).split())
+def read_url(url,params=None,headers=None,as_json=True):
+    if params: url+='?'+urlencode(params)
+    req=Request(url,headers={'User-Agent':UA,'Accept':'application/json' if as_json else 'text/html',**(headers or {})})
+    with urlopen(req,timeout=25) as r:
+        raw=r.read(12_000_000)
+    return json.loads(raw) if as_json else raw.decode('utf-8','replace')
+def video_id(url):
+    try:
+        u=urlsplit(url)
+        if u.scheme!='https' or u.username or u.password or u.port:return None
+        if u.hostname in ('www.youtube.com','youtube.com','m.youtube.com') and u.path=='/watch': v=parse_qs(u.query).get('v',[''])[0]
+        elif u.hostname=='youtu.be':v=u.path.strip('/')
+        elif u.hostname in ('www.youtube.com','youtube.com','www.youtube-nocookie.com') and u.path.startswith('/embed/'):v=u.path.split('/')[2]
+        else:return None
+        return v if ID.fullmatch(v) else None
+    except ValueError:return None
+def duration(value):
+    m=re.fullmatch(r'PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?',value or '')
+    return sum(int(n or 0)*factor for n,factor in zip(m.groups(),(3600,60,1))) if m else 0
+def available_video(v,channel_id):
+    s=v.get('snippet',{}); status=v.get('status',{}); c=v.get('contentDetails',{}); region=c.get('regionRestriction',{})
+    return (s.get('channelId')==channel_id and status.get('privacyStatus')=='public' and status.get('embeddable') is True
+      and s.get('liveBroadcastContent','none')=='none' and c.get('contentRating',{}).get('ytRating')!='ytAgeRestricted'
+      and ('allowed' not in region or 'BR' in region['allowed']) and 'BR' not in region.get('blocked',[])
+      and duration(c.get('duration'))>=MIN_RUNTIME_SECONDS)
+def yt(api,key,**params):
+    try:return read_url('https://www.googleapis.com/youtube/v3/'+api,{'key':key,**params})
+    except HTTPError as e:
+        # Never echo a request URL containing the credential.
+        raise RuntimeError('YouTube Data API HTTP '+str(e.code)) from None
+    except (URLError,TimeoutError,ValueError):
+        raise RuntimeError('YouTube Data API communication failed') from None
+def resolve_channels(key):
+    resolved={}
+    for c in CHANNELS:
+        query={'id':c['channel_id']} if c.get('channel_id') else {'forHandle':c['handle']}
+        items=yt('channels',key,part='id,snippet,contentDetails',**query).get('items',[])
+        if len(items)==1:
+            row=items[0]
+            resolved[c['name']]={**c,'channel_id':row['id'],'uploads':row['contentDetails']['relatedPlaylists']['uploads']}
+    return resolved
+def oembed(c):
+    """A public embeddable response with exact official channel URL, not a playback test."""
+    try:
+        data=read_url('https://www.youtube.com/oembed',{'url':'https://www.youtube.com/watch?v='+c['video_id'],'format':'json'})
+    except (HTTPError,URLError,TimeoutError,ValueError):
+        return None
+    conf=BY_NAME[c['channel']]
+    u=urlsplit(data.get('author_url',''))
+    if u.hostname not in ('youtube.com','www.youtube.com'):return None
+    path=u.path.rstrip('/').casefold()
+    paths={'/'+conf['handle'].casefold()}
+    if conf.get('channel_id'):paths.add('/channel/'+conf['channel_id'].casefold())
+    if conf['name']=='Museu Mazzaropi': paths.add('/c/museumazzaropi')
+    if path not in paths:return None
+    if c['video_id'] not in html.unescape(data.get('html','')):return None
+    if EXCLUDE.search(data.get('title','')):return None
+    return data
+def candidate_record(c,seconds=None,validation='OFFICIAL_OEMBED',poster=None):
+    m={'id':'yt-'+c['video_id'],'title':c['title'],'original_title':c.get('original_title',c['title']),'year':c['year'],'runtime':round(seconds/60) if seconds is not None else c['runtime'],'genres':c.get('genres',[]),'directors':c.get('directors',[]),'metadata_status':'matched','playback_status':'NOT_TESTED'}
+    if seconds is not None:m['duration_seconds']=seconds
+    if poster and urlsplit(poster).hostname in ('i.ytimg.com','img.youtube.com','image.tmdb.org'):m['poster']=poster
+    m['source']={'type':'youtube','video_id':c['video_id'],'authorized':True,'license':'Publicação oficial; direitos reservados','credit':c['channel'],'collection':c['channel'],'rights_evidence':c['evidence'],'status':'AUTHORIZED_EMBED','availability_validation':validation,'official_channel':c['channel']}
+    return m if eligible_movie(m) else None
+def filmelier_discovery():
+    """Discover links only from the distributor's own free YouTube film pages."""
+    from bs4 import BeautifulSoup
+    pages=set()
+    for i in range(1,8):
+        text=read_url(FILMELIER,{'page':i},as_json=False)
+        soup=BeautifulSoup(text,'html.parser')
+        more=set()
+        for a in soup.select('a[href]'):
+            href=urljoin(FILMELIER,a['href'])
+            u=urlsplit(href)
+            if u.hostname=='www.filmelier.com' and re.fullmatch(r'/br/filmes/\d+/[^/]+/?',u.path):
+                more.add('https://www.filmelier.com'+u.path)
+        if not more-pages:break
+        pages.update(more)
+    def parse(page):
+        try:
+            soup=BeautifulSoup(read_url(page,as_json=False),'html.parser')
+            return parse_filmelier_page(soup,page)
+        except (HTTPError,URLError,TimeoutError,ValueError):return None
+    with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
+        return [x for x in pool.map(parse,sorted(pages)) if x]
+def parse_filmelier_page(soup,page):
+    # A free provider label must be attached to this exact YouTube link.
+    found=set()
+    for label in soup.find_all(string=lambda x:x and x.strip()=='Filmelier TV YouTube'):
+        node=label.parent
+        for _ in range(6):
+            if not node:break
+            ids={video_id(a.get('href','')) for a in node.select('a[href]')}-{None}
+            t=norm(node.get_text(' ',strip=True))
+            if len(ids)==1 and 'com anuncios' in t and 'aluguel' not in t and 'compra' not in t:
+                found.update(ids);break
+            if len(ids)>1:break
+            node=node.parent
+    if len(found)!=1:return None
+    text=soup.get_text('\n',strip=True)
+    name=soup.find('h1')
+    if not name:return None
+    yr=re.search(r'Ano de produ[cç][aã]o\s*(\d{4})',text)
+    r=re.search(r'Dura[cç][aã]o\s*(?:(\d+)\s*h\s*)?(\d+)\s*min',text)
+    if not yr or not r:return None
+    # The production year is a conservative eligibility check, but not the
+    # original release year; require the TMDB match before auto-publishing.
+    orig=re.search(r'T[ií]tulo Original\s*\n([^\n]+)',text)
+    runtime=int(r[1] or 0)*60+int(r[2])
+    if int(yr[1])<1965 or runtime<40:return None
+    return {'video_id':next(iter(found)),'title':name.get_text(strip=True),'original_title':orig[1].strip() if orig else name.get_text(strip=True),'production_year':int(yr[1]),'runtime':runtime,'channel':'Filmelier TV BR','evidence':page,'discovery':'official_title_page'}
+def clean_video_title(title,channel):
+    if EXCLUDE.search(title):return None
+    if channel=='Korean Classic Film':
+        m=re.search(r'\((19\d{2}|20\d{2})\)\s*/\s*(.+)',title)
+        if not m:return None
+        return re.sub(r'\s*\([^)]*\)\s*$','',m[2]).strip(),int(m[1])
+    if not FULL.search(title):return None
+    title=re.sub(r'^\[4K\]\s*','',title,flags=re.I)
+    title=re.split(r'\s*\|\s*|\s+-\s+(?:filme|full|pel[ií]cula|dublado|legendado)',title,maxsplit=1,flags=re.I)[0]
+    title=FULL.sub('',title).strip(' -:|')
+    title=re.sub(r'^Mazzaropi\s*-\s*','',title,flags=re.I)
+    y=re.search(r'\((19\d{2}|20\d{2})\)',title)
+    if y:title=title[:y.start()].strip()
+    return (title,int(y[1]) if y else None) if len(title)>=3 else None
+def tmdb_match(title,year_hint,runtime,token,original=None):
+    if not token:return None
+    headers={'Authorization':'Bearer '+token}
+    query=original or title
+    try:
+        data=read_url('https://api.themoviedb.org/3/search/movie',{'query':query,'language':'pt-BR','include_adult':'false'},headers=headers)
+        keys={norm(title),norm(query)}
+        matches=[]
+        for row in data.get('results',[]):
+            if not keys.intersection({norm(row.get('title')),norm(row.get('original_title'))}):continue
+            if not re.match(r'\d{4}',row.get('release_date') or ''):continue
+            year=int(row['release_date'][:4])
+            if year<1965 or (year_hint and abs(year-year_hint)>1):continue
+            matches.append(row)
+        if len(matches)!=1:return None
+        d=read_url('https://api.themoviedb.org/3/movie/'+str(matches[0]['id']),{'language':'pt-BR'},headers=headers)
+        minutes=d.get('runtime') or 0
+        if minutes<40 or abs(minutes-runtime)>max(8,minutes*.12):return None
+        return {'title':d.get('title') or title,'original_title':d.get('original_title') or query,'year':int(d['release_date'][:4]),'runtime':runtime,'genres':[g['name'] for g in d.get('genres',[])],'tmdb_id':d['id'],'poster':'https://image.tmdb.org/t/p/w342'+d['poster_path'] if d.get('poster_path') else None}
+    except (HTTPError,URLError,TimeoutError,ValueError,KeyError):return None
+def discover_api(key,token,resolved):
+    results=[]
+    for name,c in resolved.items():
+        ids=[]; page=None
+        for _ in range(30):
+            params={'part':'contentDetails','playlistId':c['uploads'],'maxResults':50}
+            if page:params['pageToken']=page
+            p=yt('playlistItems',key,**params)
+            ids.extend(x['contentDetails']['videoId'] for x in p.get('items',[]))
+            page=p.get('nextPageToken')
+            if not page:break
+        for start in range(0,len(ids),50):
+            videos=yt('videos',key,part='snippet,contentDetails,status',id=','.join(ids[start:start+50])).get('items',[])
+            for v in videos:
+                if not available_video(v,c['channel_id']):continue
+                s=v['snippet']
+                t=clean_video_title(s.get('title',''),name)
+                if not t:continue
+                title,year=t
+                desc=s.get('description','')
+                hint=re.search(r'(?:Year of production|Ano de produ[cç][aã]o|Ano de lan[cç]amento)\s*:\s*(\d{4})',desc,re.I)
+                if hint:year=int(hint[1])
+                seconds=duration(v['contentDetails']['duration'])
+                results.append((v,c,title,year,seconds))
+        print('Channel scanned:',name,len(ids),flush=True)
+    def match(x):
+        v,c,title,year,seconds=x
+        data=tmdb_match(title,year,seconds/60,token)
+        if not data:return None
+        d=candidate_record({**data,'video_id':v['id'],'channel':c['name'],'evidence':c['evidence']},seconds,'YOUTUBE_API_EMBEDDABLE_BR',data.get('poster') or v['snippet'].get('thumbnails',{}).get('high',{}).get('url'))
+        if d:d['tmdb_id']=data['tmdb_id']
+        return d
+    with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
+        return [x for x in pool.map(match,results) if x]
+def main():
+    token=os.getenv('TMDB_READ_TOKEN','').strip()
+    key=os.getenv('YOUTUBE_API_KEY','').strip() or os.getenv('GOOGLE_DRIVE_API_KEY','').strip()
+    existing=json.loads((DATA/'catalog.json').read_text())
+    rows={m['id']:m for m in existing if eligible_movie(m)}
+    report={'before':len(rows),'curated_candidates':len(CANDIDATES),'api':'NOT_CONFIGURED','official_page_discovered':0}
+    curated={c['video_id']:c for c in CANDIDATES}
+    try:
+        discovered=filmelier_discovery()
+        report['official_page_discovered']=len(discovered)
+        for c in discovered:
+            if c['video_id'] not in curated:
+                m=tmdb_match(c['title'],c['production_year'],c['runtime'],token,c.get('original_title'))
+                if m:curated[c['video_id']]={**c,**m}
+    except Exception as e:
+        report['official_page_error']=type(e).__name__
+    resolved={};api_records={};api_verified=False
+    if key:
+        try:
+            resolved=resolve_channels(key)
+            for start in range(0,len(curated),50):
+                items=yt('videos',key,part='snippet,contentDetails,status',id=','.join(list(curated)[start:start+50])).get('items',[])
+                api_records.update({v['id']:v for v in items})
+            api_verified=True
+            report['api']='AVAILABLE'
+        except RuntimeError as e:
+            report['api']=str(e)
+    count=0
+    for c in curated.values():
+        if not eligible_movie(c):continue
+        conf=resolved.get(c['channel'])
+        if api_verified and conf:
+            v=api_records.get(c['video_id'])
+            if not v or not available_video(v,conf['channel_id']):
+                rows.pop('yt-'+c['video_id'],None);continue
+            seconds=duration(v['contentDetails']['duration'])
+            if abs(seconds/60-c['runtime'])>max(8,c['runtime']*.12):
+                rows.pop('yt-'+c['video_id'],None);continue
+            m=candidate_record(c,seconds,'YOUTUBE_API_EMBEDDABLE_BR',v['snippet'].get('thumbnails',{}).get('high',{}).get('url'))
+        else:
+            data=oembed(c)
+            if not data:continue
+            m=candidate_record(c,validation='OFFICIAL_OEMBED',poster=data.get('thumbnail_url'))
+        if m:rows[m['id']]=m;count+=1
+    report['curated_validated']=count
+    if api_verified and token:
+        try:
+            additions=discover_api(key,token,resolved)
+            for m in additions:rows[m['id']]=m
+            report['channel_imported']=len(additions)
+        except RuntimeError as e:report['channel_import_error']=str(e)
+    # Deduplicate across source providers and encodings by canonical identity.
+    merged={}
+    for m in rows.values():
+        identity=(norm(m.get('original_title') or m['title']),m['year'])
+        if identity not in merged or (m.get('source',{}).get('availability_validation')=='YOUTUBE_API_EMBEDDABLE_BR' and merged[identity].get('source',{}).get('availability_validation')!='YOUTUBE_API_EMBEDDABLE_BR'):
+            merged[identity]=m
+    result=sorted(merged.values(),key=lambda m:(norm(m['title']),m['year']))
+    if not result:raise RuntimeError('No eligible movies; refusing empty catalog')
+    report['catalog']=len(result)
+    report['by_source']={name:sum(m['source'].get('collection')==name for m in result) for name in sorted({m['source'].get('collection','') for m in result})}
+    report['playback_verified']=0
+    for filename,content in [('catalog.json',result),('playable.json',result),('official-report.json',report)]:
+        p=DATA/filename;tmp=p.with_suffix('.tmp');tmp.write_text(json.dumps(content,ensure_ascii=False,indent=2)+'\n');tmp.replace(p)
+    print(json.dumps(report,ensure_ascii=False,indent=2))
+if __name__=='__main__':main()

@@ -34,6 +34,11 @@ export function renderPlayer(box,m){
   frame=document.createElement('video');frame.className='player-frame';frame.controls=true;frame.preload='metadata';frame.playsInline=true;frame.src=s.media_url;frame.setAttribute('aria-label','Reprodução de '+m.title);
  }else frame=createPlayerFrame(s.type,s.type==='youtube'?s.video_id:s.drive_id,m.title);
  const credit=document.createElement('p');credit.textContent=s.credit+' — '+s.license+'. Reprodução fornecida pela fonte externa; os créditos originais são preservados.';
- const evidence=document.createElement('a');try{const u=new URL(s.rights_evidence);if(u.protocol==='https:'){evidence.href=u.href;evidence.target='_blank';evidence.rel='noopener noreferrer';evidence.textContent='Licença e origem';}}catch{}
- area.append(frame,credit,evidence);box.append(area);
+ const evidence=document.createElement('a');try{const u=new URL(s.rights_evidence);if(u.protocol==='https:'){evidence.href=u.href;evidence.target='_blank';evidence.rel='noopener noreferrer';evidence.textContent='Fonte oficial e direitos';}}catch{}
+ area.append(frame,credit,evidence);
+ if(s.type==='youtube'){
+  const original=document.createElement('a');original.href='https://www.youtube.com/watch?v='+s.video_id;original.target='_blank';original.rel='noopener noreferrer';original.textContent='Abrir na fonte oficial (se o player estiver indisponível)';
+  const note=document.createElement('p');note.append(original);area.append(note);
+ }
+ box.append(area);
 }

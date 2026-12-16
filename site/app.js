@@ -28,7 +28,7 @@ function render(){
  const root=$('movies');root.replaceChildren();
  for(const m of results.slice(0,visible)){
   const card=el('article',null,'movie'),poster=el('button',null,'poster');poster.type='button';poster.setAttribute('aria-label','Detalhes de '+m.title);poster.onclick=()=>details(m);
-  if(m.poster&&/^https:\/\/(image\.tmdb\.org|upload\.wikimedia\.org|thumb\.wikimedia\.org)\//.test(m.poster)){const img=el('img');img.src=m.poster;img.alt='';img.loading='lazy';img.onerror=()=>poster.replaceChildren(el('span',m.title+' · '+(m.year||''),'poster-fallback'));poster.append(img);}else poster.append(el('span',m.title+' · '+(m.year||''),'poster-fallback'));
+  if(m.poster&&/^https:\/\/(image\.tmdb\.org|upload\.wikimedia\.org|thumb\.wikimedia\.org|i\.ytimg\.com|img\.youtube\.com)\//.test(m.poster)){const img=el('img');img.src=m.poster;img.alt='';img.loading='lazy';img.onerror=()=>poster.replaceChildren(el('span',m.title+' · '+(m.year||''),'poster-fallback'));poster.append(img);}else poster.append(el('span',m.title+' · '+(m.year||''),'poster-fallback'));
   const h=el('h2',m.title),meta=el('p',[m.year,m.runtime?m.runtime+' min':null,m.rating!=null?'★ '+m.rating.toFixed(1):null].filter(Boolean).join(' · ')||'Metadados pendentes','meta');
   const fav=el('button',favorites.has(m.id)?'Na minha lista':'Adicionar à lista','favorite');fav.setAttribute('aria-pressed',String(favorites.has(m.id)));fav.onclick=()=>toggle(m.id);
   card.append(poster,h,meta);if(canPlay(m)){const watch=el('button','Assistir aqui','watch-button');watch.onclick=()=>details(m);card.append(watch);}else if(free(m))card.append(el('p','Gratuito / anúncios externos','meta free'));card.append(fav);root.append(card);
@@ -49,6 +49,7 @@ try{
  movies=(await r.json()).filter(m=>canPlay(m)&&eligibleMovie(m));
  try{const s=await fetch('data/playable.json');if(s.ok)movies=attachSources(movies,await s.json()).filter(m=>canPlay(m)&&eligibleMovie(m));}catch{}
  $('playable-note').textContent=movies.filter(m=>canPlay(m)&&eligibleMovie(m)).length+' filmes lançados a partir de 1965, de pelo menos 40 minutos, com reprodução integrada e fonte identificada. A disponibilidade pode variar conforme o provedor.';
+ for(const origin of [...new Set(movies.map(m=>m.source?.collection).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'pt-BR')))$('origin').append(new Option(origin,origin));
  for(const genre of [...new Set(movies.flatMap(m=>m.genres||[]))].sort((a,b)=>a.localeCompare(b,'pt-BR')))$('genre').append(new Option(genre,genre));
  for(const decade of [...new Set(movies.filter(m=>m.year).map(m=>Math.floor(m.year/10)*10))].sort((a,b)=>b-a))$('decade').append(new Option(decade+'–'+(decade+9),decade));
  render();

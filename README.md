@@ -17,3 +17,7 @@ Vercel (integração Git com main).
 
 ## Testes
 `python -m unittest discover -s tests` e `npm test`. Os testes verificam a consistência do catálogo e o contrato do player; não certificam reprodução real individual. O diagnóstico legado do PDF permanece apenas como ferramenta local, não alimenta o acervo público.
+
+## Canais oficiais de filmes
+
+`pipeline/official_catalog.py` utiliza o catálogo oficial Filmelier TV e canais de distribuidoras/estúdios selecionados. A lista de candidatos tem evidência de publicação por título; somente candidatos com oEmbed do canal esperado ou `videos.list` público, incorporável e não bloqueado no Brasil são promovidos pela expansão automática. As sementes vinculadas diretamente a publicações oficiais têm status de reprodução ainda não testado. O player respeita anúncios, restrições geográficas e remoções. O YouTube Data API v3 usa `YOUTUBE_API_KEY` se existir, ou tenta a chave Google já configurada. Se a API não estiver habilitada, o fluxo registra isso e usa oEmbed para candidatos conhecidos, sem expor chaves. TMDB_READ_TOKEN é utilizado para cruzamento exato de título, ano e duração. Esta etapa não confirma avanço do vídeo no navegador. O catálogo permanece limitado a filmes de 1965 em diante e 40 minutos ou mais. Dados TMDB: This product uses the TMDB API but is not endorsed or certified by TMDB.

@@ -1,5 +1,60 @@
 [
   {
+    "id": "yt-BIzrDqwwZBQ",
+    "title": "A Última Vingança",
+    "original_title": "The G",
+    "year": 2023,
+    "runtime": 106,
+    "genres": [
+      "Suspense"
+    ],
+    "directors": [
+      "Karl R. Hearne"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "source": {
+      "type": "youtube",
+      "video_id": "BIzrDqwwZBQ",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "Filmelier TV BR",
+      "collection": "Filmelier TV BR",
+      "rights_evidence": "https://www.filmelier.com/br/filmes/28688/a-ultima-vinganca",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "OFFICIAL_PUBLICATION_LINK",
+      "official_channel": "Filmelier TV BR"
+    }
+  },
+  {
+    "id": "yt-h7WY9a9WLvE",
+    "title": "Adeus, Idiotas",
+    "original_title": "Adieu les cons",
+    "year": 2020,
+    "runtime": 87,
+    "genres": [
+      "Comédia",
+      "Drama"
+    ],
+    "directors": [
+      "Albert Dupontel"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "source": {
+      "type": "youtube",
+      "video_id": "h7WY9a9WLvE",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "Filmelier TV BR",
+      "collection": "Filmelier TV BR",
+      "rights_evidence": "https://www.filmelier.com/br/filmes/18334/adeus-idiotas",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "OFFICIAL_PUBLICATION_LINK",
+      "official_channel": "Filmelier TV BR"
+    }
+  },
+  {
     "id": "wd-Q60202926",
     "title": "All Creatures Welcome",
     "year": 2018,
@@ -21,6 +76,34 @@
       "rights_evidence": "https://commons.wikimedia.org/wiki/File:All_Creatures_Welcome_-_official_version_%28SUBs-DE-EN%29.webm",
       "status": "AUTHORIZED_EMBED",
       "collection": "Wikimedia Commons"
+    }
+  },
+  {
+    "id": "yt-LX2FIJYYym4",
+    "title": "De Volta aos Dinossauros",
+    "original_title": "Timescape",
+    "year": 2022,
+    "runtime": 80,
+    "genres": [
+      "Aventura",
+      "Ficção científica"
+    ],
+    "directors": [
+      "Aristomenis Tsirbas"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "source": {
+      "type": "youtube",
+      "video_id": "LX2FIJYYym4",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "Filmelier TV BR",
+      "collection": "Filmelier TV BR",
+      "rights_evidence": "https://www.filmelier.com/br/filmes/23212/de-volta-aos-dinossauros",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "OFFICIAL_PUBLICATION_LINK",
+      "official_channel": "Filmelier TV BR"
     }
   },
   {
@@ -46,6 +129,88 @@
       "rights_evidence": "https://commons.wikimedia.org/wiki/File:Dominion_%282018%29_%E2%80%93_full_documentary.webm",
       "status": "AUTHORIZED_EMBED",
       "collection": "Wikimedia Commons"
+    }
+  },
+  {
+    "id": "yt-NTWA_7-ld_U",
+    "title": "Moscou Não Acredita em Lágrimas",
+    "original_title": "Moscow Does Not Believe in Tears",
+    "year": 1979,
+    "runtime": 150,
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "directors": [
+      "Vladimir Menshov"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "source": {
+      "type": "youtube",
+      "video_id": "NTWA_7-ld_U",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "Mosfilm",
+      "collection": "Mosfilm",
+      "rights_evidence": "https://www.mosfilm.ru/about/news/onlayn-resursy-mosfilma-rost-auditorii-v-rossii-i-za-rubezhom/",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "OFFICIAL_PUBLICATION_LINK",
+      "official_channel": "Mosfilm"
+    }
+  },
+  {
+    "id": "yt-yg8I3rqV_Ds",
+    "title": "O Desafio de Marguerite",
+    "original_title": "Le théorème de Marguerite",
+    "year": 2023,
+    "runtime": 112,
+    "genres": [
+      "Drama"
+    ],
+    "directors": [
+      "Anna Novion"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "source": {
+      "type": "youtube",
+      "video_id": "yg8I3rqV_Ds",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "Filmelier TV BR",
+      "collection": "Filmelier TV BR",
+      "rights_evidence": "https://www.filmelier.com/br/filmes/22945/marguerites-theorem",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "OFFICIAL_PUBLICATION_LINK",
+      "official_channel": "Filmelier TV BR"
+    }
+  },
+  {
+    "id": "yt-kZ53x1pQIjQ",
+    "title": "O Jeca Macumbeiro",
+    "original_title": "O Jeca Macumbeiro",
+    "year": 1975,
+    "runtime": 87,
+    "genres": [
+      "Comédia"
+    ],
+    "directors": [
+      "Pio Zamuner"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "source": {
+      "type": "youtube",
+      "video_id": "kZ53x1pQIjQ",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "Museu Mazzaropi",
+      "collection": "Museu Mazzaropi",
+      "rights_evidence": "https://www.museumazzaropi.org.br/filmes/o-jeca-macumbeiro/",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "OFFICIAL_PUBLICATION_LINK",
+      "official_channel": "Museu Mazzaropi"
     }
   },
   {
@@ -121,6 +286,34 @@
     }
   },
   {
+    "id": "yt-Q3hBLv-HLEc",
+    "title": "Stalker",
+    "original_title": "Stalker",
+    "year": 1979,
+    "runtime": 162,
+    "genres": [
+      "Ficção científica",
+      "Drama"
+    ],
+    "directors": [
+      "Andrei Tarkovsky"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "source": {
+      "type": "youtube",
+      "video_id": "Q3hBLv-HLEc",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "Mosfilm",
+      "collection": "Mosfilm",
+      "rights_evidence": "https://www.mosfilm.ru/cinema/films/stalker/",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "OFFICIAL_PUBLICATION_LINK",
+      "official_channel": "Mosfilm"
+    }
+  },
+  {
     "id": "wd-Q118444777",
     "title": "The Poisoned Chalice",
     "year": 2018,
@@ -140,6 +333,33 @@
       "rights_evidence": "https://commons.wikimedia.org/wiki/File:%D8%AC%D8%A7%D9%85_%D8%B2%D9%87%D8%B1%D8%9B_%D9%81%D8%B1%D8%B5%D8%AA%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D8%B2_%D8%AF%D8%B3%D8%AA_%D8%B1%D9%81%D8%AA%D9%87_%D8%A7%DB%8C%D8%B1%D8%A7%D9%86_%D8%AF%D8%B1_%D8%AC%D9%86%DA%AF.webm",
       "status": "AUTHORIZED_EMBED",
       "collection": "Wikimedia Commons"
+    }
+  },
+  {
+    "id": "yt-l-M1cW4R3mk",
+    "title": "Viajantes Destemidos",
+    "original_title": "Northern Comfort",
+    "year": 2023,
+    "runtime": 97,
+    "genres": [
+      "Comédia"
+    ],
+    "directors": [
+      "Hafsteinn Gunnar Sigurðsson"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "source": {
+      "type": "youtube",
+      "video_id": "l-M1cW4R3mk",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "Filmelier TV BR",
+      "collection": "Filmelier TV BR",
+      "rights_evidence": "https://www.filmelier.com/br/filmes/26475/viajantes-destemidos",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "OFFICIAL_PUBLICATION_LINK",
+      "official_channel": "Filmelier TV BR"
     }
   },
   {
