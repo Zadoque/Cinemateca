@@ -4,3 +4,5 @@ test('normalizes accents and combines filters',()=>assert.equal(filterMovies(mov
 test('unknown runtime excluded',()=>assert.equal(filterMovies(movies,{runtime:'90'}).length,0));
 test('empty query returns all',()=>assert.equal(filterMovies(movies).length,2));
 test('unknown provider is not free',()=>assert.equal(filterMovies(movies,{availability:'free'}).length,1));
+
+test('filters original PDF provenance',()=>assert.equal(filterMovies([{title:'PDF',source_records:[1]},{title:'Other'}],{origin:'pdf'})[0].title,'PDF'));
