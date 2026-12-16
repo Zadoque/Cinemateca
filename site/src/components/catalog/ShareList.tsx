@@ -20,6 +20,7 @@ export default function ShareList({ favorites }: ShareListProps) {
       </div>
       {!favorites.size && <p className="text-xs text-stone-400">Adicione pelo menos um filme para compartilhar.</p>}
       {!share.mode && share.error && <p role="alert" className="text-sm text-amber-200">{share.error}</p>}
+      {share.whatsappFallback && <p role="status" className="text-sm text-stone-300">A nova aba não foi aberta automaticamente. <a href={share.whatsappFallback} target="_blank" rel="noopener noreferrer" className="font-semibold text-[#edbd75] underline">Abrir WhatsApp em outra aba</a></p>}
       {share.notice && <p role="status" className="text-sm text-[#edbd75]">{share.notice}</p>}
       {share.link && <label className="grid gap-2 text-xs text-stone-400">Link gerado
         <input readOnly value={share.link} onFocus={event => event.currentTarget.select()} className="min-h-11 w-full rounded-lg border border-white/15 bg-[#101217] px-3 text-base text-stone-100" />

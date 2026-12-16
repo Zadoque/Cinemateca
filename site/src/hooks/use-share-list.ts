@@ -11,6 +11,7 @@ export function useShareList(favorites: ReadonlySet<string>) {
   const [error,setError] = useState<string | null>(null)
   const [link,setLink] = useState('')
   const [notice,setNotice] = useState('')
+  const [whatsappFallback,setWhatsappFallback] = useState('')
   const running = useRef(false)
 
   async function share(input: string, action: ShareMode) {
@@ -25,7 +26,16 @@ export function useShareList(favorites: ReadonlySet<string>) {
     setError(null)
     setNotice('')
     setLink('')
+    setWhatsappFallback('')
+    let tab: Window | null = null
     try {
+      // Reserve the new tab during the click, before async compression.
+      if (action === 'whatsapp') {
+        try {
+          tab = window.open('about:blank','_blank')
+          if (tab) tab.opener = null
+        } catch { tab?.close(); tab = null }
+      }
       const token = await encodeSharedList(sender,favorites)
       const url = sharedListUrl(window.location.origin,token)
       saveShareName(sender)
@@ -33,8 +43,11 @@ export function useShareList(favorites: ReadonlySet<string>) {
       setLink(url)
       setMode(null)
       if (action === 'whatsapp') {
-        // Same-tab navigation works even after asynchronous compression on mobile.
-        window.location.assign(whatsappShareUrl(sender,url))
+        const destination = whatsappShareUrl(sender,url)
+        if (tab && !tab.closed) {
+          try { tab.location.replace(destination) }
+          catch { tab.close(); setWhatsappFallback(destination) }
+        } else setWhatsappFallback(destination)
       } else {
         try {
           await navigator.clipboard.writeText(url)
@@ -42,6 +55,7 @@ export function useShareList(favorites: ReadonlySet<string>) {
         } catch { setNotice('Selecione e copie o link abaixo.') }
       }
     } catch (cause) {
+      tab?.close()
       setError(cause instanceof Error ? cause.message : 'Não foi possível compartilhar a lista.')
     } finally {
       running.current = false
@@ -52,11 +66,12 @@ export function useShareList(favorites: ReadonlySet<string>) {
     setError(null)
     setNotice('')
     setLink('')
+    setWhatsappFallback('')
     if (!favorites.size || running.current) return
     if (name && name.length <= MAX_SHARE_NAME) void share(name,action)
     else setMode(action)
   }
   function editName() { setError(null); setMode('whatsapp') }
   function close() { if (!running.current) { setMode(null); setError(null) } }
-  return { name,mode,busy,error,link,notice,begin,editName,close,submit:(value:string) => { if (mode) void share(value,mode) } }
+  return { name,mode,busy,error,link,notice,whatsappFallback,begin,editName,close,submit:(value:string) => { if (mode) void share(value,mode) } }
 }
