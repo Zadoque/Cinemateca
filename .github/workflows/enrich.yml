@@ -20,6 +20,7 @@ on:
       - 'pipeline/channel-candidates.json'
       - 'pipeline/channel_discovery.py'
       - 'pipeline/tmdb_client.py'
+      - 'pipeline/retry_queue.py'
       - 'pipeline/enrich.py'
       - 'pipeline/tmdb_metadata.py'
       - 'pipeline/official-candidates.json'
@@ -37,7 +38,7 @@ jobs:
     timeout-minutes: 90
     env:
       TMDB_RPS: '3'
-      TMDB_REQUEST_BUDGET: '3600'
+      TMDB_REQUEST_BUDGET: '2400'
       TMDB_CACHE_PATH: .cache/tmdb.sqlite3
     steps:
       - uses: actions/checkout@v4
@@ -58,6 +59,7 @@ jobs:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           GOOGLE_DRIVE_API_KEY: ${{ secrets.GOOGLE_DRIVE_API_KEY }}
           TMDB_READ_TOKEN: ${{ secrets.TMDB_READ_TOKEN }}
+          TMDB_REQUEST_BUDGET: '1800'
         run: python pipeline/official_catalog.py
       - name: Restore TMDB covers and metadata
         env:

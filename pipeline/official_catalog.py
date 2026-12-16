@@ -7,6 +7,7 @@ from urllib.request import Request,urlopen
 from urllib.error import HTTPError,URLError
 from catalog_policy import eligible_movie,MIN_RUNTIME_SECONDS
 from tmdb_client import api as tmdb_api, client as tmdb_client, BudgetExceeded
+from retry_queue import run_queue
 from channel_discovery import resolve_candidates
 from video_languages import video_languages, preferred_language
 ROOT=Path(__file__).resolve().parents[1]
@@ -184,9 +185,11 @@ def tmdb_match(title,year_hint,runtime,token,original=None,prefer_spanish=False)
         if minutes<40 or abs(minutes-runtime)>max(8,minutes*.12):return None
         return {'title':d.get('title') or title,'original_title':d.get('original_title') or query,'year':int(d['release_date'][:4]),'runtime':runtime,'genres':[g['name'] for g in d.get('genres',[])],'tmdb_id':d['id'],'poster':'https://image.tmdb.org/t/p/w342'+d['poster_path'] if d.get('poster_path') else None}
     except (HTTPError,URLError,TimeoutError,ValueError,KeyError):return None
-def discover_api(key,token,resolved,known_ids=None):
+def discover_api(key,token,resolved,known_ids=None,queue_report=None,prior_outcomes=None):
     results=[]
     seen_video=set(known_ids or ())
+    prior_outcomes=prior_outcomes or {}
+    cutoff=time.time()-7*86400
     for name,c in resolved.items():
         ids=[]; page=None
         for _ in range(30 if name in BY_NAME else 6):
@@ -202,6 +205,8 @@ def discover_api(key,token,resolved,known_ids=None):
                 if v['id'] in seen_video or not available_video(v,c['channel_id']):continue
                 seen_video.add(v['id'])
                 s=v['snippet']
+                old=prior_outcomes.get(v['id'],{})
+                if old.get('status') in ('NO_MATCH','BAD_RESPONSE') and old.get('ts',0)>cutoff and old.get('title')==s.get('title'):continue
                 t=clean_video_title(s.get('title',''),name)
                 if not t:continue
                 title,year=t
@@ -236,19 +241,16 @@ def discover_api(key,token,resolved,known_ids=None):
     # Stable priority: Portuguese/Spanish evidence first, then other/unknown; preserve round-robin.
     ordered.sort(key=lambda x:not preferred_language(video_languages(x[0])))
     print('TMDB matching started:',len(ordered),'candidates;',sum(preferred_language(video_languages(x[0])) for x in ordered),'PT/ES priority',flush=True)
-    output=[]
-    last=time.monotonic()
-    for i,x in enumerate(ordered,1):
-        try:
-            m=match(x)
-            if m:output.append(m)
-        except BudgetExceeded:
-            print('TMDB budget/cooldown reached; preserving completed matches',flush=True)
-            break
-        if i%25==0 or time.monotonic()-last>=15 or i==len(ordered):
-            print(f'TMDB matching: {i}/{len(ordered)} candidates; {len(output)} matched; {tmdb_client().stats()}',flush=True)
-            last=time.monotonic()
-    return output
+    done,q=run_queue(ordered,match,key=lambda x:x[0]['id'],label='TMDB discovery',stats=tmdb_client().stats)
+    outcomes={vid:o for vid,o in prior_outcomes.items() if o.get('ts',0)>cutoff}
+    titles={x[0]['id']:x[0]['snippet'].get('title') for x in ordered}
+    for x,m in done:
+        outcomes[x[0]['id']]={'status':'MATCHED' if m else 'NO_MATCH','ts':time.time(),'title':titles[x[0]['id']]}
+    for failure in q['bad']:
+        outcomes[failure['id']]={'status':'BAD_RESPONSE','ts':time.time(),'title':titles[failure['id']],'reason':failure['reason']}
+    if queue_report is not None:queue_report.update(q,video_outcomes=outcomes)
+    return [m for _,m in done if m]
+
 def main():
     token=os.getenv('TMDB_READ_TOKEN','').strip()
     key=os.getenv('YOUTUBE_API_KEY','').strip() or os.getenv('GOOGLE_DRIVE_API_KEY','').strip()
@@ -268,10 +270,10 @@ def main():
     try:
         discovered=filmelier_discovery()
         report['official_page_discovered']=len(discovered)
-        for c in discovered:
-            if c['video_id'] not in curated and not blocked_br(c['video_id']):
-                m=tmdb_match(c['title'],c['production_year'],c['runtime'],token,c.get('original_title'))
-                if m:curated[c['video_id']]={**c,**m}
+        candidates=[c for c in discovered if c['video_id'] not in curated and not blocked_br(c['video_id'])]
+        done,report['filmelier_queue']=run_queue(candidates,lambda c:tmdb_match(c['title'],c['production_year'],c['runtime'],token,c.get('original_title')),key=lambda c:c['video_id'],label='Filmelier metadata',stats=tmdb_client().stats)
+        for c,m in done:
+            if m:curated[c['video_id']]={**c,**m}
     except Exception as e:
         report['official_page_error']=type(e).__name__
     resolved={};api_records={};api_verified=False
@@ -327,7 +329,9 @@ def main():
     report['pending_regional_validation']=pending
     if api_verified and token:
         try:
-            additions=discover_api(key,token,resolved,{m['source']['video_id'] for m in rows.values() if m.get('source',{}).get('type')=='youtube' and m.get('source',{}).get('region_status')=='API_AVAILABLE_BR' and m.get('languages',{}).get('language_status') in ('DOCUMENTED','UNKNOWN')})
+            report['discovery_queue']={}
+            previous_report=json.loads((DATA/'official-report.json').read_text()) if (DATA/'official-report.json').exists() else {}
+            additions=discover_api(key,token,resolved,{m['source']['video_id'] for m in rows.values() if m.get('source',{}).get('type')=='youtube' and m.get('source',{}).get('region_status')=='API_AVAILABLE_BR' and m.get('languages',{}).get('language_status') in ('DOCUMENTED','UNKNOWN')},queue_report=report['discovery_queue'],prior_outcomes=previous_report.get('discovery_queue',{}).get('video_outcomes',{}))
             for m in additions:rows[m['id']]=m
             report['channel_imported']=len(additions)
         except RuntimeError as e:report['channel_import_error']=str(e)
@@ -351,5 +355,5 @@ def main():
     report['youtube_region_unverified']=sum(m.get('source',{}).get('region_status')=='UNVERIFIED_BR' for m in result)
     for filename,content in [('catalog.json',result),('playable.json',result),('official-report.json',report)]:
         p=DATA/filename;tmp=p.with_suffix('.tmp');tmp.write_text(json.dumps(content,ensure_ascii=False,indent=2)+'\n');tmp.replace(p)
-    print(json.dumps(report,ensure_ascii=False,indent=2))
+    print(json.dumps({**report,'discovery_queue':{k:v for k,v in report.get('discovery_queue',{}).items() if k!='video_outcomes'}},ensure_ascii=False,indent=2))
 if __name__=='__main__':main()

@@ -2,7 +2,8 @@ import io,json,sys,tempfile,unittest
 from pathlib import Path
 from urllib.error import HTTPError
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'pipeline'))
-from tmdb_client import TMDBClient,BudgetExceeded
+from tmdb_client import TMDBClient,BudgetExceeded,RetryLater,BadResponse
+from retry_queue import run_queue
 from channel_discovery import CANDIDATES,accept
 class ScaleTests(unittest.TestCase):
     def test_candidates(self):
@@ -25,6 +26,9 @@ class ScaleTests(unittest.TestCase):
             return io.BytesIO(b'{"ok":true}')
         with tempfile.TemporaryDirectory() as d:
             c=TMDBClient(3,3,Path(d)/'cache.db',clock=lambda:now[0],sleep=sleep,transport=transport)
+            with self.assertRaises(RetryLater):c.get('search/movie','token',query='x')
+            # Simulate the persisted cooldown expiring (wall clock).
+            c.db.execute('UPDATE failures SET ready=0');c.db.execute('UPDATE cooldown SET ready=0');c.db.commit();sleep(7)
             self.assertTrue(c.get('search/movie','token',query='x')['ok'])
             self.assertEqual(c.get('search/movie','token',query='x'),{'ok':True})
             self.assertEqual(len(calls),2)
@@ -33,4 +37,42 @@ class ScaleTests(unittest.TestCase):
             self.assertGreaterEqual(calls[2]-calls[1],1/3-.00001)
             with self.assertRaises(BudgetExceeded):c.get('search/movie','token',query='z')
             self.assertEqual(c.stats()['cache_hits'],1)
+            c.db.close()
+
+    def test_fifo_defers_failed_candidate(self):
+        clock=[0.];order=[];counts={}
+        def sleep(n):clock[0]+=n
+        def work(x):
+            order.append(x);counts[x]=counts.get(x,0)+1
+            if x=='A' and counts[x]==1:raise RetryLater(2,'HTTP_503')
+            return x
+        done,report=run_queue(['A','B','C'],work,clock=lambda:clock[0],sleep=sleep)
+        self.assertEqual(order,['A','B','C','A'])
+        self.assertEqual(len(done),3)
+        self.assertEqual(report['requeues'],1)
+    def test_bad_request_does_not_abort_queue(self):
+        def work(x):
+            if x=='A':raise BadResponse('HTTP_404')
+            return x
+        done,report=run_queue(['A','B'],work)
+        self.assertEqual(done,[('B','B')])
+        self.assertEqual(report['bad'][0]['status'],'BAD_RESPONSE')
+    def test_long_cooldown_is_deferred(self):
+        def work(x):raise RetryLater(120,'HTTP_429')
+        done,report=run_queue(['A','B'],work,tail_wait=0)
+        self.assertEqual(len(done),0)
+        self.assertEqual(len(report['deferred']),2)
+    def test_five_network_attempts_only(self):
+        calls=[]
+        def transport(req,timeout):
+            calls.append(req.full_url)
+            raise HTTPError(req.full_url,503,'unavailable',{},io.BytesIO())
+        with tempfile.TemporaryDirectory() as d:
+            c=TMDBClient(3,100,Path(d)/'cache.db',transport=transport,sleep=lambda _:None)
+            for i in range(4):
+                with self.assertRaises(RetryLater):c.get('search/movie','token',query='bad')
+                c.db.execute('UPDATE failures SET ready=0');c.db.commit()
+            with self.assertRaises(BadResponse):c.get('search/movie','token',query='bad')
+            with self.assertRaises(BadResponse):c.get('search/movie','token',query='bad')
+            self.assertEqual(len(calls),5)
             c.db.close()
