@@ -1,27 +1,27 @@
 {
-  "catalog": 1963,
-  "matched": 1957,
-  "tmdb_posters": 1959,
+  "catalog": 1977,
+  "matched": 1971,
+  "tmdb_posters": 1973,
   "other_posters": 4,
   "without_poster": 0,
   "statuses": {
-    "MATCHED": 1957,
+    "MATCHED": 1971,
     "UNMATCHED": 6
   },
   "requests": {
-    "network_attempts_this_process": 231,
-    "network_attempts_run": 4479,
-    "cache_hits": 60,
+    "network_attempts_this_process": 14,
+    "network_attempts_run": 870,
+    "cache_hits": 69,
     "retryable_failures": 0,
-    "rate_per_second": 22.0,
+    "rate_per_second": 20.0,
     "budget": 10000,
     "max_rate_per_second": 30,
     "http_429": 0,
-    "peak_inflight": 16
+    "peak_inflight": 10
   },
   "queue": {
-    "total": 232,
-    "completed": 232,
+    "total": 24,
+    "completed": 24,
     "bad": [],
     "deferred": [],
     "requeues": 0

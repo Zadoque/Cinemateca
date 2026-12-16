@@ -6002,6 +6002,99 @@
     "poster_source": "TMDB"
   },
   {
+    "id": "yt-9Y_meXlKvTU",
+    "title": "À Espreita do Mal",
+    "original_title": "I See You",
+    "year": 2019,
+    "runtime": 92,
+    "genres": [
+      "Terror",
+      "Thriller",
+      "Mistério"
+    ],
+    "directors": [
+      "Adam Randall"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 5490,
+    "poster": "https://image.tmdb.org/t/p/w342/1Egbm90ioUCi9Wuzrk46v4gbNaq.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "9Y_meXlKvTU",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "NetMovies Drama - Películas en Español",
+      "collection": "NetMovies Drama - Películas en Español",
+      "rights_evidence": "https://www.youtube.com/channel/UC1LO1PoziIBJDiXdz2-WJKQ/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "NetMovies Drama - Películas en Español",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 524251,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 98,
+    "tmdb_release_year": 2019,
+    "overview": "Quando um garoto de 12 anos desaparece, o investigador principal Greg Harper luta para equilibrar a pressão da investigação e os problemas com sua esposa, Jackie. Uma grande tensão é exercida sobre a família e lentamente consome Jackie, fazendo ela perder o controle da realidade. Mas depois que uma presença maliciosa se manifesta em sua casa e coloca seu filho Connor em perigo mortal, a fria e dura verdade sobre o mal na casa dos Harper é finalmente descoberta.",
+    "cast": [
+      "Helen Hunt",
+      "Jon Tenney",
+      "Owen Teague",
+      "Judah Lewis",
+      "Libe Barer",
+      "Gregory Alan Williams",
+      "Erika Alexander",
+      "Sam Trammell",
+      "Jeremy Gladen",
+      "Allison Gabriel",
+      "Adam Kern",
+      "Riley Caya",
+      "Nicole Forester",
+      "John Newberg",
+      "Teri Clark"
+    ],
+    "writers": [
+      "Devon Graye"
+    ],
+    "keywords": [
+      "small town",
+      "husband wife relationship",
+      "kidnapping",
+      "detective",
+      "investigation",
+      "twist",
+      "forest",
+      "dysfunctional family",
+      "murder",
+      "disappearance",
+      "serial killer",
+      "home invasion",
+      "search party",
+      "plot twist",
+      "phrogging"
+    ],
+    "countries": [
+      "United States",
+      "United Kingdom"
+    ],
+    "rating": 6.966,
+    "vote_count": 1769,
+    "poster_source": "TMDB"
+  },
+  {
     "id": "yt-mi9boFPTKgE",
     "title": "A Estreita Faixa Amarela",
     "original_title": "La delgada línea amarilla",
@@ -12995,120 +13088,6 @@
     ],
     "rating": 6.3,
     "vote_count": 22,
-    "poster_source": "TMDB"
-  },
-  {
-    "id": "yt-DO8emcPNgYk",
-    "title": "À Prova de Morte",
-    "original_title": "Death Proof",
-    "year": 2007,
-    "runtime": 114,
-    "genres": [
-      "Ação",
-      "Thriller"
-    ],
-    "directors": [
-      "Quentin Tarantino"
-    ],
-    "metadata_status": "matched",
-    "playback_status": "NOT_TESTED",
-    "languages": {
-      "audio_languages": [
-        "pt"
-      ],
-      "subtitle_languages": [],
-      "audio_language_evidence": {
-        "pt": "YOUTUBE_DEFAULT_AUDIO"
-      },
-      "subtitle_language_evidence": {},
-      "captions_available": false,
-      "language_status": "DOCUMENTED"
-    },
-    "duration_seconds": 6835,
-    "poster": "https://image.tmdb.org/t/p/w342/19yVSPVhMDojcCdGjTj8azzA7uC.jpg",
-    "source": {
-      "type": "youtube",
-      "video_id": "DO8emcPNgYk",
-      "authorized": true,
-      "license": "Publicação oficial; direitos reservados",
-      "credit": "Video Flix",
-      "collection": "Video Flix",
-      "rights_evidence": "https://www.youtube.com/channel/UCOykIg9lwB_RNLNEwVms5Eg/about",
-      "status": "AUTHORIZED_EMBED",
-      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
-      "official_channel": "Video Flix",
-      "region_status": "API_AVAILABLE_BR"
-    },
-    "tmdb_id": 1991,
-    "tmdb_metadata_status": "MATCHED",
-    "tmdb_runtime": 114,
-    "tmdb_release_year": 2007,
-    "overview": "No Texas, um grupo de amigas atrai vários olhares por onde passam. Um dos seus observadores, Stuntman Mark, dono de um carro indestrutível, segue as moças não só para lhes fazer companhia, mas para matá-las.",
-    "cast": [
-      "Kurt Russell",
-      "Zoë Bell",
-      "Rosario Dawson",
-      "Vanessa Ferlito",
-      "Sydney Tamiia Poitier",
-      "Tracie Thoms",
-      "Rose McGowan",
-      "Jordan Ladd",
-      "Mary Elizabeth Winstead",
-      "Quentin Tarantino",
-      "Marcy Harriell",
-      "Eli Roth",
-      "Omar Doom",
-      "Michael Bacall",
-      "Monica Staggs"
-    ],
-    "writers": [
-      "Quentin Tarantino"
-    ],
-    "keywords": [
-      "sports car",
-      "sadism",
-      "psychopath",
-      "disc jockey",
-      "ladykiller",
-      "exploitation",
-      "gore",
-      "stunt",
-      "female friendship",
-      "women's prison",
-      "stalker",
-      "stuntman",
-      "grindhouse",
-      "beaten to death",
-      "slasher",
-      "sadist",
-      "cynical",
-      "killer car",
-      "macabre",
-      "duringcreditsstinger",
-      "angry",
-      "aggressive",
-      "domineering",
-      "frantic",
-      "malicious",
-      "mischievous",
-      "bloody",
-      "april march",
-      "hilarious",
-      "intense",
-      "sinister",
-      "apathetic",
-      "audacious",
-      "cruel",
-      "enraged",
-      "harsh",
-      "mean spirited",
-      "powerful"
-    ],
-    "countries": [
-      "United States"
-    ],
-    "rating": 6.836,
-    "vote_count": 5961,
     "poster_source": "TMDB"
   },
   {
@@ -40404,6 +40383,104 @@
     }
   },
   {
+    "id": "yt-JPXvYjaP_vQ",
+    "title": "Crash: No Limite",
+    "original_title": "Crash",
+    "year": 2005,
+    "runtime": 111,
+    "genres": [
+      "Drama"
+    ],
+    "directors": [
+      "Paul Haggis"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 6658,
+    "poster": "https://image.tmdb.org/t/p/w342/4pwHDsYeOVsdLT8TykM047hIkKA.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "JPXvYjaP_vQ",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "NetMovies Drama - Películas en Español",
+      "collection": "NetMovies Drama - Películas en Español",
+      "rights_evidence": "https://www.youtube.com/channel/UC1LO1PoziIBJDiXdz2-WJKQ/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "NetMovies Drama - Películas en Español",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 1640,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 112,
+    "tmdb_release_year": 2005,
+    "overview": "Ao mergulhar de cabeça nas confusões ideológicas nascidas no pós 11 de setembro, este drama urbano desenha as inconstantes interseções entre personagens pertencentes a diferentes etnias, que lutam para superar seus medos enquanto suas vidas se cruzam. Uma dona-de-casa e seu marido, um promotor público, uma lojista de origem árabe, dois detetives da polícia, um diretor de televisão afro-americano e sua esposa, dois policiais, um chaveiro mexicano, dois ladrões de carro, um casal coreano de meia idade. Todos vêem suas vidas colidindo após uma série de eventos inevitáveis, no período de 36 horas com consequências surpreendentes.",
+    "cast": [
+      "Don Cheadle",
+      "Sandra Bullock",
+      "Brendan Fraser",
+      "Matt Dillon",
+      "Jennifer Esposito",
+      "Michael Peña",
+      "Terrence Howard",
+      "Thandiwe Newton",
+      "Ludacris",
+      "Larenz Tate",
+      "Ryan Phillippe",
+      "شان طوب",
+      "Bahar Soomekh",
+      "Ashlyn Sanchez",
+      "Karina Arroyave"
+    ],
+    "writers": [
+      "Paul Haggis",
+      "Bobby Moresco"
+    ],
+    "keywords": [
+      "daughter",
+      "police",
+      "gun",
+      "locksmith",
+      "race politics",
+      "installer",
+      "fall",
+      "car crash",
+      "racism",
+      "los angeles, california",
+      "race",
+      "bigotry",
+      "car theft",
+      "social services",
+      "multiple storylines",
+      "connected",
+      "collision",
+      "interwoven stories",
+      "store owner",
+      "dramatic",
+      "intense"
+    ],
+    "countries": [
+      "United States",
+      "Germany"
+    ],
+    "rating": 7.218,
+    "vote_count": 4144,
+    "poster_source": "TMDB"
+  },
+  {
     "id": "yt-PuxWBmvzFRA",
     "title": "Crianças Malignas",
     "original_title": "The Terrible Two",
@@ -42486,6 +42563,76 @@
     "poster_source": "TMDB"
   },
   {
+    "id": "yt-F6VEx_pRSSM",
+    "title": "De Repente o Amor Acontece",
+    "original_title": "My Sweet Holiday",
+    "year": 2020,
+    "runtime": 85,
+    "genres": [
+      "Romance",
+      "Cinema TV"
+    ],
+    "directors": [
+      "Sandra L. Martin"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 5117,
+    "poster": "https://image.tmdb.org/t/p/w342/2WW6HlTxS2eKyb99PaM7jg4Rrzv.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "F6VEx_pRSSM",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "NetMovies Drama - Películas en Español",
+      "collection": "NetMovies Drama - Películas en Español",
+      "rights_evidence": "https://www.youtube.com/channel/UC1LO1PoziIBJDiXdz2-WJKQ/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "NetMovies Drama - Películas en Español",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 767350,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 90,
+    "tmdb_release_year": 2020,
+    "overview": "Depois que seu namorado cancela seus planos de férias, Sadie volta para casa de sua família para passar o Natal. Ela descobre que seus pais venderam o negócio da família, uma tradicional loja de chocolates. A contragosto, Sadie concorda em ensinar ao novo proprietário, Alex, tudo o que sabe sobre chocolate, mas o que ela não esperava era se apaixonar por ele.",
+    "cast": [
+      "Malone Thomas",
+      "Jason Burkey",
+      "Alexandra Ficken",
+      "Patty Lambert",
+      "Naddya Alicea",
+      "Gina Hirazumi",
+      "George Cron",
+      "Kristen Vaganos",
+      "Ava Torres",
+      "Remi Hilson",
+      "Matthew Lamb"
+    ],
+    "writers": [
+      "Sandra L. Martin"
+    ],
+    "countries": [
+      "United States"
+    ],
+    "rating": 5.8,
+    "vote_count": 33,
+    "poster_source": "TMDB"
+  },
+  {
     "id": "yt-j-t17iZJ-sk",
     "title": "De Volta ao Fundo do Mar",
     "original_title": "Back to the Sea",
@@ -43840,6 +43987,74 @@
       "captions_available": false,
       "language_status": "DOCUMENTED"
     }
+  },
+  {
+    "id": "yt-6GAvn_a3PDo",
+    "title": "Desejo de Vingança",
+    "original_title": "Absolute Deception",
+    "year": 2013,
+    "runtime": 93,
+    "genres": [
+      "Ação"
+    ],
+    "directors": [
+      "Brian Trenchard-Smith"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 5576,
+    "poster": "https://image.tmdb.org/t/p/w342/uyOJV2Qc7l8DTjFJSOpvXjnvXVB.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "6GAvn_a3PDo",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "NetMovies Drama - Películas en Español",
+      "collection": "NetMovies Drama - Películas en Español",
+      "rights_evidence": "https://www.youtube.com/channel/UC1LO1PoziIBJDiXdz2-WJKQ/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "NetMovies Drama - Películas en Español",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 199556,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 92,
+    "tmdb_release_year": 2013,
+    "overview": "A viúva de um repórter pede ajuda a um agente federal para investigar segredos do seu falecido marido, mas os dois se tornam alvo de ataques desconhecidos.",
+    "cast": [
+      "Cuba Gooding Jr.",
+      "Emmanuelle Vaugier",
+      "Evert McQueen",
+      "Ty Hungerford",
+      "Kelly Atkinson",
+      "Brad McMurray",
+      "Jeff Gannon",
+      "Sean Edward Frazer",
+      "Raymond Massey",
+      "Rachael Morgan-McMurray"
+    ],
+    "writers": [
+      "Arthur Vandalay"
+    ],
+    "countries": [
+      "United States"
+    ],
+    "rating": 5.3,
+    "vote_count": 91,
+    "poster_source": "TMDB"
   },
   {
     "id": "yt-AFtp-EpFjAo",
@@ -51735,7 +51950,8 @@
       "region_status": "API_AVAILABLE_BR"
     },
     "tmdb_id": 343,
-    "tmdb_metadata_status": "UNMATCHED"
+    "tmdb_metadata_status": "UNMATCHED",
+    "poster_source": "TMDB"
   },
   {
     "id": "yt-MlwciaRRz0k",
@@ -73862,6 +74078,91 @@
     "poster_source": "TMDB"
   },
   {
+    "id": "yt-YOrnaSl-il8",
+    "title": "Lembranças",
+    "original_title": "Remember Me",
+    "year": 2010,
+    "runtime": 108,
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "directors": [
+      "Allen Coulter"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 6472,
+    "poster": "https://image.tmdb.org/t/p/w342/pnmG02dRGXKeHSbzeCZxSGzaIBX.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "YOrnaSl-il8",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "NetMovies Drama - Películas en Español",
+      "collection": "NetMovies Drama - Películas en Español",
+      "rights_evidence": "https://www.youtube.com/channel/UC1LO1PoziIBJDiXdz2-WJKQ/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "NetMovies Drama - Películas en Español",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 23169,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 113,
+    "tmdb_release_year": 2010,
+    "overview": "Tyler tem uma relação complicada com seu pai desde uma tragédia em sua família. Rebelde e problemático, ele acha que ninguém entende seu sofrimento, até que conhece a simpática e carinhosa Ally. Mas justamente quando o jovem redescobre a felicidade, segredos começam a surgir e ameaçam o romance.",
+    "cast": [
+      "Robert Pattinson",
+      "Emilie de Ravin",
+      "Pierce Brosnan",
+      "Lena Olin",
+      "Chris Cooper",
+      "Ruby Jerins",
+      "Gregory Jbara",
+      "Tate Ellington",
+      "Kate Burton",
+      "Chris McKinney",
+      "Meghan, Duquesa de Sussex",
+      "Christopher Clawson",
+      "Emily Wickersham",
+      "Kelli Barrett",
+      "Moisés Acevedo"
+    ],
+    "writers": [
+      "Will Fetters"
+    ],
+    "keywords": [
+      "new york city",
+      "parent child relationship",
+      "melancholy",
+      "9/11",
+      "grieving",
+      "young adult",
+      "college student",
+      "thoughtful",
+      "dramatic"
+    ],
+    "countries": [
+      "United States"
+    ],
+    "rating": 7.099,
+    "vote_count": 3873,
+    "poster_source": "TMDB"
+  },
+  {
     "id": "yt-QDLac1XxxZc",
     "title": "Lembranças de uma Infância",
     "original_title": "Yosemite",
@@ -74918,6 +75219,69 @@
     ],
     "rating": 5.3,
     "vote_count": 38,
+    "poster_source": "TMDB"
+  },
+  {
+    "id": "yt-rpbhqAuyhBo",
+    "title": "Lleno de ruido y dolor",
+    "original_title": "Lleno de ruido y dolor",
+    "year": 2020,
+    "runtime": 101,
+    "genres": [
+      "Faroeste",
+      "Drama"
+    ],
+    "directors": [
+      "Nacho Aguirre"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 6033,
+    "poster": "https://image.tmdb.org/t/p/w342/uQpSR9qJGAgwoDCI1czvolnjad7.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "rpbhqAuyhBo",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "FFF Vaqueros | Películas del Viejo Oeste",
+      "collection": "FFF Vaqueros | Películas del Viejo Oeste",
+      "rights_evidence": "https://www.youtube.com/channel/UC1x-9YODfN9X0niOHnRGrGQ/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "FFF Vaqueros | Películas del Viejo Oeste",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 774000,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 101,
+    "tmdb_release_year": 2020,
+    "cast": [
+      "Emanuel Gallardo",
+      "Facundo Sáenz Sañudo",
+      "Juan Alari",
+      "Emilio Bardi"
+    ],
+    "writers": [
+      "Octavio Montiglio",
+      "Nacho Aguirre"
+    ],
+    "countries": [
+      "Argentina"
+    ],
+    "rating": 7.5,
+    "vote_count": 4,
     "poster_source": "TMDB"
   },
   {
@@ -76499,6 +76863,87 @@
     ],
     "rating": 4.7,
     "vote_count": 6,
+    "poster_source": "TMDB"
+  },
+  {
+    "id": "yt-ZryUj9rl7t8",
+    "title": "Luta Solitária",
+    "original_title": "She Fought Alone",
+    "year": 1995,
+    "runtime": 84,
+    "genres": [
+      "Drama",
+      "Romance",
+      "Thriller"
+    ],
+    "directors": [
+      "Christopher Leitch"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 5042,
+    "poster": "https://image.tmdb.org/t/p/w342/a9bqJEQrE1Z8ryA4zWqaOAXmGlo.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "ZryUj9rl7t8",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "FFF Vaqueros | Películas del Viejo Oeste",
+      "collection": "FFF Vaqueros | Películas del Viejo Oeste",
+      "rights_evidence": "https://www.youtube.com/channel/UC1x-9YODfN9X0niOHnRGrGQ/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "FFF Vaqueros | Películas del Viejo Oeste",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 151506,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 91,
+    "tmdb_release_year": 1995,
+    "cast": [
+      "Tiffani Thiessen",
+      "Brian Austin Green",
+      "Isabella Hofmann",
+      "David Lipper",
+      "Maureen Flannigan",
+      "Keith MacKechnie",
+      "Jessica Robertson",
+      "Babs George",
+      "Marietta Marich",
+      "Jill Parker-Jones",
+      "Richard Andrew Jones",
+      "Ashley Jones",
+      "Rachel Wolfe",
+      "Lisa Cangelosi",
+      "Reed Frerichs"
+    ],
+    "writers": [
+      "John Leekley"
+    ],
+    "keywords": [
+      "high school",
+      "rape",
+      "american football",
+      "investigation",
+      "classmate"
+    ],
+    "countries": [
+      "United States"
+    ],
+    "rating": 6.2,
+    "vote_count": 23,
     "poster_source": "TMDB"
   },
   {
@@ -84450,7 +84895,8 @@
       "region_status": "API_AVAILABLE_BR"
     },
     "tmdb_id": 1291904,
-    "tmdb_metadata_status": "UNMATCHED"
+    "tmdb_metadata_status": "UNMATCHED",
+    "poster_source": "TMDB"
   },
   {
     "id": "yt-5dRzD8grmAY",
@@ -97405,6 +97851,89 @@
     "poster_source": "TMDB"
   },
   {
+    "id": "yt-mWZPaoLxVrI",
+    "title": "O Mensageiro",
+    "original_title": "Kurier",
+    "year": 2019,
+    "runtime": 118,
+    "genres": [
+      "História",
+      "Ação",
+      "Guerra"
+    ],
+    "directors": [
+      "Władysław Pasikowski"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 7054,
+    "poster": "https://image.tmdb.org/t/p/w342/90wQuKiwuJYzOFcJpRMLwQUdyd0.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "mWZPaoLxVrI",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "NetMovies Drama - Películas en Español",
+      "collection": "NetMovies Drama - Películas en Español",
+      "rights_evidence": "https://www.youtube.com/channel/UC1LO1PoziIBJDiXdz2-WJKQ/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "NetMovies Drama - Películas en Español",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 582494,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 113,
+    "tmdb_release_year": 2019,
+    "overview": "Inspirado em uma história real sobre Jan Nowak-Jezioranski, um mensageiro que recebeu uma missão secreta do governo polonês: negociar com os britânicos o apoio à resistência contra os alemães no final da Segunda Guerra Mundial.",
+    "cast": [
+      "Philippe Tłokiński",
+      "Julie Engelbrecht",
+      "Bradley James",
+      "Martin Butzke",
+      "Nico Rogner",
+      "Patrycja Volny",
+      "Jan Frycz",
+      "Tomasz Schuchardt",
+      "Grzegorz Małecki",
+      "Mirosław Baka",
+      "Zbigniew Zamachowski",
+      "Adam Woronowicz",
+      "Mariusz Bonaszewski",
+      "Cezary Pazura",
+      "Sławomir Orzechowski"
+    ],
+    "writers": [
+      "Sylwia Wilkos",
+      "Władysław Pasikowski"
+    ],
+    "keywords": [
+      "polish resistance",
+      "world war ii",
+      "post world war ii",
+      "polish history",
+      "jan nowak-jeziorański"
+    ],
+    "countries": [
+      "Poland"
+    ],
+    "rating": 6.2,
+    "vote_count": 93,
+    "poster_source": "TMDB"
+  },
+  {
     "id": "yt-aXOciwfjoPs",
     "title": "O Mestre das Sombras",
     "original_title": "Shadow Master",
@@ -102048,6 +102577,86 @@
     ],
     "rating": 5.9,
     "vote_count": 24,
+    "poster_source": "TMDB"
+  },
+  {
+    "id": "yt-BEIDicKE_w4",
+    "title": "O Segredo: Ouse Sonhar",
+    "original_title": "The Secret: Dare to Dream",
+    "year": 2020,
+    "runtime": 103,
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "directors": [
+      "Andy Tennant"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 6207,
+    "poster": "https://image.tmdb.org/t/p/w342/raTxkQlp150JAbJC62hbmHdX6MN.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "BEIDicKE_w4",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "NetMovies Drama - Películas en Español",
+      "collection": "NetMovies Drama - Películas en Español",
+      "rights_evidence": "https://www.youtube.com/channel/UC1LO1PoziIBJDiXdz2-WJKQ/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "NetMovies Drama - Películas en Español",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 550231,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 107,
+    "tmdb_release_year": 2020,
+    "overview": "Miranda, uma viúva que luta para criar os três filhos sozinha. Após uma forte tempestade destruir sua casa, ela contrata Bray para ajudá-la na reconstrução. Durante a obra, ele passa a compartilhar com Miranda sua filosofia de acreditar no poder do universo, na relação causa e efeito, passado e presente.",
+    "cast": [
+      "Katie Holmes",
+      "Josh Lucas",
+      "Jerry O'Connell",
+      "Celia Weston",
+      "Sarah Hoffmeister",
+      "Aidan Pierce Brennan",
+      "Chloe Lee",
+      "Katrina Begin",
+      "Sydney Tennant",
+      "Samantha Beaulieu",
+      "Yohance Myles",
+      "Rosemberg Salgado",
+      "Jessie Terrebonne",
+      "Wanetah Walmsley",
+      "Betsy Borrego"
+    ],
+    "writers": [
+      "Rick Parks",
+      "Bekah Brunstetter",
+      "Andy Tennant"
+    ],
+    "keywords": [
+      "based on novel or book",
+      "love"
+    ],
+    "countries": [
+      "United States"
+    ],
+    "rating": 7.364,
+    "vote_count": 711,
     "poster_source": "TMDB"
   },
   {
@@ -111005,6 +111614,102 @@
     ],
     "rating": 3.7,
     "vote_count": 7,
+    "poster_source": "TMDB"
+  },
+  {
+    "id": "yt-85NDKwGzOpw",
+    "title": "Perseguição Implacável",
+    "original_title": "The Outsider",
+    "year": 2015,
+    "runtime": 92,
+    "genres": [
+      "Ação",
+      "Crime",
+      "Drama",
+      "Mistério",
+      "Thriller"
+    ],
+    "directors": [
+      "Brian A. Miller"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 5519,
+    "poster": "https://image.tmdb.org/t/p/w342/9Qlg8uc57qquj0W3Z5s6JX1IDXZ.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "85NDKwGzOpw",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "FFF Vaqueros | Películas del Viejo Oeste",
+      "collection": "FFF Vaqueros | Películas del Viejo Oeste",
+      "rights_evidence": "https://www.youtube.com/channel/UC1x-9YODfN9X0niOHnRGrGQ/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "FFF Vaqueros | Películas del Viejo Oeste",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 241765,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 94,
+    "tmdb_release_year": 2015,
+    "overview": "A trama gira em torno de Lex Walker, um contratado da força armada britânica que é informado que sua filha morreu. Quando ele chega em Los Angeles e descobre que o corpo não é dela, ele começa uma investigação.",
+    "cast": [
+      "Jason Patric",
+      "Craig Fairbrass",
+      "James Caan",
+      "Shannon Elizabeth",
+      "Melissa Ordway",
+      "Johnny Messner",
+      "Brittney Alger",
+      "Greg Sproles",
+      "Chelsea Bruland",
+      "Tim Fields",
+      "Brian A. Miller",
+      "Mark Oliver",
+      "Scott Hunter"
+    ],
+    "writers": [
+      "Brian A. Miller",
+      "Craig Fairbrass"
+    ],
+    "keywords": [
+      "martial arts",
+      "london, england",
+      "helicopter",
+      "airplane",
+      "hacker",
+      "parent child relationship",
+      "fight",
+      "detective",
+      "mercenary",
+      "iraq war veteran",
+      "mixed martial arts (mma)",
+      "shootout",
+      "los angeles, california",
+      "home invasion",
+      "missing person",
+      "corporate crime",
+      "shot",
+      "bar brawl"
+    ],
+    "countries": [
+      "United States"
+    ],
+    "rating": 4.4,
+    "vote_count": 74,
     "poster_source": "TMDB"
   },
   {
@@ -121022,6 +121727,83 @@
     }
   },
   {
+    "id": "yt-eUWvYFIXZl0",
+    "title": "Sabata, o Homem que Veio para Matar",
+    "original_title": "Ehi amico... c'è Sabata. Hai chiuso!",
+    "year": 1969,
+    "runtime": 106,
+    "genres": [
+      "Faroeste"
+    ],
+    "directors": [
+      "Gianfranco Parolini"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 6365,
+    "poster": "https://image.tmdb.org/t/p/w342/cpP0q88LSxcZ0UDVlhURaLhA3mF.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "eUWvYFIXZl0",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "FFF Vaqueros | Películas del Viejo Oeste",
+      "collection": "FFF Vaqueros | Películas del Viejo Oeste",
+      "rights_evidence": "https://www.youtube.com/channel/UC1x-9YODfN9X0niOHnRGrGQ/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "FFF Vaqueros | Películas del Viejo Oeste",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 52916,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 111,
+    "tmdb_release_year": 1969,
+    "overview": "Um cofre contendo dinheiro do Exército dos Estados Unidos é roubado do banco da cidade de Dogherty. No dia seguinte, o pistoleiro Sabata alcança os bandidos e resgata o cofre. Ele, com ajuda de Carrincha e Alley Cat, descobre que Stengel, Fergusson e o juiz O'Hara, pessoas importantes da cidade, estão envolvidas no roubo. Exige uma recompensa para não denuncia-las mas Stengel tenta elimina-lo diversas vezes, sem sucesso. Banjo, um misterioso músico, também ajuda Sabata inicialmente, mas alia-se a Stengel mediante grande recompensa para matar Sabata.",
+    "cast": [
+      "Lee Van Cleef",
+      "William Berger",
+      "Ignazio Spalla",
+      "Aldo Canti",
+      "Franco Ressel",
+      "Antonio Gradoli",
+      "Linda Veras",
+      "Claudio Undari",
+      "Gianni Rizzo",
+      "Spartaco Conversi",
+      "Carlo Tamberlani",
+      "Luciano Pigozzi",
+      "Marco Zuanelli",
+      "Franco Marletta",
+      "Andrea Aureli"
+    ],
+    "writers": [
+      "Gianfranco Parolini",
+      "Renato Izzo"
+    ],
+    "keywords": [
+      "spaghetti western"
+    ],
+    "countries": [
+      "Italy"
+    ],
+    "rating": 6.394,
+    "vote_count": 137,
+    "poster_source": "TMDB"
+  },
+  {
     "id": "yt-y76g_2a18Gc",
     "title": "Sacada de Mestre",
     "original_title": "Checkmate",
@@ -123365,6 +124147,97 @@
     ],
     "rating": 7.229,
     "vote_count": 358,
+    "poster_source": "TMDB"
+  },
+  {
+    "id": "yt-VuYxMp5ETNc",
+    "title": "Secretária",
+    "original_title": "Secretary",
+    "year": 2002,
+    "runtime": 101,
+    "genres": [
+      "Drama",
+      "Comédia",
+      "Romance"
+    ],
+    "directors": [
+      "Steven Shainberg"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 6044,
+    "poster": "https://image.tmdb.org/t/p/w342/w7nyLw8qvgsda94Mn1YTXy4Gq2n.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "VuYxMp5ETNc",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "NetMovies Drama - Películas en Español",
+      "collection": "NetMovies Drama - Películas en Español",
+      "rights_evidence": "https://www.youtube.com/channel/UC1LO1PoziIBJDiXdz2-WJKQ/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "NetMovies Drama - Películas en Español",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 11013,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 107,
+    "tmdb_release_year": 2002,
+    "overview": "Uma jovem acaba de receber alta de um hospital psiquiátrico e consegue um trabalho como secretária de um advogado exigente. Lentamente, sua relação profissional passa para algo mais sexual e sadomasoquista.",
+    "cast": [
+      "James Spader",
+      "Maggie Gyllenhaal",
+      "Jeremy Davies",
+      "Lesley Ann Warren",
+      "Stephen McHattie",
+      "Patrick Bauchau",
+      "Jessica Tuck",
+      "Osgood Perkins",
+      "Amy Locane",
+      "Mary Joy",
+      "Michael Mantell",
+      "Lily Knight",
+      "Sabrina Grdevich",
+      "Lacey Kohl",
+      "Julene Renee"
+    ],
+    "writers": [
+      "Erin Cressida Wilson"
+    ],
+    "keywords": [
+      "suicide",
+      "clerk",
+      "fetish",
+      "sadomasochism",
+      "secretary",
+      "lawyer",
+      "hospital",
+      "typewriter",
+      "kinky",
+      "cutting",
+      "pantyhose",
+      "bdsm",
+      "workplace romance",
+      "workplace drama"
+    ],
+    "countries": [
+      "United States"
+    ],
+    "rating": 6.788,
+    "vote_count": 2082,
     "poster_source": "TMDB"
   },
   {
@@ -134312,7 +135185,7 @@
       ],
       "subtitle_languages": [],
       "audio_language_evidence": {
-        "es": "UPLOADER_DECLARATION"
+        "es": "YOUTUBE_DEFAULT_AUDIO"
       },
       "subtitle_language_evidence": {},
       "captions_available": false,
@@ -146968,6 +147841,96 @@
     "poster_source": "TMDB"
   },
   {
+    "id": "yt-irkWjLeu80c",
+    "title": "Vendetta",
+    "original_title": "Vendetta",
+    "year": 2013,
+    "runtime": 106,
+    "genres": [
+      "Ação",
+      "Thriller"
+    ],
+    "directors": [
+      "Stephen Reynolds"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 6357,
+    "poster": "https://image.tmdb.org/t/p/w342/Avmal6Ma8E4rluk2g3FxIlNVfMS.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "irkWjLeu80c",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "NetMovies Drama - Películas en Español",
+      "collection": "NetMovies Drama - Películas en Español",
+      "rights_evidence": "https://www.youtube.com/channel/UC1LO1PoziIBJDiXdz2-WJKQ/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "NetMovies Drama - Películas en Español",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 225747,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 102,
+    "tmdb_release_year": 2013,
+    "overview": "O agente de operações especiais Jimmy Vickers persegue a gangue que matou seus pais, escapando da polícia e de sua antiga unidade para concluir sua cruzada macabra.",
+    "cast": [
+      "Danny Dyer",
+      "Roxanne McKee",
+      "Vincent Regan",
+      "Josef Altin",
+      "Bruce Payne",
+      "Emma Samms",
+      "Nick Nevern",
+      "Alistair Petrie",
+      "Ricci Harnett",
+      "Lucy Drive",
+      "Joshua Osei",
+      "Tracy Kirby",
+      "Simona Roman",
+      "Paul Blackwell"
+    ],
+    "writers": [
+      "Stephen Reynolds"
+    ],
+    "keywords": [
+      "moral ambiguity",
+      "special forces",
+      "vigilante justice",
+      "survival skills",
+      "revenge mission",
+      "abandoned warehouse",
+      "urban crime",
+      "brutal retribution",
+      "street violence",
+      "london streets",
+      "urban manhunt",
+      "criminal crackdown",
+      "escalating violence",
+      "military trauma",
+      "grieving son"
+    ],
+    "countries": [
+      "United Kingdom"
+    ],
+    "rating": 5.715,
+    "vote_count": 86,
+    "poster_source": "TMDB"
+  },
+  {
     "id": "yt-2ctpzuA9u1Q",
     "title": "Vendetta Games",
     "original_title": "Vendetta Games",
@@ -147807,6 +148770,92 @@
     ],
     "rating": 5.4,
     "vote_count": 5,
+    "poster_source": "TMDB"
+  },
+  {
+    "id": "yt-PPy8ZKu8cLw",
+    "title": "Vidas Sem Rumo",
+    "original_title": "The Outsiders",
+    "year": 1983,
+    "runtime": 83,
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "directors": [
+      "Francis Ford Coppola"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 4975,
+    "poster": "https://image.tmdb.org/t/p/w342/sLy2pym9T8ufnGzxUOky6rzei83.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "PPy8ZKu8cLw",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "FFF Vaqueros | Películas del Viejo Oeste",
+      "collection": "FFF Vaqueros | Películas del Viejo Oeste",
+      "rights_evidence": "https://www.youtube.com/channel/UC1x-9YODfN9X0niOHnRGrGQ/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "FFF Vaqueros | Películas del Viejo Oeste",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 227,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 91,
+    "tmdb_release_year": 1983,
+    "overview": "Numa pequena cidade do Oklahoma, duas gangues de adolescentes estão em conflito. Uma dessas gangues tem membros muito novos, crianças, como Ponyboy Curtis e Johnny Cade, dois garotos de um grupo de órfãos que não têm orientação ou perspectiva. Uma noite, os dois entram numa briga que resulta em morte e precisam escapar da polícia, numa fuga cheia de problemas que os faz amadurecer e perceber o perigoso caminho que trilharam.",
+    "cast": [
+      "C. Thomas Howell",
+      "Matt Dillon",
+      "Ralph Macchio",
+      "Patrick Swayze",
+      "Rob Lowe",
+      "Emilio Estevez",
+      "Tom Cruise",
+      "Glenn Withrow",
+      "Diane Lane",
+      "Leif Garrett",
+      "Darren Dalton",
+      "Michelle Meyrink",
+      "Tom Waits",
+      "Gailard Sartain",
+      "William Smith"
+    ],
+    "writers": [
+      "Kathleen Rowell"
+    ],
+    "keywords": [
+      "street gang",
+      "based on novel or book",
+      "children's home",
+      "coming of age",
+      "gang",
+      "juvenile delinquent",
+      "tulsa, oklahoma",
+      "based on young adult novel",
+      "teenager",
+      "psychological drama"
+    ],
+    "countries": [
+      "United States"
+    ],
+    "rating": 7.168,
+    "vote_count": 1666,
     "poster_source": "TMDB"
   },
   {
@@ -151600,6 +152649,81 @@
     ],
     "rating": 4.1,
     "vote_count": 13,
+    "poster_source": "TMDB"
+  },
+  {
+    "id": "yt-DYI1hksnpoE",
+    "title": "Zona de Silêncio",
+    "original_title": "Silencio",
+    "year": 2018,
+    "runtime": 97,
+    "genres": [
+      "Drama",
+      "Mistério",
+      "Thriller"
+    ],
+    "directors": [
+      "Lorena Villarreal"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 5800,
+    "poster": "https://image.tmdb.org/t/p/w342/GgeZ2bViE5pHUbfA5ftZmiVfn4.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "DYI1hksnpoE",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "NetMovies Drama - Películas en Español",
+      "collection": "NetMovies Drama - Películas en Español",
+      "rights_evidence": "https://www.youtube.com/channel/UC1LO1PoziIBJDiXdz2-WJKQ/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "NetMovies Drama - Películas en Español",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 543749,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 98,
+    "tmdb_release_year": 2018,
+    "overview": "Um cientista famoso (John Noble) e sua neta são afetados por eventos na casa onde moram na Zona do Silêncio no México, um dos lugares mais misteriosos do mundo. É aí que começam a acontecer coisas que transformam as suas vidas..",
+    "cast": [
+      "Rupert Graves",
+      "John Noble",
+      "Melina Matthews",
+      "Tina Romero",
+      "Hoze Meléndez",
+      "Michel Chauvet",
+      "Shayne Coleman",
+      "Eivaut Rischen",
+      "Nic Jackman",
+      "Anna Cetti",
+      "Jimena Luna",
+      "Margarita Wynne",
+      "Ian Garcia Monterrubio",
+      "Lucy Paez",
+      "John Houston"
+    ],
+    "writers": [
+      "Lorena Villarreal"
+    ],
+    "countries": [
+      "Mexico"
+    ],
+    "rating": 6.3,
+    "vote_count": 24,
     "poster_source": "TMDB"
   }
 ]
