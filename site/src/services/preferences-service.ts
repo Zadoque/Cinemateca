@@ -15,3 +15,11 @@ export function browserHelpDismissed() {
 export function dismissBrowserHelp() {
   try { localStorage.setItem(BROWSER_HELP_KEY, '1') } catch { /* unavailable */ }
 }
+
+const SHARE_NAME_KEY = 'cinemateca-share-name'
+export function readShareName() {
+  try { return localStorage.getItem(SHARE_NAME_KEY) ?? '' } catch { return '' }
+}
+export function saveShareName(name: string) {
+  try { localStorage.setItem(SHARE_NAME_KEY,name) } catch { /* storage unavailable */ }
+}

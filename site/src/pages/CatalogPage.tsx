@@ -12,12 +12,13 @@ import FilterPanel from '../components/filters/FilterPanel.tsx'
 import MovieGrid from '../components/catalog/MovieGrid.tsx'
 import CatalogState from '../components/catalog/CatalogState.tsx'
 import MovieDialog from '../components/catalog/MovieDialog.tsx'
+import ShareList from '../components/catalog/ShareList.tsx'
 const PAGE_SIZE = 48
 export default function CatalogPage() {
   const { movies, loading, error, retry } = useCatalog()
   const { favorites, toggle } = useFavorites()
   const [filters, setFilters] = useState<MovieFilters>({...DEFAULT_FILTERS})
-  const [favoritesOnly, setFavoritesOnly] = useState(false)
+  const [favoritesOnly, setFavoritesOnly] = useState(() => window.location.hash === '#minha-lista')
   const [visible, setVisible] = useState(PAGE_SIZE)
   const [selected, setSelected] = useState<Movie | null>(null)
   const deferredQuery = useDeferredValue(filters.query)
@@ -31,7 +32,7 @@ export default function CatalogPage() {
     setFilters(previous => ({...previous,[key]:value})); setVisible(PAGE_SIZE)
   }
   function clear() { setFilters({...DEFAULT_FILTERS}); setVisible(PAGE_SIZE) }
-  function explore() { setFavoritesOnly(false); clear() }
+  function explore() { if (window.location.hash === '#minha-lista') window.history.replaceState(null,'',window.location.pathname+window.location.search); setFavoritesOnly(false); clear() }
   function showFavorites() { setFavoritesOnly(true); clear() }
   function jumpToCatalog() { explore(); document.getElementById('catalog-search')?.scrollIntoView({block:'start'}) }
   function random() { if (results.length) setSelected(results[Math.floor(Math.random()*results.length)]) }
@@ -41,7 +42,7 @@ export default function CatalogPage() {
       <Header favoritesOnly={favoritesOnly} favoritesCount={favorites.size} onExplore={explore} onFavorites={showFavorites} />
       <main className="mx-auto max-w-7xl space-y-5 px-4 py-5 sm:px-6 sm:py-8 lg:px-8">
         {!favoritesOnly && <Hero count={movies.length} onExplore={jumpToCatalog} onRandom={random} canRandom={!loading && !error && results.length>0} />}
-        {favoritesOnly && <h1 className="text-3xl font-black tracking-tight">Minha lista</h1>}
+        {favoritesOnly && <><h1 className="text-3xl font-black tracking-tight">Minha lista</h1><ShareList favorites={favorites} /></>}
         <FilterPanel filters={filters} options={options} onChange={changeFilter} onClear={clear} />
         <p role="status" aria-live="polite" className="text-sm text-stone-300">{loading ? 'Carregando catálogo…' : error ? 'Catálogo indisponível' : formatCount(results.length)+' títulos encontrados · '+formatCount(movies.length)+' no catálogo'}</p>
         <CatalogState loading={loading} error={error} favoritesOnly={favoritesOnly} empty={!results.length} onRetry={retry} onClear={clear} />
