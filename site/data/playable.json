@@ -10,10 +10,12 @@
       "Thriller",
       "História"
     ],
-    "directors": [],
+    "directors": [
+      "Jesper Ganslandt"
+    ],
     "metadata_status": "matched",
     "playback_status": "NOT_TESTED",
-    "poster": "https://i.ytimg.com/vi/S1FwT-9eSS4/hqdefault.jpg",
+    "poster": "https://image.tmdb.org/t/p/w342/88C3eml0THgk3gOV23XDotOppJv.jpg",
     "source": {
       "type": "youtube",
       "video_id": "S1FwT-9eSS4",
@@ -25,7 +27,39 @@
       "status": "AUTHORIZED_EMBED",
       "availability_validation": "OFFICIAL_OEMBED",
       "official_channel": "Filmelier TV BR"
-    }
+    },
+    "tmdb_id": 582943,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 124,
+    "tmdb_release_year": 2019,
+    "overview": "Na véspera de 28 de junho de 2011, os jornalistas suecos Martin Schibbye e Johan Persson colocaram tudo em risco ao cruzar ilegalmente a fronteira da Somália com a Etiópia. Eles queriam relatar como a busca implacável por petróleo afetou a população da região de Ogaden isolada e cheia de conflitos. Cinco dias depois, eles ficaram feridos na areia do deserto, baleados e capturados pelo exército etíope. Mas quando o relatório inicial os dá como mortos, outra história começa. Após um julgamento kafkiano, foram condenados a onze anos de prisão por terrorismo. Eles foram perdoados e soltos após 438 dias - esta é sua história de 438 dias de terror.",
+    "cast": [
+      "Gustaf Skarsgård",
+      "Matias Varela",
+      "Faysal  Ahmed",
+      "Nathaniel Ramabulana",
+      "Fredrik Evers",
+      "Josefin Neldén",
+      "Philip Zandén",
+      "Jesper Ganslandt",
+      "Sivuyile Ngesi",
+      "Samuel Mtoti",
+      "Gunilla Johansson",
+      "Frederik Nilsson",
+      "Lena B. Nilsson",
+      "Graham Clarke",
+      "Stephen Jennings"
+    ],
+    "writers": [
+      "Peter Birro"
+    ],
+    "countries": [
+      "Sweden"
+    ],
+    "rating": 7.0,
+    "vote_count": 88,
+    "poster_fallback": "https://i.ytimg.com/vi/S1FwT-9eSS4/hqdefault.jpg",
+    "poster_source": "TMDB"
   },
   {
     "id": "yt-4yhZ-g7MAyM",
@@ -34,14 +68,16 @@
     "year": 2014,
     "runtime": 113,
     "genres": [
-      "Suspense"
+      "Drama",
+      "Thriller",
+      "Crime"
     ],
     "directors": [
       "Atom Egoyan"
     ],
     "metadata_status": "matched",
     "playback_status": "NOT_TESTED",
-    "poster": "https://i.ytimg.com/vi/4yhZ-g7MAyM/hqdefault.jpg",
+    "poster": "https://image.tmdb.org/t/p/w342/zUDIzM0mGXmvPtTCT8IGjKb7xh9.jpg",
     "source": {
       "type": "youtube",
       "video_id": "4yhZ-g7MAyM",
@@ -53,7 +89,58 @@
       "status": "AUTHORIZED_EMBED",
       "availability_validation": "OFFICIAL_OEMBED",
       "official_channel": "Filmelier TV BR"
-    }
+    },
+    "tmdb_id": 244761,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 112,
+    "tmdb_release_year": 2014,
+    "overview": "Canadá. Matthew (Ryan Reynolds) estava dirigindo seu carro e parou para fazer uma rápida compra, deixando a filha de nove anos, Cass (Peyton Kennedy/Alexia Fast), no banco de trás. Ao retornar, ela havia desaparecido sem deixar pistas. Os policiais Nicole (Rosario Dawson) e Jeffrey (Scott Speedman) assumiram o caso, mas nada descobriram. A primeira pista sobre a garota apenas surge seis anos depois, quando os policiais estão investigando uma grande rede de pedofilia. Para a surpresa de todos, Cass tem um importante papel na organização, já que é ela quem entra em contato com as crianças pela internet para atraí-las. Apesar disto, ela segue sendo mantida em cativeiro por seu raptor, Mika (Kevin Durand).",
+    "cast": [
+      "Ryan Reynolds",
+      "Mireille Enos",
+      "Rosario Dawson",
+      "Scott Speedman",
+      "Kevin Durand",
+      "Alexia Fast",
+      "Christine Horne",
+      "Bruce Greenwood",
+      "Arsinée Khanjian",
+      "Brendan Gall",
+      "Aaron Poole",
+      "Jason Blicker",
+      "Aidan Shipley",
+      "Peyton Kennedy",
+      "Mark Gorodnitsky"
+    ],
+    "writers": [
+      "Atom Egoyan",
+      "David Fraser"
+    ],
+    "keywords": [
+      "canada",
+      "kidnapping",
+      "suspicion",
+      "video surveillance",
+      "hidden camera",
+      "niagara falls",
+      "police detective",
+      "missing child",
+      "ice skating",
+      "female detective",
+      "estranged couple",
+      "missing daughter",
+      "roadside cafe",
+      "dark web",
+      "child abduction",
+      "kidnapped"
+    ],
+    "countries": [
+      "Canada"
+    ],
+    "rating": 5.849,
+    "vote_count": 1213,
+    "poster_fallback": "https://i.ytimg.com/vi/4yhZ-g7MAyM/hqdefault.jpg",
+    "poster_source": "TMDB"
   },
   {
     "id": "yt-BIzrDqwwZBQ",
@@ -62,14 +149,15 @@
     "year": 2023,
     "runtime": 106,
     "genres": [
-      "Suspense"
+      "Thriller",
+      "Crime"
     ],
     "directors": [
       "Karl R. Hearne"
     ],
     "metadata_status": "matched",
     "playback_status": "NOT_TESTED",
-    "poster": "https://i.ytimg.com/vi/BIzrDqwwZBQ/hqdefault.jpg",
+    "poster": "https://image.tmdb.org/t/p/w342/6Wu1qTAQ9vHKOV7UqT6ukGrQf1b.jpg",
     "source": {
       "type": "youtube",
       "video_id": "BIzrDqwwZBQ",
@@ -81,7 +169,42 @@
       "status": "AUTHORIZED_EMBED",
       "availability_validation": "OFFICIAL_OEMBED",
       "official_channel": "Filmelier TV BR"
-    }
+    },
+    "tmdb_id": 1190836,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 106,
+    "tmdb_release_year": 2024,
+    "overview": "Vítimas de um golpe cruel, Ann e seu marido são roubados e aprisionados em um asilo sombrio. Com a ajuda da neta, Ann enfrenta uma luta brutal por vingança contra aqueles que destruíram sua vida.",
+    "cast": [
+      "Dale Dickey",
+      "Romane Denis",
+      "Daniel Brochu",
+      "Richard Chevolleau",
+      "Greg Ellwand",
+      "Kathleen Fee",
+      "Jonathan Koensgen",
+      "Roc LaFortune",
+      "Anthony Jones Nestoras",
+      "Bruce Ramsay",
+      "Joey Scarpellino",
+      "Tanya van Blokland"
+    ],
+    "writers": [
+      "Karl R. Hearne"
+    ],
+    "keywords": [
+      "corruption",
+      "elderly",
+      "angry",
+      "vengeance"
+    ],
+    "countries": [
+      "Canada"
+    ],
+    "rating": 6.8,
+    "vote_count": 24,
+    "poster_fallback": "https://i.ytimg.com/vi/BIzrDqwwZBQ/hqdefault.jpg",
+    "poster_source": "TMDB"
   },
   {
     "id": "yt-h7WY9a9WLvE",
@@ -98,7 +221,7 @@
     ],
     "metadata_status": "matched",
     "playback_status": "NOT_TESTED",
-    "poster": "https://i.ytimg.com/vi/h7WY9a9WLvE/hqdefault.jpg",
+    "poster": "https://image.tmdb.org/t/p/w342/gCd2QrRblOqAynklIjKskDenv8J.jpg",
     "source": {
       "type": "youtube",
       "video_id": "h7WY9a9WLvE",
@@ -110,14 +233,46 @@
       "status": "AUTHORIZED_EMBED",
       "availability_validation": "OFFICIAL_OEMBED",
       "official_channel": "Filmelier TV BR"
-    }
+    },
+    "tmdb_id": 651881,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 87,
+    "tmdb_release_year": 2020,
+    "overview": "Quando a cabeleireira Suze Trappet, de 43 anos, descobre que está gravemente doente, ela decide procurar uma criança que foi forçada a abandonar quando tinha apenas 15 anos. Em sua louca jornada burocrática, ela se cruza com JB, de 50 anos – um velho no meio de um esgotamento, e o Sr. Blin, um arquivista cego com tendência a exagerar no entusiasmo. O improvável trio partiu em uma jornada hilariante e pungente pela cidade em busca do filho há muito perdido de Suze.",
+    "cast": [
+      "Virginie Efira",
+      "Albert Dupontel",
+      "Nicolas Marié",
+      "Jackie Berroyer",
+      "Philippe Uchan",
+      "Bastien Ughetto",
+      "Marilou Aussilloux",
+      "Michel Vuillermoz",
+      "Laurent Stocker",
+      "Terry Gilliam",
+      "Kyan Khojandi",
+      "Grégoire Ludig",
+      "David Marsais",
+      "Bouli Lanners",
+      "Catherine Davenier"
+    ],
+    "writers": [
+      "Albert Dupontel"
+    ],
+    "countries": [
+      "France"
+    ],
+    "rating": 7.158,
+    "vote_count": 989,
+    "poster_fallback": "https://i.ytimg.com/vi/h7WY9a9WLvE/hqdefault.jpg",
+    "poster_source": "TMDB"
   },
   {
     "id": "wd-Q60202926",
     "title": "All Creatures Welcome",
     "year": 2018,
     "genres": [
-      "documentário"
+      "Documentário"
     ],
     "directors": [
       "Sandra Trostel"
@@ -134,7 +289,44 @@
       "rights_evidence": "https://commons.wikimedia.org/wiki/File:All_Creatures_Welcome_-_official_version_%28SUBs-DE-EN%29.webm",
       "status": "AUTHORIZED_EMBED",
       "collection": "Wikimedia Commons"
-    }
+    },
+    "tmdb_id": 494667,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 87,
+    "tmdb_release_year": 2018,
+    "cast": [
+      "Frank Rieger",
+      "Rop Gonggrijp",
+      "Falk Garbsch",
+      "msquare",
+      "Tim Pritlove",
+      "Linus Neumann",
+      "Daniel Domscheit-Berg",
+      "Brewster Kahle",
+      "Fiona Krakenbürger",
+      "Benjamin Kees",
+      "Markus Beckedahl",
+      "André Meister",
+      "Anna Biselli",
+      "Elisa Lindiger",
+      "Stefan Wahl"
+    ],
+    "keywords": [
+      "hacker",
+      "nerd",
+      "utopia",
+      "internet",
+      "hacking",
+      "culture",
+      "computer nerd"
+    ],
+    "countries": [
+      "Germany"
+    ],
+    "rating": 9.0,
+    "vote_count": 4,
+    "poster": "https://image.tmdb.org/t/p/w342/hmIuXOG1VjzWNYkelXVWHnwixWy.jpg",
+    "poster_source": "TMDB"
   },
   {
     "id": "yt-2GeKw-D3FfM",
@@ -145,10 +337,12 @@
     "genres": [
       "Drama"
     ],
-    "directors": [],
+    "directors": [
+      "Marie Monge"
+    ],
     "metadata_status": "matched",
     "playback_status": "NOT_TESTED",
-    "poster": "https://i.ytimg.com/vi/2GeKw-D3FfM/hqdefault.jpg",
+    "poster": "https://image.tmdb.org/t/p/w342/z0RpIgdTMFhQTHQpb2EQSwV09QJ.jpg",
     "source": {
       "type": "youtube",
       "video_id": "2GeKw-D3FfM",
@@ -160,7 +354,38 @@
       "status": "AUTHORIZED_EMBED",
       "availability_validation": "OFFICIAL_OEMBED",
       "official_channel": "Filmelier TV BR"
-    }
+    },
+    "tmdb_id": 485098,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 107,
+    "tmdb_release_year": 2018,
+    "cast": [
+      "Tahar Rahim",
+      "Stacy Martin",
+      "Bruno Wolkowitch",
+      "Karim Leklou",
+      "Marie Denarnaud",
+      "Jean-Michel Correia",
+      "Henri-Noël Tabary",
+      "Jonathan Couzinié",
+      "Roman Kossowski"
+    ],
+    "writers": [
+      "Romain Compingt",
+      "Marie Monge",
+      "Julien Guetta"
+    ],
+    "keywords": [
+      "gambling",
+      "woman director"
+    ],
+    "countries": [
+      "France"
+    ],
+    "rating": 5.8,
+    "vote_count": 64,
+    "poster_fallback": "https://i.ytimg.com/vi/2GeKw-D3FfM/hqdefault.jpg",
+    "poster_source": "TMDB"
   },
   {
     "id": "yt-q9B1guvVraY",
@@ -169,15 +394,15 @@
     "year": 2015,
     "runtime": 118,
     "genres": [
-      "Drama",
-      "Romance"
+      "Romance",
+      "Drama"
     ],
     "directors": [
       "Todd Haynes"
     ],
     "metadata_status": "matched",
     "playback_status": "NOT_TESTED",
-    "poster": "https://i.ytimg.com/vi/q9B1guvVraY/hqdefault.jpg",
+    "poster": "https://image.tmdb.org/t/p/w342/bA9eV51goZvcufsd9TBtGuDwORz.jpg",
     "source": {
       "type": "youtube",
       "video_id": "q9B1guvVraY",
@@ -189,7 +414,69 @@
       "status": "AUTHORIZED_EMBED",
       "availability_validation": "OFFICIAL_OEMBED",
       "official_channel": "Filmelier TV BR"
-    }
+    },
+    "tmdb_id": 258480,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 118,
+    "tmdb_release_year": 2015,
+    "overview": "Therese Belivet tem um emprego entediante em uma loja de departamentos. Um dia, ela conhece Carol, uma elegante e misteriosa cliente. Rapidamente, as duas mulheres desenvolvem um vínculo amoroso que terá consequências sérias.",
+    "cast": [
+      "Cate Blanchett",
+      "Rooney Mara",
+      "Kyle Chandler",
+      "Jake Lacy",
+      "Sarah Paulson",
+      "John Magaro",
+      "Cory Michael Smith",
+      "Kevin Crowley",
+      "Nik Pajic",
+      "Carrie Brownstein",
+      "Trent Rowland",
+      "Sadie Heim",
+      "Kk Heim",
+      "Amy Warner",
+      "Michael Haney"
+    ],
+    "writers": [
+      "Phyllis Nagy"
+    ],
+    "keywords": [
+      "hotel",
+      "new year's eve",
+      "chicago, illinois",
+      "new york city",
+      "based on novel or book",
+      "parent child relationship",
+      "age difference",
+      "holiday",
+      "department store",
+      "photography",
+      "road trip",
+      "lesbian relationship",
+      "divorce",
+      "lesbian sex",
+      "lgbt",
+      "santa hat",
+      "child custody",
+      "older woman younger woman relationship",
+      "christmas",
+      "1950s",
+      "complex",
+      "lesbian",
+      "wistful",
+      "adoring",
+      "ambiguous",
+      "compassionate",
+      "exuberant"
+    ],
+    "countries": [
+      "United Kingdom",
+      "United States"
+    ],
+    "rating": 7.485,
+    "vote_count": 4115,
+    "poster_fallback": "https://i.ytimg.com/vi/q9B1guvVraY/hqdefault.jpg",
+    "poster_source": "TMDB"
   },
   {
     "id": "yt-NIUxv_n5HSQ",
@@ -198,15 +485,15 @@
     "year": 2016,
     "runtime": 119,
     "genres": [
-      "Drama",
-      "História"
+      "Comédia",
+      "Drama"
     ],
     "directors": [
       "Roschdy Zem"
     ],
     "metadata_status": "matched",
     "playback_status": "NOT_TESTED",
-    "poster": "https://i.ytimg.com/vi/NIUxv_n5HSQ/hqdefault.jpg",
+    "poster": "https://image.tmdb.org/t/p/w342/1OjkbAhcPw7bVR3GqgypBHUk0Dz.jpg",
     "source": {
       "type": "youtube",
       "video_id": "NIUxv_n5HSQ",
@@ -218,7 +505,45 @@
       "status": "AUTHORIZED_EMBED",
       "availability_validation": "OFFICIAL_OEMBED",
       "official_channel": "Filmelier TV BR"
-    }
+    },
+    "tmdb_id": 369778,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 110,
+    "tmdb_release_year": 2016,
+    "overview": "O jovem negro Rafael Padilha nasceu em Cuba em 1868 e foi vendido quando ainda era criança. Anos depois ele consegue fugir e é encontrado nas docas por um palhaço que o coloca nas suas apresentações. Em seguida, Padilha passa a ser conhecido como Chocolat, tornando-se o primeiro artista circense negro na França, um grande sucesso no final do século XIX.",
+    "cast": [
+      "Omar Sy",
+      "James Thierrée",
+      "Clotilde Hesme",
+      "Olivier Gourmet",
+      "Frédéric Pierrot",
+      "Noémie Lvovsky",
+      "Alice de Lencquesaing",
+      "Alex Descas",
+      "Olivier Rabourdin",
+      "Thibault de Montalembert",
+      "Héléna Soubeyrand",
+      "Xavier Beauvois",
+      "Christophe Fluder",
+      "Antonin Maurel",
+      "Mick Holsbeke"
+    ],
+    "writers": [
+      "Cyril Gely"
+    ],
+    "keywords": [
+      "clown",
+      "black man",
+      "biopic",
+      "comedy duo"
+    ],
+    "countries": [
+      "France"
+    ],
+    "rating": 6.822,
+    "vote_count": 773,
+    "poster_fallback": "https://i.ytimg.com/vi/NIUxv_n5HSQ/hqdefault.jpg",
+    "poster_source": "TMDB"
   },
   {
     "id": "yt-LX2FIJYYym4",
@@ -227,15 +552,17 @@
     "year": 2022,
     "runtime": 80,
     "genres": [
+      "Ficção científica",
       "Aventura",
-      "Ficção científica"
+      "Família",
+      "Fantasia"
     ],
     "directors": [
       "Aristomenis Tsirbas"
     ],
     "metadata_status": "matched",
     "playback_status": "NOT_TESTED",
-    "poster": "https://i.ytimg.com/vi/LX2FIJYYym4/hqdefault.jpg",
+    "poster": "https://image.tmdb.org/t/p/w342/UzpnRhDRiOJzCZlBypZmDuwSpc.jpg",
     "source": {
       "type": "youtube",
       "video_id": "LX2FIJYYym4",
@@ -247,15 +574,44 @@
       "status": "AUTHORIZED_EMBED",
       "availability_validation": "OFFICIAL_OEMBED",
       "official_channel": "Filmelier TV BR"
-    }
+    },
+    "tmdb_id": 948163,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 80,
+    "tmdb_release_year": 2022,
+    "overview": "Duas crianças vivem a maior aventura de todas a bordo de uma nave espacial: uma viagem ao tempo dos dinossauros. Eles precisarão trabalhar juntos, com ajuda de um assistente virtual atrapalhado, para voltar para casa.",
+    "cast": [
+      "Patricia Summersett",
+      "Michel Perron",
+      "Lola Rossignol-Arts",
+      "Sofian Oleniuk",
+      "Eric Davis",
+      "Melissa Carter",
+      "Nathaniel Amranian",
+      "Aristomenis Tsirbas",
+      "David-Alexandre Coiteux"
+    ],
+    "writers": [
+      "Aristomenis Tsirbas"
+    ],
+    "keywords": [
+      "dinosaur"
+    ],
+    "countries": [
+      "Canada",
+      "United States"
+    ],
+    "rating": 7.1,
+    "vote_count": 32,
+    "poster_fallback": "https://i.ytimg.com/vi/LX2FIJYYym4/hqdefault.jpg",
+    "poster_source": "TMDB"
   },
   {
     "id": "wd-Q63927178",
     "title": "Dominion",
     "year": 2018,
     "genres": [
-      "documentário",
-      "filme independente"
+      "Documentário"
     ],
     "directors": [
       "Chris Delforce"
@@ -272,7 +628,42 @@
       "rights_evidence": "https://commons.wikimedia.org/wiki/File:Dominion_%282018%29_%E2%80%93_full_documentary.webm",
       "status": "AUTHORIZED_EMBED",
       "collection": "Wikimedia Commons"
-    }
+    },
+    "tmdb_id": 472796,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 120,
+    "tmdb_release_year": 2018,
+    "overview": "Dominion é um documentário australiano lançado em 2018 por Chris Delforce. O filme expõe as muitas maneiras pelas quais os animais são regularmente mal utilizados.",
+    "cast": [
+      "Rooney Mara",
+      "Joaquin Phoenix",
+      "Sia",
+      "Sadie Sink",
+      "Kat Von D",
+      "Chris Delforce"
+    ],
+    "writers": [
+      "Chris Delforce"
+    ],
+    "keywords": [
+      "australia",
+      "zoo",
+      "exploitation",
+      "animals",
+      "animal abuse",
+      "farming",
+      "animal cruelty",
+      "factory farming",
+      "veganism",
+      "meat industry"
+    ],
+    "countries": [
+      "Australia"
+    ],
+    "rating": 8.447,
+    "vote_count": 104,
+    "poster": "https://image.tmdb.org/t/p/w342/mzqwEuYSPQ7Kj6ovg016KclS0Sw.jpg",
+    "poster_source": "TMDB"
   },
   {
     "id": "yt-oXSMpPPCHLE",
@@ -299,7 +690,8 @@
       "status": "AUTHORIZED_EMBED",
       "availability_validation": "OFFICIAL_OEMBED",
       "official_channel": "Filmelier TV BR"
-    }
+    },
+    "tmdb_metadata_status": "UNMATCHED"
   },
   {
     "id": "yt-AhIVcpc1JgE",
@@ -313,10 +705,13 @@
       "Comédia",
       "Família"
     ],
-    "directors": [],
+    "directors": [
+      "Toby Genkel",
+      "Seán McCormack"
+    ],
     "metadata_status": "matched",
     "playback_status": "NOT_TESTED",
-    "poster": "https://i.ytimg.com/vi/AhIVcpc1JgE/hqdefault.jpg",
+    "poster": "https://image.tmdb.org/t/p/w342/ukfzshUEvxX81X199zx3xItOk1h.jpg",
     "source": {
       "type": "youtube",
       "video_id": "AhIVcpc1JgE",
@@ -328,7 +723,47 @@
       "status": "AUTHORIZED_EMBED",
       "availability_validation": "OFFICIAL_OEMBED",
       "official_channel": "Filmelier TV BR"
-    }
+    },
+    "tmdb_id": 587562,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 80,
+    "tmdb_release_year": 2020,
+    "overview": "À deriva em uma inundação, dois náufragos desajustados lutam para reunir uma família pouco ortodoxa, superar um vulcão e negociar um acordo de paz em uma arca que range.",
+    "cast": [
+      "Max Carolan",
+      "Dermot Magennis",
+      "Tara Flynn",
+      "Ava Connolly",
+      "Mary Murray",
+      "Brendan McDonald",
+      "Carly Kane",
+      "Alan Stanford",
+      "Aileen Mythen",
+      "Paul Tylak",
+      "Luke Griffin",
+      "Alisha Weir",
+      "Joe McDonald",
+      "Jacob Mason",
+      "Rebecca Walsh"
+    ],
+    "writers": [
+      "Toby Genkel",
+      "Mark Hodkinson",
+      "Richie Conroy",
+      "Seán McCormack"
+    ],
+    "keywords": [
+      "noah's ark"
+    ],
+    "countries": [
+      "Germany",
+      "Ireland",
+      "Luxembourg"
+    ],
+    "rating": 7.6,
+    "vote_count": 188,
+    "poster_fallback": "https://i.ytimg.com/vi/AhIVcpc1JgE/hqdefault.jpg",
+    "poster_source": "TMDB"
   },
   {
     "id": "yt-Qmsp_JlOGU8",
@@ -340,10 +775,12 @@
       "Família",
       "Comédia"
     ],
-    "directors": [],
+    "directors": [
+      "Alex Merkin"
+    ],
     "metadata_status": "matched",
     "playback_status": "NOT_TESTED",
-    "poster": "https://i.ytimg.com/vi/Qmsp_JlOGU8/hqdefault.jpg",
+    "poster": "https://image.tmdb.org/t/p/w342/ajlDyFFJcl55oMcnYexvPg2Crls.jpg",
     "source": {
       "type": "youtube",
       "video_id": "Qmsp_JlOGU8",
@@ -355,7 +792,43 @@
       "status": "AUTHORIZED_EMBED",
       "availability_validation": "OFFICIAL_OEMBED",
       "official_channel": "Filmelier TV BR"
-    }
+    },
+    "tmdb_id": 761548,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 106,
+    "tmdb_release_year": 2021,
+    "overview": "Nesta divertida história canina, dois ladrões atrapalhados invadem a casa de um inventor para roubar sua última criação na época do Natal. O que eles não esperavam é que os cães da vizinhança estariam a postos para defender o território.",
+    "cast": [
+      "Jerry O'Connell",
+      "Jennifer Love Hewitt",
+      "Rob Schneider",
+      "Danny Trejo",
+      "Malcolm McDowell",
+      "Keith David",
+      "Dolph Lundgren",
+      "Tyler Hollinger",
+      "Isadora Swann",
+      "Nicholas Turturro",
+      "Sara Lindsey",
+      "Stelio Savante",
+      "Peter Looney",
+      "Eric Roberts",
+      "Christopher Frontiero"
+    ],
+    "writers": [
+      "Brandon Burrows",
+      "Jason Gruich"
+    ],
+    "keywords": [
+      "dog"
+    ],
+    "countries": [
+      "United States"
+    ],
+    "rating": 5.812,
+    "vote_count": 69,
+    "poster_fallback": "https://i.ytimg.com/vi/Qmsp_JlOGU8/hqdefault.jpg",
+    "poster_source": "TMDB"
   },
   {
     "id": "yt-x_Y0IQ85FdU",
@@ -367,10 +840,13 @@
       "Comédia",
       "Romance"
     ],
-    "directors": [],
+    "directors": [
+      "David Foenkinos",
+      "Stéphane Foenkinos"
+    ],
     "metadata_status": "matched",
     "playback_status": "NOT_TESTED",
-    "poster": "https://i.ytimg.com/vi/x_Y0IQ85FdU/hqdefault.jpg",
+    "poster": "https://image.tmdb.org/t/p/w342/raxokMXK7cy87N2QGBveTLIcR8c.jpg",
     "source": {
       "type": "youtube",
       "video_id": "x_Y0IQ85FdU",
@@ -382,7 +858,40 @@
       "status": "AUTHORIZED_EMBED",
       "availability_validation": "OFFICIAL_OEMBED",
       "official_channel": "Filmelier TV BR"
-    }
+    },
+    "tmdb_id": 768127,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 102,
+    "tmdb_release_year": 2021,
+    "overview": "Seis casais exploram suas fantasias mais secretas em busca de prazer. Da abstinência ao exibicionismo, eles tentam desvendar os caminhos do próprio desejo nas situações mais inusitadas.",
+    "cast": [
+      "Ramzy Bedia",
+      "Nicolas Bedos",
+      "Monica Bellucci",
+      "Carole Bouquet",
+      "Suzanne Clément",
+      "Joséphine de Meaux",
+      "William Lebghil",
+      "Karin Viard",
+      "Jean-Paul Rouve",
+      "Joséphine Japy",
+      "Denis Podalydès",
+      "Céline Sallette",
+      "Alice Taglioni",
+      "Corentin Fila",
+      "Mathys Barbedette"
+    ],
+    "writers": [
+      "Stéphane Foenkinos",
+      "David Foenkinos"
+    ],
+    "countries": [
+      "France"
+    ],
+    "rating": 5.111,
+    "vote_count": 126,
+    "poster_fallback": "https://i.ytimg.com/vi/x_Y0IQ85FdU/hqdefault.jpg",
+    "poster_source": "TMDB"
   },
   {
     "id": "yt-kCxKA60YZ_E",
@@ -394,10 +903,12 @@
       "Drama",
       "Romance"
     ],
-    "directors": [],
+    "directors": [
+      "Maria Sødahl"
+    ],
     "metadata_status": "matched",
     "playback_status": "NOT_TESTED",
-    "poster": "https://i.ytimg.com/vi/kCxKA60YZ_E/hqdefault.jpg",
+    "poster": "https://image.tmdb.org/t/p/w342/tzVQbOxQ8kPAoAJrpzqwWSu1tlU.jpg",
     "source": {
       "type": "youtube",
       "video_id": "kCxKA60YZ_E",
@@ -409,7 +920,47 @@
       "status": "AUTHORIZED_EMBED",
       "availability_validation": "OFFICIAL_OEMBED",
       "official_channel": "Filmelier TV BR"
-    }
+    },
+    "tmdb_id": 616561,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 125,
+    "tmdb_release_year": 2019,
+    "overview": "Um casal com uma grande família se distanciou. Quando a esposa é diagnosticada com câncer cerebral terminal, sua vida se desfaz e expõe o amor negligenciado.",
+    "cast": [
+      "Andrea Bræin Hovig",
+      "Stellan Skarsgård",
+      "Elli Rhiannon Müller Osborne",
+      "Daniel Storm Forthun Sandbye",
+      "Alfred Vatne",
+      "Eirik Hallert",
+      "Steinar Klouman Hallert",
+      "Dina Enoksen Elvehaug",
+      "Einar Økland",
+      "Gjertrud Jynge",
+      "Alexander Mørk Eidem",
+      "Johannes Joner",
+      "Mathias Stoltenberg",
+      "Kristin Voss Hestvold",
+      "Terje Auli"
+    ],
+    "writers": [
+      "Maria Sødahl"
+    ],
+    "keywords": [
+      "based on true story",
+      "woman director",
+      "oslo, norway",
+      "brain cancer"
+    ],
+    "countries": [
+      "Norway",
+      "Sweden",
+      "Denmark"
+    ],
+    "rating": 6.95,
+    "vote_count": 60,
+    "poster_fallback": "https://i.ytimg.com/vi/kCxKA60YZ_E/hqdefault.jpg",
+    "poster_source": "TMDB"
   },
   {
     "id": "yt-CVSzIBYpFlI",
@@ -422,10 +973,12 @@
       "Comédia",
       "Romance"
     ],
-    "directors": [],
+    "directors": [
+      "Sebastian Siegel"
+    ],
     "metadata_status": "matched",
     "playback_status": "NOT_TESTED",
-    "poster": "https://i.ytimg.com/vi/CVSzIBYpFlI/hqdefault.jpg",
+    "poster": "https://image.tmdb.org/t/p/w342/mvKxJFzbEIFOA2B8p1mSvIVpTQ0.jpg",
     "source": {
       "type": "youtube",
       "video_id": "CVSzIBYpFlI",
@@ -437,7 +990,42 @@
       "status": "AUTHORIZED_EMBED",
       "availability_validation": "OFFICIAL_OEMBED",
       "official_channel": "Filmelier TV BR"
-    }
+    },
+    "tmdb_id": 347616,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 111,
+    "tmdb_release_year": 2021,
+    "overview": "A história de coragem, transcendência e amor eterno de Treya e Ken Wilber, narrada no livro mundialmente aclamado, Grace and Grit.",
+    "cast": [
+      "Mena Suvari",
+      "Stuart Townsend",
+      "Frances Fisher",
+      "Rebekah Graf",
+      "Mariel Hemingway",
+      "Nick Stahl",
+      "Tara Subkoff",
+      "Brian McGovern",
+      "Richard Leacock",
+      "Michael Patrick McGill",
+      "Brian Epperson",
+      "Ross Forte",
+      "Steven Martini",
+      "Rosemberg Salgado",
+      "BoJesse Christopher"
+    ],
+    "writers": [
+      "Sebastian Siegel"
+    ],
+    "keywords": [
+      "biography"
+    ],
+    "countries": [
+      "United States"
+    ],
+    "rating": 4.3,
+    "vote_count": 7,
+    "poster_fallback": "https://i.ytimg.com/vi/CVSzIBYpFlI/hqdefault.jpg",
+    "poster_source": "TMDB"
   },
   {
     "id": "yt-EKrleE42bEk",
@@ -449,10 +1037,12 @@
       "Thriller",
       "Terror"
     ],
-    "directors": [],
+    "directors": [
+      "Craig David Wallace"
+    ],
     "metadata_status": "matched",
     "playback_status": "NOT_TESTED",
-    "poster": "https://i.ytimg.com/vi/EKrleE42bEk/hqdefault.jpg",
+    "poster": "https://image.tmdb.org/t/p/w342/rAbreodoriF4LeyEjm3DrypFMTB.jpg",
     "source": {
       "type": "youtube",
       "video_id": "EKrleE42bEk",
@@ -464,7 +1054,43 @@
       "status": "AUTHORIZED_EMBED",
       "availability_validation": "OFFICIAL_OEMBED",
       "official_channel": "Filmelier TV BR"
-    }
+    },
+    "tmdb_id": 768447,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 90,
+    "tmdb_release_year": 2022,
+    "overview": "Após um trauma, uma mãe solteira se muda com a filha para uma isolada fazenda no interior. Mas logo coisas sinistras voltam a acontecer e seus instintos maternos serão colocados à prova novamente. Até onde ela irá para proteger sua filha?",
+    "cast": [
+      "Lora Burke",
+      "Tessa Kozma",
+      "Kristen MacCulloch",
+      "Nick Smyth",
+      "Colin Paradine",
+      "Angel Gallego",
+      "Laura Tremblay",
+      "Christina Bryson"
+    ],
+    "writers": [
+      "Ian Malone",
+      "Craig David Wallace"
+    ],
+    "keywords": [
+      "affectation",
+      "aggressive",
+      "absurd",
+      "admiring",
+      "adoring",
+      "ambiguous",
+      "audacious",
+      "compassionate"
+    ],
+    "countries": [
+      "Canada"
+    ],
+    "rating": 6.047,
+    "vote_count": 74,
+    "poster_fallback": "https://i.ytimg.com/vi/EKrleE42bEk/hqdefault.jpg",
+    "poster_source": "TMDB"
   },
   {
     "id": "yt-TXxFzjcNxqs",
@@ -473,14 +1099,16 @@
     "year": 1976,
     "runtime": 97,
     "genres": [
-      "Comédia"
+      "Comédia",
+      "Terror"
     ],
     "directors": [
+      "Amacio Mazzaropi",
       "Pio Zamuner"
     ],
     "metadata_status": "matched",
     "playback_status": "NOT_TESTED",
-    "poster": "https://i.ytimg.com/vi/TXxFzjcNxqs/hqdefault.jpg",
+    "poster": "https://image.tmdb.org/t/p/w342/fNDQ9FkKSSBTYZViZdHVFVEtE4y.jpg",
     "source": {
       "type": "youtube",
       "video_id": "TXxFzjcNxqs",
@@ -492,7 +1120,44 @@
       "status": "AUTHORIZED_EMBED",
       "availability_validation": "OFFICIAL_OEMBED",
       "official_channel": "Museu Mazzaropi"
-    }
+    },
+    "tmdb_id": 147619,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 97,
+    "tmdb_release_year": 1976,
+    "overview": "Numa cidadezinha do interior, os jornais vindos da capital anunciam a possível aprovação da lei do divórcio. A notícia desperta o amor adormecido da poderosa fazendeira Dona Dionísia, uma viúva mau caráter, que sempre nutriu uma paixão doentia por Poluído (Mazzaropi). Para conquistá-lo, Dionísia se transforma literalmente no próprio capeta e arma as mais ardilosas situações para separar Poluído de sua esposa e filhos. Desesperado, o pobre homem se apega a todos os santos.",
+    "cast": [
+      "Amacio Mazzaropi",
+      "Geny Prado",
+      "Roberto Pirillo",
+      "Néa Simões",
+      "Fausto Rocha",
+      "Leonor Navarro",
+      "Aparecida de Castro",
+      "Cavagnole Neto",
+      "Macedo Neto",
+      "Rose Garcia",
+      "Jair Talarico",
+      "Jorge Pires",
+      "José Mauro Ferreira",
+      "José Velloni",
+      "Carlos Garcia"
+    ],
+    "writers": [
+      "Pio Zamuner",
+      "Amacio Mazzaropi",
+      "Gentil Rodrigues"
+    ],
+    "keywords": [
+      "mazzaropi"
+    ],
+    "countries": [
+      "Brazil"
+    ],
+    "rating": 7.2,
+    "vote_count": 4,
+    "poster_fallback": "https://i.ytimg.com/vi/TXxFzjcNxqs/hqdefault.jpg",
+    "poster_source": "TMDB"
   },
   {
     "id": "yt-ZihaeT4co74",
@@ -520,7 +1185,8 @@
       "status": "AUTHORIZED_EMBED",
       "availability_validation": "OFFICIAL_OEMBED",
       "official_channel": "Filmelier TV BR"
-    }
+    },
+    "tmdb_metadata_status": "UNMATCHED"
   },
   {
     "id": "yt-NTWA_7-ld_U",
@@ -530,14 +1196,15 @@
     "runtime": 150,
     "genres": [
       "Drama",
+      "Comédia",
       "Romance"
     ],
     "directors": [
-      "Vladimir Menshov"
+      "Владимир Меньшов"
     ],
     "metadata_status": "matched",
     "playback_status": "NOT_TESTED",
-    "poster": "https://i.ytimg.com/vi/NTWA_7-ld_U/hqdefault.jpg",
+    "poster": "https://image.tmdb.org/t/p/w342/t5ShZid3vPMem1yqma1HYTJjB3E.jpg",
     "source": {
       "type": "youtube",
       "video_id": "NTWA_7-ld_U",
@@ -549,7 +1216,43 @@
       "status": "AUTHORIZED_EMBED",
       "availability_validation": "OFFICIAL_OEMBED",
       "official_channel": "Mosfilm"
-    }
+    },
+    "tmdb_id": 21028,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 142,
+    "tmdb_release_year": 1980,
+    "overview": "Em 1958, três jovens amigas do interior, Katya, Lyudmila e Antonina, chegam a Moscou em busca de seus sonhos de casamento, filhos e sucesso profissional. Muito amigas, elas dividem um quarto de hotel, trabalham e se divertem juntas, até que acabam por seguir rumos diferentes em suas vidas. 20 anos depois, fazem um balanço do que aconteceu com suas vidas, sem nunca desistirem de encontrar o amor.",
+    "cast": [
+      "Вера Алентова",
+      "Алексей Баталов",
+      "Ирина Муравьёва",
+      "Александр Фатюшин",
+      "Раиса Рязанова",
+      "Борис Сморчков",
+      "Юрий Васильев",
+      "Наталья Вавилова",
+      "Олег Табаков",
+      "Евгения Ханаева",
+      "Валентина Ушакова",
+      "Виктор Уральский",
+      "Зоя Фёдорова",
+      "Лия Ахеджакова",
+      "Татьяна Конюхова"
+    ],
+    "writers": [
+      "Валентин Черных"
+    ],
+    "keywords": [
+      "young love",
+      "moscow, russia"
+    ],
+    "countries": [
+      "Soviet Union"
+    ],
+    "rating": 7.5,
+    "vote_count": 316,
+    "poster_fallback": "https://i.ytimg.com/vi/NTWA_7-ld_U/hqdefault.jpg",
+    "poster_source": "TMDB"
   },
   {
     "id": "yt-chjyJKuScZ0",
@@ -565,7 +1268,7 @@
     ],
     "metadata_status": "matched",
     "playback_status": "NOT_TESTED",
-    "poster": "https://i.ytimg.com/vi/chjyJKuScZ0/hqdefault.jpg",
+    "poster": "https://image.tmdb.org/t/p/w342/48SqNbuqR3o5s6wyS4EB3ou51NX.jpg",
     "source": {
       "type": "youtube",
       "video_id": "chjyJKuScZ0",
@@ -577,7 +1280,38 @@
       "status": "AUTHORIZED_EMBED",
       "availability_validation": "OFFICIAL_OEMBED",
       "official_channel": "Museu Mazzaropi"
-    }
+    },
+    "tmdb_id": 168115,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 95,
+    "tmdb_release_year": 1967,
+    "overview": "Manuel (Mazzaropi) é um torcedor fanático do Corinthians. Barbeiro por profissão e obcecado pelo Timão, ele vive tendo problemas com os vizinhos e a família por conta de sua paixão descontrolada pela equipe.",
+    "cast": [
+      "Amacio Mazzaropi",
+      "Lúcia Lambertini",
+      "Nicolau Guzzardi",
+      "Elizabeth Marinho",
+      "Carlos Garcia",
+      "Roberto Orosco",
+      "Rogerio Camara",
+      "Ziara Freire",
+      "Glaucia Maria",
+      "Xandó Batista"
+    ],
+    "writers": [
+      "Milton Amaral",
+      "Amacio Mazzaropi"
+    ],
+    "keywords": [
+      "mazzaropi"
+    ],
+    "countries": [
+      "Brazil"
+    ],
+    "rating": 7.1,
+    "vote_count": 11,
+    "poster_fallback": "https://i.ytimg.com/vi/chjyJKuScZ0/hqdefault.jpg",
+    "poster_source": "TMDB"
   },
   {
     "id": "yt-yg8I3rqV_Ds",
@@ -586,14 +1320,15 @@
     "year": 2023,
     "runtime": 112,
     "genres": [
-      "Drama"
+      "Drama",
+      "Mistério"
     ],
     "directors": [
       "Anna Novion"
     ],
     "metadata_status": "matched",
     "playback_status": "NOT_TESTED",
-    "poster": "https://i.ytimg.com/vi/yg8I3rqV_Ds/hqdefault.jpg",
+    "poster": "https://image.tmdb.org/t/p/w342/72trgN1iL0T17CYCzr7GKxqKNte.jpg",
     "source": {
       "type": "youtube",
       "video_id": "yg8I3rqV_Ds",
@@ -605,7 +1340,58 @@
       "status": "AUTHORIZED_EMBED",
       "availability_validation": "OFFICIAL_OEMBED",
       "official_channel": "Filmelier TV BR"
-    }
+    },
+    "tmdb_id": 960033,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 114,
+    "tmdb_release_year": 2023,
+    "overview": "Uma brilhante estudante de matemática na melhor universidade da França, a Ecole Normale Supérieure. No dia da apresentação de sua tese, um erro abala toda a certeza de sua vida planejada, ela decide abandonar tudo e começar de novo.",
+    "cast": [
+      "Ella Rumpf",
+      "Julien Frison",
+      "Jean-Pierre Darroussin",
+      "Sonia Bonny",
+      "Clotilde Courau",
+      "Édouard Sulpice",
+      "Idir Azougli",
+      "Xiaoxing Cheng",
+      "Camille de Sablet",
+      "Karl Ruben Noel",
+      "Ava Baya",
+      "Gautier Boxebeld",
+      "Esdras Registe",
+      "Leïla Muse",
+      "Dominique Ratonnat"
+    ],
+    "writers": [
+      "Anna Novion",
+      "Agnès Feuvre",
+      "Marie-Stéphane Imbert",
+      "Mathieu Robin"
+    ],
+    "keywords": [
+      "professor",
+      "mathematics",
+      "prime number",
+      "mathematician",
+      "mathematical theorem",
+      "female protagonist",
+      "teacher student relationship",
+      "mahjong",
+      "researcher",
+      "illegal gambling",
+      "academia",
+      "phd thesis",
+      "maths"
+    ],
+    "countries": [
+      "France",
+      "Switzerland"
+    ],
+    "rating": 6.789,
+    "vote_count": 247,
+    "poster_fallback": "https://i.ytimg.com/vi/yg8I3rqV_Ds/hqdefault.jpg",
+    "poster_source": "TMDB"
   },
   {
     "id": "yt-kZ53x1pQIjQ",
@@ -617,11 +1403,11 @@
       "Comédia"
     ],
     "directors": [
-      "Pio Zamuner"
+      "Amacio Mazzaropi"
     ],
     "metadata_status": "matched",
     "playback_status": "NOT_TESTED",
-    "poster": "https://i.ytimg.com/vi/kZ53x1pQIjQ/hqdefault.jpg",
+    "poster": "https://image.tmdb.org/t/p/w342/h4dSVxRF0tPbZjKNlUwhfNApBxi.jpg",
     "source": {
       "type": "youtube",
       "video_id": "kZ53x1pQIjQ",
@@ -633,7 +1419,42 @@
       "status": "AUTHORIZED_EMBED",
       "availability_validation": "OFFICIAL_OEMBED",
       "official_channel": "Museu Mazzaropi"
-    }
+    },
+    "tmdb_id": 192918,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 87,
+    "tmdb_release_year": 1975,
+    "overview": "Pirola (Mazzaropi) é um pobre caboclo que vive na fazenda do patrão, o Coronel Januário (Jofre Soares), morando num casebre com o filho Zé (José Mauro Ferreira). Um dia, Pirola recebe surpreso a visita de um velhinho amigo, que, sentindo-se na hora da morte, leva-lhe de presente um saco cheio de dinheiro. Ingênuo e transtornado, Pirola não sabe o que fazer e acaba confiando a fortuna ao patrão. Januário, que secretamente está às portas da falência, finge ser um pai de santo para tentar apropriar-se do dinheiro do pobre Pirola.",
+    "cast": [
+      "Amacio Mazzaropi",
+      "Gilda Valença",
+      "Jofre Soares",
+      "Selma Egrei",
+      "Ivan Lima",
+      "José Mauro Ferreira",
+      "Maria do Rocio",
+      "Aparecida de Castro",
+      "Felipe Levy",
+      "Broto Cubano",
+      "Araken Saldanha",
+      "Jair Talarico",
+      "Pirolito",
+      "José Velloni",
+      "Miltinho"
+    ],
+    "writers": [
+      "Amacio Mazzaropi"
+    ],
+    "keywords": [
+      "mazzaropi"
+    ],
+    "countries": [
+      "Brazil"
+    ],
+    "rating": 6.0,
+    "vote_count": 5,
+    "poster_fallback": "https://i.ytimg.com/vi/kZ53x1pQIjQ/hqdefault.jpg",
+    "poster_source": "TMDB"
   },
   {
     "id": "yt--2p6GPArFLw",
@@ -662,7 +1483,8 @@
       "status": "AUTHORIZED_EMBED",
       "availability_validation": "OFFICIAL_OEMBED",
       "official_channel": "Europa Filmes"
-    }
+    },
+    "tmdb_metadata_status": "UNMATCHED"
   },
   {
     "id": "yt-3FqB35BLt8I",
@@ -671,6 +1493,7 @@
     "year": 1997,
     "runtime": 113,
     "genres": [
+      "Thriller",
       "Drama",
       "História"
     ],
@@ -679,7 +1502,7 @@
     ],
     "metadata_status": "matched",
     "playback_status": "NOT_TESTED",
-    "poster": "https://i.ytimg.com/vi/3FqB35BLt8I/hqdefault.jpg",
+    "poster": "https://image.tmdb.org/t/p/w342/kQq5RPqMQd9eHhlBMncWkovDmHE.jpg",
     "source": {
       "type": "youtube",
       "video_id": "3FqB35BLt8I",
@@ -691,7 +1514,49 @@
       "status": "AUTHORIZED_EMBED",
       "availability_validation": "OFFICIAL_OEMBED",
       "official_channel": "Europa Filmes"
-    }
+    },
+    "tmdb_id": 21253,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 110,
+    "tmdb_release_year": 1997,
+    "overview": "O jornalista Fernando e seu amigo César abraçam a luta armada contra a ditadura militar no final da década de 60. Os dois se alistam num grupo guerrilheiro de esquerda. Em uma das ações do grupo militante, César é ferido e capturado pelos militares. Fernando então planeja o sequestro do embaixador dos Estados Unidos no Brasil, Charles Burke Elbrick, para negociar a liberdade de César e de outros companheiros presos.",
+    "cast": [
+      "Alan Arkin",
+      "Pedro Cardoso",
+      "Fernanda Torres",
+      "Luiz Fernando Guimarães",
+      "Cláudia Abreu",
+      "Nelson Dantas",
+      "Matheus Nachtergaele",
+      "Marco Ricca",
+      "Maurício Gonçalves",
+      "Caio Junqueira",
+      "Selton Mello",
+      "Eduardo Moscovis",
+      "Waldir Onofre",
+      "Samir Murad",
+      "Charles Myara"
+    ],
+    "writers": [
+      "Fernando Gabeira",
+      "Leopoldo Serran"
+    ],
+    "keywords": [
+      "ambassador",
+      "kidnapping",
+      "freedom",
+      "revolutionary",
+      "true crime",
+      "military dictatorship",
+      "brazilian military dictatorship"
+    ],
+    "countries": [
+      "Brazil"
+    ],
+    "rating": 7.5,
+    "vote_count": 146,
+    "poster_fallback": "https://i.ytimg.com/vi/3FqB35BLt8I/hqdefault.jpg",
+    "poster_source": "TMDB"
   },
   {
     "id": "wd-Q104799112",
@@ -713,17 +1578,18 @@
       "rights_evidence": "https://commons.wikimedia.org/wiki/File:Overwinter.webm",
       "status": "AUTHORIZED_EMBED",
       "collection": "Wikimedia Commons"
-    }
+    },
+    "tmdb_metadata_status": "UNMATCHED"
   },
   {
     "id": "wd-Q15880467",
     "title": "Panopticon",
     "year": 2012,
     "genres": [
-      "documentário"
+      "Documentário"
     ],
     "directors": [
-      "Peter Vlemmix"
+      "Pieter Vlemmix"
     ],
     "runtime": 57,
     "metadata_status": "matched",
@@ -737,19 +1603,32 @@
       "rights_evidence": "https://commons.wikimedia.org/wiki/File:FULL_DOCUMENTARY_-_Panopticon_privacy_-_Peter_Vlemmix.webm",
       "status": "AUTHORIZED_EMBED",
       "collection": "Wikimedia Commons"
-    }
+    },
+    "tmdb_id": 139893,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 62,
+    "tmdb_release_year": 2012,
+    "keywords": [
+      "privacy"
+    ],
+    "countries": [
+      "Germany",
+      "Netherlands"
+    ],
+    "rating": 9.0,
+    "vote_count": 2,
+    "poster": "https://image.tmdb.org/t/p/w342/a4Clc5GONdldhLfNSHzegt0qp2H.jpg",
+    "poster_source": "TMDB"
   },
   {
     "id": "wd-Q123906935",
     "title": "Pendatang",
     "year": 2023,
     "genres": [
-      "drama",
-      "filme distópico",
-      "filme de suspense"
+      "Thriller"
     ],
     "directors": [
-      "Ng Ken Kin"
+      "Ken Kin Ng"
     ],
     "runtime": 98,
     "metadata_status": "matched",
@@ -763,7 +1642,42 @@
       "rights_evidence": "https://commons.wikimedia.org/wiki/File:PENDATANG_%282023%29_full_movie.webm",
       "status": "AUTHORIZED_EMBED",
       "collection": "Wikimedia Commons"
-    }
+    },
+    "tmdb_id": 1072528,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 99,
+    "tmdb_release_year": 2023,
+    "cast": [
+      "Fredy Chan",
+      "Mayjune Tan",
+      "Shareen Yeo",
+      "Kyzer Tou",
+      "Qaidah Marha",
+      "Nicholas Liew Davis",
+      "Grace Ng",
+      "Julie Chew",
+      "Kent Tan",
+      "Dave Tan",
+      "Azman Hassan",
+      "Devakar Rajah",
+      "Jasmin Lyn",
+      "Afry Wijoyo",
+      "Jonathan Cheong"
+    ],
+    "writers": [
+      "Lim Boon Siang"
+    ],
+    "keywords": [
+      "illegal immigration",
+      "exploited immigrants"
+    ],
+    "countries": [
+      "Malaysia"
+    ],
+    "rating": 7.667,
+    "vote_count": 3,
+    "poster": "https://image.tmdb.org/t/p/w342/3bFEokNJvkXKr6o06OorECaulXV.jpg",
+    "poster_source": "TMDB"
   },
   {
     "id": "yt-Tksn__fNp4o",
@@ -777,10 +1691,12 @@
       "História",
       "Guerra"
     ],
-    "directors": [],
+    "directors": [
+      "Peeter Rebane"
+    ],
     "metadata_status": "matched",
     "playback_status": "NOT_TESTED",
-    "poster": "https://i.ytimg.com/vi/Tksn__fNp4o/hqdefault.jpg",
+    "poster": "https://image.tmdb.org/t/p/w342/iImbVTm5TZLfoXn5nyJsz9w3ZSl.jpg",
     "source": {
       "type": "youtube",
       "video_id": "Tksn__fNp4o",
@@ -792,7 +1708,52 @@
       "status": "AUTHORIZED_EMBED",
       "availability_validation": "OFFICIAL_OEMBED",
       "official_channel": "Filmelier TV BR"
-    }
+    },
+    "tmdb_id": 797838,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 107,
+    "tmdb_release_year": 2021,
+    "overview": "No pico da Guerra Fria, um triângulo amoroso entre um oficial subalterno, a sua melhor amiga e um belo piloto de caça entra num território perigoso.",
+    "cast": [
+      "Tom Prior",
+      "Олег Загородній",
+      "Диана Пожарская",
+      "Jake Henderson",
+      "Margus Prangel",
+      "Nicholas Woodeson",
+      "Ester Kuntu",
+      "Kaspar Velberg",
+      "Сергей Лаврентьев",
+      "Rasmus Kaljujärv",
+      "Lauri Mäesepp",
+      "Karl-Andreas Kalmet",
+      "Владимир Надеин",
+      "Markus Luik",
+      "Anatoli Tafitšuk"
+    ],
+    "writers": [
+      "Сергей Фетисов",
+      "Tom Prior",
+      "Peeter Rebane"
+    ],
+    "keywords": [
+      "cold war",
+      "1970s",
+      "lgbt",
+      "lgbt in the military",
+      "gay theme",
+      "boys' love (bl)"
+    ],
+    "countries": [
+      "Estonia",
+      "United Kingdom",
+      "United States",
+      "Germany"
+    ],
+    "rating": 7.365,
+    "vote_count": 256,
+    "poster_fallback": "https://i.ytimg.com/vi/Tksn__fNp4o/hqdefault.jpg",
+    "poster_source": "TMDB"
   },
   {
     "id": "yt-Q3hBLv-HLEc",
@@ -809,7 +1770,7 @@
     ],
     "metadata_status": "matched",
     "playback_status": "NOT_TESTED",
-    "poster": "https://i.ytimg.com/vi/Q3hBLv-HLEc/hqdefault.jpg",
+    "poster": "https://image.tmdb.org/t/p/w342/ftyrhQS0Kedc55ev4IgBlKSF0ez.jpg",
     "source": {
       "type": "youtube",
       "video_id": "Q3hBLv-HLEc",
@@ -821,7 +1782,51 @@
       "status": "AUTHORIZED_EMBED",
       "availability_validation": "OFFICIAL_OEMBED",
       "official_channel": "Mosfilm"
-    }
+    },
+    "tmdb_id": 1398,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 162,
+    "tmdb_release_year": 1979,
+    "overview": "Um misterioso acidente deixou um lugar inabitável. Para evitar a aproximação de curiosos o lugar foi isolado e é protegido por soldados o tempo todo, sendo conhecido como A Zona. Existe a promessa de que em algum lugar da Zona há um quarto onde o desejo de qualquer pessoa será realizado, mas o caminho até ele está cheio de armadilhas, e apenas os homens conhecidos como Stalkers são capazes de guiar outros homens até lá.",
+    "cast": [
+      "Алиса Фрейндлих",
+      "Александр Кайдановский",
+      "Анатолий Солоницын",
+      "Микола Гринько",
+      "Наталья Абрамова",
+      "Faime Jürno",
+      "Евгений Костин",
+      "Raimo Rendi",
+      "Владимир Заманский"
+    ],
+    "writers": [
+      "Аркадий Стругацкий",
+      "Andrei Tarkovsky",
+      "Борис Стругацкий"
+    ],
+    "keywords": [
+      "based on novel or book",
+      "guard",
+      "wish",
+      "stalker",
+      "alien",
+      "strugatsky",
+      "writer",
+      "soldier",
+      "existentialism",
+      "zone",
+      "inspirational",
+      "beautifully filmed",
+      "enigmatic environment",
+      "philosophical drama"
+    ],
+    "countries": [
+      "Soviet Union"
+    ],
+    "rating": 8.074,
+    "vote_count": 2716,
+    "poster_fallback": "https://i.ytimg.com/vi/Q3hBLv-HLEc/hqdefault.jpg",
+    "poster_source": "TMDB"
   },
   {
     "id": "wd-Q118444777",
@@ -843,7 +1848,8 @@
       "rights_evidence": "https://commons.wikimedia.org/wiki/File:%D8%AC%D8%A7%D9%85_%D8%B2%D9%87%D8%B1%D8%9B_%D9%81%D8%B1%D8%B5%D8%AA%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D8%B2_%D8%AF%D8%B3%D8%AA_%D8%B1%D9%81%D8%AA%D9%87_%D8%A7%DB%8C%D8%B1%D8%A7%D9%86_%D8%AF%D8%B1_%D8%AC%D9%86%DA%AF.webm",
       "status": "AUTHORIZED_EMBED",
       "collection": "Wikimedia Commons"
-    }
+    },
+    "tmdb_metadata_status": "UNMATCHED"
   },
   {
     "id": "yt-0uKHQjIc6wE",
@@ -854,10 +1860,12 @@
     "genres": [
       "Drama"
     ],
-    "directors": [],
+    "directors": [
+      "Clark Johnson"
+    ],
     "metadata_status": "matched",
     "playback_status": "NOT_TESTED",
-    "poster": "https://i.ytimg.com/vi/0uKHQjIc6wE/hqdefault.jpg",
+    "poster": "https://image.tmdb.org/t/p/w342/nNHy4BM1viwqBQOkj5D4qBk3F72.jpg",
     "source": {
       "type": "youtube",
       "video_id": "0uKHQjIc6wE",
@@ -869,7 +1877,48 @@
       "status": "AUTHORIZED_EMBED",
       "availability_validation": "OFFICIAL_OEMBED",
       "official_channel": "Filmelier TV BR"
-    }
+    },
+    "tmdb_id": 548755,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 100,
+    "tmdb_release_year": 2020,
+    "overview": "O filme, baseado em eventos de uma ação judicial de 1998, segue um fazendeiro que desafia um grande conglomerado quando a canola geneticamente modificada (OGM) da empresa é descoberta em sua plantação. Como ele fala contra as práticas de negócios da empresa, ele percebe que ele está representando milhares de outros agricultores privados de direitos em todo o mundo lutando na mesma batalha. De repente, ele se torna um herói folclórico desavisado em uma guerra desesperada para proteger os direitos dos agricultores e a oferta mundial de alimentos contra o que eles vêem como ganância corporativa.",
+    "cast": [
+      "Christopher Walken",
+      "Roberta Maxwell",
+      "Christina Ricci",
+      "Zach Braff",
+      "Adam Beach",
+      "Luke Kirby",
+      "Zoe Fish",
+      "Blake Taylor",
+      "Andrea del Campo",
+      "Martin Donovan",
+      "Warren Ellis",
+      "Dean Harder",
+      "Pathy Aiyar",
+      "Monique Alvarez",
+      "Ernesto Griffith"
+    ],
+    "writers": [
+      "Garfield Lindsay Miller",
+      "Hilary Pryor"
+    ],
+    "keywords": [
+      "court case",
+      "based on true story",
+      "farmer",
+      "saskatchewan",
+      "gmo",
+      "genetically modified organism"
+    ],
+    "countries": [
+      "Canada"
+    ],
+    "rating": 6.679,
+    "vote_count": 140,
+    "poster_fallback": "https://i.ytimg.com/vi/0uKHQjIc6wE/hqdefault.jpg",
+    "poster_source": "TMDB"
   },
   {
     "id": "yt-l-M1cW4R3mk",
@@ -896,7 +1945,44 @@
       "status": "AUTHORIZED_EMBED",
       "availability_validation": "OFFICIAL_PUBLICATION_LINK",
       "official_channel": "Filmelier TV BR"
-    }
+    },
+    "tmdb_id": 986843,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 97,
+    "tmdb_release_year": 2023,
+    "overview": "Nesta divertida comédia ácida, um grupo de apoio a pessoas com medo de avião vive seu desafio final: um vôo para a Islândia. Quando tudo parece dar errado, eles precisarão se unir para abrir as asas e voar!",
+    "cast": [
+      "Lydia Leonard",
+      "Timothy Spall",
+      "Ella Rumpf",
+      "Simon Manyonda",
+      "Emun Elliott",
+      "Sverrir Gudnason",
+      "Björn Hlynur Haraldsson",
+      "Rob Delaney",
+      "Gina Bramhill",
+      "Ashley McGuire",
+      "Ahd Tamimi",
+      "Naveed Khan",
+      "Pétur Jóhann Sigfússon",
+      "Nick Blakeley",
+      "Svandís Dóra Einarsdóttir"
+    ],
+    "writers": [
+      "Tobias Munthe",
+      "Hafsteinn Gunnar Sigurðsson",
+      "Halldór Laxness Halldórsson"
+    ],
+    "countries": [
+      "France",
+      "Germany",
+      "Iceland",
+      "United Kingdom"
+    ],
+    "rating": 5.38,
+    "vote_count": 79,
+    "poster": "https://image.tmdb.org/t/p/w342/r7cri0n1mG2LZAH7o4iQiOp9CV8.jpg",
+    "poster_source": "TMDB"
   },
   {
     "id": "wd-Q17149630",
@@ -918,6 +2004,7 @@
       "rights_evidence": "https://commons.wikimedia.org/wiki/File:Wayside-_A_Special_Series_-_KEEP_IT_WEIRD.webm",
       "status": "AUTHORIZED_EMBED",
       "collection": "Wikimedia Commons"
-    }
+    },
+    "tmdb_metadata_status": "UNMATCHED"
   }
 ]
