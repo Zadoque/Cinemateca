@@ -17,6 +17,9 @@ jobs:
         with:
           node-version: '22'
       - run: python -m unittest discover -s tests
+      - run: npm install --no-audit --no-fund
+      - run: npm run architecture
       - run: npm test
-      - run: node --check site/app.js
+      - run: npm run build
       - run: python -m json.tool site/data/catalog.json > /dev/null
+      - run: cmp site/data/catalog.json dist/data/catalog.json && cmp site/data/playable.json dist/data/playable.json

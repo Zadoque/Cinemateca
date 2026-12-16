@@ -3,7 +3,7 @@
 Catálogo de filmes completos com reprodução integrada lançados a partir de 1965 (inclusive) e com duração mínima de 40 minutos. Ano desconhecido e relançamentos de obras originalmente anteriores a 1965 são excluídos. Duração desconhecida é excluída; na importação do Commons, o mínimo é de 2.400 segundos reais, antes de arredondar. Apenas obras com fonte de reprodução identificada e licença aberta/domínio público ou disponibilização autorizada. O catálogo anterior baseado em títulos comerciais foi substituído. Nenhum vídeo é armazenado na Vercel.
 
 ## Local
-`python3 -m http.server 8080 --directory site`
+`npm install` e `npm run dev` (Node.js 22.12+). `npm run build` gera `dist/` para deploy.
 
 ## Acervo
 - Blender Foundation: filmes abertos, créditos por obra.
@@ -16,7 +16,7 @@ Catálogo de filmes completos com reprodução integrada lançados a partir de 1
 Vercel (integração Git com main). 
 
 ## Testes
-`python -m unittest discover -s tests` e `npm test`. Os testes verificam a consistência do catálogo e o contrato do player; não certificam reprodução real individual. O diagnóstico legado do PDF permanece apenas como ferramenta local, não alimenta o acervo público.
+`python -m unittest discover -s tests`, `npm test`, `npm run architecture` e `npm run build`. Os testes verificam a consistência do catálogo e o contrato do player; não certificam reprodução real individual. O diagnóstico legado do PDF permanece apenas como ferramenta local, não alimenta o acervo público.
 
 ## Canais oficiais de filmes
 
@@ -61,3 +61,9 @@ Adicionadas 36 fontes candidatas e corrigidos 3 registros existentes com endere�
 ### Limpeza por produtividade
 
 Arquivadas 13 fontes efetivamente escaneadas na execução 49711569227 que não possuem nenhum filme retido no catálogo de 569 títulos, correspondentes a 5524 uploads escaneados naquele lote. O arquivo pipeline/archived-channels.json mantém a evidência para eventual reativação; não é carregado no importador. Não se presume improdutividade definitiva: uma fonte pode conter duplicatas, vídeos sem idioma identificado ou títulos rejeitados. Candidatos ainda não escaneados, incluindo erros de API, permanecem ativos. Adicionados 19 canais candidatos e promovidos 1 prospectos institucionais, com prioridade para distribuição PT/ES. A descoberta continua sujeita aos critérios de identidade, direitos, região, idioma e duração.
+
+## Front-end — organização técnica
+
+React, TypeScript estrito, Vite e Tailwind CSS 4 compilado localmente. Referência: convenções do [RepMax](https://github.com/Zadoque/Rep_Max_POODEV). Componentes PascalCase em `site/src/components/`, páginas em `pages/`, hooks, serviços, tipos e utilitários em diretórios próprios, nomes kebab-case para .ts. Nenhum TSX pode exceder 200 linhas ou declarar tipos/interfaces, nem usar estilo inline. Contratos ficam em `types/`. O CSS contém apenas as diretivas do Tailwind. O CI verifica essas regras por AST e executa a compilação.
+
+O build copia apenas catalog.json e playable.json de site/data para dist/data sem alterar os dados de origem. O pipeline Python continua independente. A lista local de favoritos mantém a chave anterior. Logo SVG própria é usada como favicon e marca. O diálogo do filme exibe título, sinopse, player, créditos, ficha técnica e idiomas nessa ordem. A recomendação de extensões é opcional, não modifica o iframe e preserva a preferência de ocultação.

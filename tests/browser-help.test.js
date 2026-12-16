@@ -1,6 +1,6 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
-import {browserRecommendation,isBraveBrowser,appendBrowserHelp} from '../site/browser-help.js';
+import {browserRecommendation,isBraveBrowser} from '../site/src/utils/browser-recommendation.ts';
 const chrome='Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/140.0 Safari/537.36';
 const safari='Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Version/18.0 Safari/605.1.15';
 test('desktop recommendations use official stores',()=>{
@@ -26,8 +26,4 @@ test('Brave and unknown browsers are not prompted',async()=>{
  assert.equal(browserRecommendation({userAgent:chrome,mobile:true}),null);
  assert.equal(await isBraveBrowser({brave:{isBrave:async()=>true}}),true);
  assert.equal(await isBraveBrowser({brave:{isBrave:async()=>{throw Error('blocked')}}}),false);
-});
-test('detached player is not modified after asynchronous detection',async()=>{
- const area={isConnected:false,insertBefore(){throw Error('unexpected mutation')}};
- await appendBrowserHelp(area,{userAgent:chrome});
 });
