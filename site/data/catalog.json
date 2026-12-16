@@ -730,6 +730,40 @@
     "poster_source": "TMDB"
   },
   {
+    "id": "archive-15MExcelenteRevulsivoImportanteV1.6ES",
+    "title": "15M: Excelente. Revulsivo. Importante",
+    "year": 2012,
+    "runtime": 74,
+    "duration_seconds": 4423.68,
+    "genres": [
+      "Documentário"
+    ],
+    "languages": {
+      "audio_languages": [
+        "es"
+      ]
+    },
+    "metadata_status": "source_documented",
+    "playback_status": "unverified",
+    "source": {
+      "type": "archive",
+      "archive_id": "15MExcelenteRevulsivoImportanteV1.6ES",
+      "alternative_source_id": "ALT-045",
+      "authorized": true,
+      "license": "CC BY-SA 3.0",
+      "credit": "Madrid.15M.cc; Stéphane M. Grueso, Patricia Horrillo e Pablo Soto",
+      "rights_evidence": "https://commons.wikimedia.org/wiki/File:15M-ExcelenteRevulsivoImportanteH264-bien-6000-v1.6.ogv",
+      "status": "AUTHORIZED_EMBED",
+      "collection": "Madrid 15M.cc",
+      "region_status": "OPEN_RELEASE_BR_PLAYBACK_UNVERIFIED",
+      "availability_validation": "PUBLIC_PROVIDER_METADATA",
+      "language_evidence": "https://commons.wikimedia.org/wiki/File:15M-ExcelenteRevulsivoImportanteH264-bien-6000-v1.6.ogv?uselang=es",
+      "region_evidence": "https://hipermedula.org/2013/02/15m-excelente-revulsivo-importante-2/",
+      "metadata_evidence": "https://www.cultura.gob.es/en/actualidad/2012/10/20121031-cul-documentales.html"
+    },
+    "tmdb_metadata_status": "UNMATCHED"
+  },
+  {
     "id": "yt-5DwJlPWLh-k",
     "title": "16 Quadras",
     "original_title": "16 Blocks",
@@ -38689,6 +38723,40 @@
     "poster_source": "TMDB"
   },
   {
+    "id": "archive-CM19042011",
+    "title": "¡Copiad, malditos!",
+    "year": 2011,
+    "runtime": 58,
+    "duration_seconds": 3455.12,
+    "genres": [
+      "Documentário"
+    ],
+    "languages": {
+      "audio_languages": [
+        "es"
+      ]
+    },
+    "metadata_status": "source_documented",
+    "playback_status": "unverified",
+    "source": {
+      "type": "archive",
+      "archive_id": "CM19042011",
+      "alternative_source_id": "ALT-044",
+      "authorized": true,
+      "license": "CC BY-NC 3.0",
+      "credit": "Elegant Mob Films / TVE; Stéphane M. Grueso",
+      "rights_evidence": "https://copiadmalditos.blogspot.com/p/videos-el-documental.html",
+      "status": "AUTHORIZED_EMBED",
+      "collection": "Elegant Mob Films",
+      "region_status": "OPEN_RELEASE_BR_PLAYBACK_UNVERIFIED",
+      "availability_validation": "PUBLIC_PROVIDER_METADATA",
+      "language_evidence": "https://www.rtve.es/play/videos/el-documental/copiad-copiad-malditos-codecmaster-web-169/1075737/",
+      "region_evidence": "https://copiadmalditos.blogspot.com/p/el-documental.html",
+      "metadata_evidence": "https://www.rtve.es/play/videos/el-documental/copiad-copiad-malditos-codecmaster-web-169/1075737/"
+    },
+    "tmdb_metadata_status": "UNMATCHED"
+  },
+  {
     "id": "yt-OAwoqCDRwt8",
     "title": "Copper Bill",
     "original_title": "Copper Bill",
@@ -58292,6 +58360,54 @@
     "rating": 5.621,
     "vote_count": 33,
     "poster_source": "TMDB"
+  },
+  {
+    "id": "vimeo-161511483",
+    "title": "Freenet?",
+    "year": 2016,
+    "runtime": 95,
+    "duration_seconds": 5683.0,
+    "genres": [
+      "Documentário"
+    ],
+    "languages": {
+      "subtitle_languages": [
+        "pt"
+      ]
+    },
+    "metadata_status": "source_documented",
+    "playback_status": "unverified",
+    "source": {
+      "type": "vimeo",
+      "vimeo_id": "161511483",
+      "alternative_source_id": "ALT-013",
+      "authorized": true,
+      "license": "CC BY 4.0",
+      "credit": "Pedro Ekman, Thomas Miguez; Molotov Filmes, Intervozes, Idec, NUPEF e ITS",
+      "rights_evidence": "https://vimeo.com/161511483",
+      "status": "AUTHORIZED_EMBED",
+      "collection": "Molotov Filmes",
+      "region_status": "OPEN_RELEASE_BR_PLAYBACK_UNVERIFIED",
+      "availability_validation": "PUBLIC_PROVIDER_METADATA",
+      "language_evidence": "https://vimeo.com/161511483",
+      "region_evidence": "https://www.nic.br/noticia/na-midia/internet-em-disputa-um-documentario-para-ver-compartilhar-e-lutar/",
+      "metadata_evidence": "https://festival.creativecommons.uy/freenet-2/"
+    },
+    "tmdb_id": 413699,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 90,
+    "tmdb_release_year": 2016,
+    "overview": "A world wide web foi concebida e construída a partir de um fundamento principal: a liberdade pela conexão em rede, e não demorou para se tornar o carro-chefe da liberdade de expressão do século XXI. Com ela, não somos apenas consumidores de informação, somos também produtores. Mas o quanto somos realmente livres na internet para acessar conteúdos, e nos expressarmos? Quem governa a rede? Com quais interesses? Temos privacidade? Quem garante o direito de todos os cidadãos a uma conexão rápida e de baixo custo?",
+    "directors": [
+      "Pedro Ekman"
+    ],
+    "keywords": [
+      "internet",
+      "internet broadcast"
+    ],
+    "countries": [
+      "Brazil"
+    ]
   },
   {
     "id": "yt-1u0O4-gDdOY",

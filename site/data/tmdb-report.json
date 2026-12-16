@@ -1,27 +1,27 @@
 {
-  "catalog": 1977,
-  "matched": 1971,
+  "catalog": 1980,
+  "matched": 1972,
   "tmdb_posters": 1973,
   "other_posters": 4,
-  "without_poster": 0,
+  "without_poster": 3,
   "statuses": {
-    "MATCHED": 1971,
-    "UNMATCHED": 6
+    "MATCHED": 1972,
+    "UNMATCHED": 8
   },
   "requests": {
-    "network_attempts_this_process": 0,
-    "network_attempts_run": 0,
+    "network_attempts_this_process": 20,
+    "network_attempts_run": 20,
     "cache_hits": 68,
     "retryable_failures": 0,
     "rate_per_second": 20.0,
     "budget": 10000,
     "max_rate_per_second": 30,
     "http_429": 0,
-    "peak_inflight": 0
+    "peak_inflight": 3
   },
   "queue": {
-    "total": 9,
-    "completed": 9,
+    "total": 12,
+    "completed": 12,
     "bad": [],
     "deferred": [],
     "requeues": 0
