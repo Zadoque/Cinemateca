@@ -1,15 +1,24 @@
-"""Shared TMDB client: paced requests, shared disk cache and retry budget."""
-import copy, email.utils, json, os, sqlite3, threading, time
+"""Shared, paced TMDB client. One network attempt per queue turn."""
+import email.utils,json,os,sqlite3,threading,time
 from pathlib import Path
 from urllib.parse import urlencode
 from urllib.request import Request,urlopen
 from urllib.error import HTTPError,URLError
 
 class BudgetExceeded(RuntimeError): pass
+class RetryLater(RuntimeError):
+    def __init__(self,delay,reason):
+        super().__init__(reason)
+        self.delay=max(0,float(delay));self.reason=reason
+class BadResponse(RuntimeError):
+    def __init__(self,reason):
+        super().__init__(reason);self.reason=reason
+
+MAX_ATTEMPTS=5  # initial attempt + at most four retries
+
 class TMDBClient:
-    def __init__(self, rate=3, budget=3600, cache_path=None, clock=time.monotonic, sleep=time.sleep, transport=urlopen):
-        self.rate=max(.1,min(3,float(rate)))
-        self.budget=max(1,int(budget))
+    def __init__(self,rate=3,budget=3600,cache_path=None,clock=time.monotonic,sleep=time.sleep,transport=urlopen):
+        self.rate=max(.1,min(3,float(rate)));self.budget=max(1,int(budget))
         self.clock=clock;self.sleep=sleep;self.transport=transport
         self.lock=threading.RLock();self.next_request=0.;self.attempts=0;self.hits=0;self.retries=0
         self.run=os.getenv('GITHUB_RUN_ID','local')+'-'+os.getenv('GITHUB_RUN_ATTEMPT','1')
@@ -17,14 +26,15 @@ class TMDBClient:
         self.path.parent.mkdir(parents=True,exist_ok=True)
         self.db=sqlite3.connect(self.path,check_same_thread=False)
         self.db.execute('CREATE TABLE IF NOT EXISTS responses (key TEXT PRIMARY KEY, ts REAL, body TEXT)')
-        self.db.execute('CREATE TABLE IF NOT EXISTS usage (run TEXT PRIMARY KEY, n INTEGER)')
+        self.db.execute('CREATE TABLE IF NOT EXISTS usage (run TEXT PRIMARY KEY,n INTEGER)')
+        self.db.execute('CREATE TABLE IF NOT EXISTS failures (run TEXT,key TEXT,n INTEGER,ready REAL,reason TEXT,PRIMARY KEY(run,key))')
+        self.db.execute('CREATE TABLE IF NOT EXISTS cooldown (id INTEGER PRIMARY KEY,ready REAL)')
         self.db.commit()
     def reserve(self):
         n=self.db.execute('SELECT n FROM usage WHERE run=?',(self.run,)).fetchone()
         if (n[0] if n else 0)>=self.budget:raise BudgetExceeded('TMDB network budget reached')
         self.db.execute('INSERT INTO usage VALUES (?,1) ON CONFLICT(run) DO UPDATE SET n=n+1',(self.run,))
-        self.db.commit()
-        self.attempts+=1
+        self.db.commit();self.attempts+=1
     @staticmethod
     def retry_delay(header,attempt):
         if header:
@@ -32,40 +42,53 @@ class TMDBClient:
             except ValueError:
                 try:return max(0,email.utils.parsedate_to_datetime(header).timestamp()-time.time())
                 except (ValueError,TypeError,OverflowError):pass
-        return min(120,2**(attempt+1))
+        return min(60,2**attempt)
+    def failure(self,key,n,reason,delay,global_pause=False):
+        self.retries+=1
+        ready=time.time()+delay
+        self.db.execute('INSERT OR REPLACE INTO failures VALUES (?,?,?,?,?)',(self.run,key,n,ready,reason))
+        if global_pause:
+            self.db.execute('INSERT INTO cooldown VALUES (1,?) ON CONFLICT(id) DO UPDATE SET ready=max(ready,excluded.ready)',(ready,))
+            print(f'TMDB 429: global cooldown {delay:.1f}s; request deferred',flush=True)
+        self.db.commit()
+        if n>=MAX_ATTEMPTS:raise BadResponse(reason)
+        raise RetryLater(delay,reason)
     def get(self,path,token,**params):
         if not token:raise RuntimeError('TMDB_READ_TOKEN not configured')
         key=path+'?'+urlencode(sorted(params.items()))
-        # Serializing the network call also coalesces identical concurrent requests.
         with self.lock:
             row=self.db.execute('SELECT ts,body FROM responses WHERE key=?',(key,)).fetchone()
             if row and time.time()-row[0]<7*86400 and path!='configuration':
                 self.hits+=1;return json.loads(row[1])
+            failed=self.db.execute('SELECT n,ready,reason FROM failures WHERE run=? AND key=?',(self.run,key)).fetchone()
+            if failed and failed[0]>=MAX_ATTEMPTS:raise BadResponse(failed[2])
+            pause=self.db.execute('SELECT ready FROM cooldown WHERE id=1').fetchone()
+            delay=max(0,(failed[1]-time.time()) if failed else 0,(pause[0]-time.time()) if pause else 0)
+            if delay>0:raise RetryLater(delay,'COOLDOWN')
+            self.reserve()
+            self.sleep(max(0,self.next_request-self.clock()))
+            self.next_request=self.clock()+1/self.rate
             req=Request('https://api.themoviedb.org/3/'+key,headers={'Authorization':'Bearer '+token,'Accept':'application/json'})
-            for attempt in range(5):
-                self.reserve()
-                self.sleep(max(0,self.next_request-self.clock()))
-                self.next_request=self.clock()+1/self.rate
-                try:
-                    with self.transport(req,timeout=25) as response: data=json.load(response)
-                    self.db.execute('INSERT OR REPLACE INTO responses VALUES (?,?,?)',(key,time.time(),json.dumps(data,ensure_ascii=False)))
-                    self.db.commit();return data
-                except HTTPError as e:
-                    if e.code not in (429,500,502,503,504):raise
-                    self.retries+=1
-                    delay=self.retry_delay(e.headers.get('Retry-After'),attempt)
-                    if e.code==429:delay=max(5,delay)
-                    if delay>180:raise BudgetExceeded('TMDB requested extended cooldown; stop this batch') from None
-                    self.next_request=max(self.next_request,self.clock()+delay)
-                    if attempt==4:raise BudgetExceeded('TMDB retry limit reached; stop this batch') from None
-                except (URLError,TimeoutError):
-                    if attempt==4:raise
-                    self.retries+=1;self.next_request=max(self.next_request,self.clock()+2**attempt)
+            n=(failed[0] if failed else 0)+1
+            try:
+                with self.transport(req,timeout=10) as response:data=json.load(response)
+                if not isinstance(data,dict):raise ValueError('Unexpected response')
+            except HTTPError as e:
+                if e.code in (401,403):raise RuntimeError(f'TMDB authentication HTTP {e.code}') from None
+                if e.code not in (408,429,500,502,503,504):
+                    self.db.execute('INSERT OR REPLACE INTO failures VALUES (?,?,?,?,?)',(self.run,key,MAX_ATTEMPTS,0,f'HTTP_{e.code}'))
+                    self.db.commit();raise BadResponse(f'HTTP_{e.code}') from None
+                delay=self.retry_delay(e.headers.get('Retry-After'),n)
+                self.failure(key,n,f'HTTP_{e.code}',max(5,delay) if e.code==429 else delay,e.code==429)
+            except (URLError,TimeoutError,ValueError,OSError):
+                self.failure(key,n,'NETWORK_OR_INVALID_RESPONSE',min(60,2**n))
+            self.db.execute('INSERT OR REPLACE INTO responses VALUES (?,?,?)',(key,time.time(),json.dumps(data,ensure_ascii=False)))
+            self.db.execute('DELETE FROM failures WHERE run=? AND key=?',(self.run,key))
+            self.db.commit();return data
     def stats(self):
         with self.lock:
             row=self.db.execute('SELECT n FROM usage WHERE run=?',(self.run,)).fetchone()
-            return {'network_attempts_this_process':self.attempts,'network_attempts_run':row[0] if row else 0,'cache_hits':self.hits,'retries':self.retries,'rate_per_second':self.rate,'budget':self.budget}
-
+            return {'network_attempts_this_process':self.attempts,'network_attempts_run':row[0] if row else 0,'cache_hits':self.hits,'retryable_failures':self.retries,'rate_per_second':self.rate,'budget':self.budget}
 _instance=None
 _guard=threading.Lock()
 def client():

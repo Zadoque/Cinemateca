@@ -3,7 +3,8 @@ import concurrent.futures,json,re
 from collections import Counter
 from pathlib import Path
 from enrich import api,normalize
-from tmdb_client import BudgetExceeded,client
+from tmdb_client import BudgetExceeded,RetryLater,BadResponse,client
+from retry_queue import run_queue
 from catalog_policy import eligible_movie
 DATA=Path(__file__).resolve().parents[1]/'site/data'
 
@@ -55,19 +56,18 @@ def enrich_movie(m,fetch=api):
     return out
 
 def main():
-    try:api('configuration')
-    except BudgetExceeded:pass
+    # The first actual metadata request validates the token; no extra preflight.
     movies=json.loads((DATA/'catalog.json').read_text())
     if not movies or not all(eligible_movie(m) for m in movies):raise RuntimeError('Catalog policy violation')
-    result=[]
-    for i,m in enumerate(movies):
-        if m.get('tmdb_metadata_status')=='MATCHED' and m.get('poster_source')=='TMDB':
-            result.append(m);continue
-        try:result.append(enrich_movie(m))
-        except BudgetExceeded:
-            result.extend(movies[i:]);break
+    tasks=[m for m in movies if not (m.get('tmdb_metadata_status')=='MATCHED' and m.get('poster_source')=='TMDB')]
+    done,q=run_queue(tasks,enrich_movie,key=lambda m:m['id'],label='TMDB metadata',stats=client().stats)
+    updated={m['id']:out for m,out in done}
+    for failure in q['bad']:
+        updated[failure['id']]={**next(m for m in tasks if m['id']==failure['id']),'tmdb_metadata_status':'BAD_RESPONSE'}
+    result=[updated.get(m['id'],m) for m in movies]
     report={'catalog':len(result),'matched':sum(m.get('tmdb_metadata_status')=='MATCHED' for m in result),'tmdb_posters':sum((m.get('poster') or '').startswith('https://image.tmdb.org/') for m in result),'other_posters':sum(bool(m.get('poster')) and not m['poster'].startswith('https://image.tmdb.org/') for m in result),'without_poster':sum(not m.get('poster') for m in result),'statuses':dict(Counter(m.get('tmdb_metadata_status') for m in result))}
     report['requests']=client().stats()
+    report['queue']=q
     print(json.dumps(report,ensure_ascii=False,indent=2),flush=True)
     # Keep valid source records even when metadata enrichment is deferred by budget.
     for name,content in [('catalog.json',result),('playable.json',result),('tmdb-report.json',report)]:
