@@ -9,7 +9,7 @@ URL='https://example.org/documented'
 def source(cls='A'):
     return {'id':'SRC-001','name':'Source','gemini_class':cls,'assets':[{'kind':'file','id':FID}]}
 def meta(seconds=2400,checksum=CHECKSUM):
-    return {'id':FID,'mimeType':'video/mp4','md5Checksum':checksum,'videoMediaMetadata':{'durationMillis':str(seconds*1000)}}
+    return {'id':FID,'mimeType':'video/mp4','md5Checksum':checksum,'videoMediaMetadata':{'durationMillis':str(round(seconds*1000))}}
 def review(**kw):
     return dict({'source_id':'SRC-001','drive_id':FID,'status':'APPROVED','title':'Film','year':2023,
                  'expected_seconds':2400,'credit':'Creator','license':'CC BY 4.0','reviewed_on':'2026-12-16',
