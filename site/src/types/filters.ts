@@ -4,14 +4,19 @@ export interface MovieFilters {
   decade: string
   rating: string
   runtime: string
-  availability: string
+  actor: string
   language: string
-  origin: string
   sort: string
 }
 export interface FilterOption { value: string; label: string }
 export interface CatalogOptions {
   genres: FilterOption[]
   decades: FilterOption[]
-  origins: FilterOption[]
+  actors: FilterOption[]
+}
+
+// Internal compatibility for existing catalog search consumers; not exposed as UI filters.
+export interface SearchFilters extends Partial<MovieFilters> {
+  availability?: string
+  origin?: string
 }

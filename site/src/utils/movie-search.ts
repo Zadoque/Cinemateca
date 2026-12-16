@@ -1,10 +1,10 @@
 import type { Movie } from '../types/movie.ts'
-import type { CatalogOptions, MovieFilters } from '../types/filters.ts'
+import type { CatalogOptions, MovieFilters, SearchFilters } from '../types/filters.ts'
 import { canPlay } from './source-policy.ts'
 import { norm } from './normalize.ts'
 
 export const DEFAULT_FILTERS: MovieFilters = {
-  query: '', genre: '', decade: '', rating: '', runtime: '', availability: '', language: '', origin: '', sort: 'title',
+  query: '', genre: '', decade: '', rating: '', runtime: '', actor: '', language: '', sort: 'year',
 }
 const searchCache = new WeakMap<Movie, string>()
 function searchable(movie: Movie) {
@@ -16,8 +16,10 @@ function searchable(movie: Movie) {
   searchCache.set(movie, value)
   return value
 }
-export function filterMovies(movies: Movie[], filters: Partial<MovieFilters> = {}) {
+export function filterMovies(movies: Movie[], filters: SearchFilters = {}) {
   const tokens = norm(filters.query).trim().split(/\s+/).filter(Boolean)
+  const actor = actorKey(filters.actor)
+  const sort = filters.sort ?? DEFAULT_FILTERS.sort
   return movies.filter(movie => {
     const audio = movie.languages?.audio_languages ?? []
     const subs = movie.languages?.subtitle_languages ?? []
@@ -36,20 +38,38 @@ export function filterMovies(movies: Movie[], filters: Partial<MovieFilters> = {
       : filters.availability === 'free' ? !!(providers.free?.length || providers.ads?.length)
         : Object.values(providers).some(value => value?.length))
     return matchLanguage && matchOrigin && matchAvailability
+      && (!actor || (movie.cast ?? []).some(name => actorKey(name) === actor))
       && tokens.every(token => searchable(movie).includes(token))
       && (!filters.genre || movie.genres?.includes(filters.genre))
       && (!filters.decade || (movie.year && Math.floor(movie.year / 10) * 10 === Number(filters.decade)))
       && (!filters.rating || (movie.rating != null && movie.rating >= Number(filters.rating)))
       && (!filters.runtime || (movie.runtime && movie.runtime <= Number(filters.runtime)))
-  }).sort((a,b) => (filters.sort === 'rating' ? (b.rating ?? -1) - (a.rating ?? -1)
-    : filters.sort === 'year' ? (b.year ?? 0) - (a.year ?? 0) : 0) || a.title.localeCompare(b.title, 'pt-BR'))
+  }).sort((a,b) => (sort === 'rating' ? (b.rating ?? -1) - (a.rating ?? -1)
+    : sort === 'year' ? (b.year ?? 0) - (a.year ?? 0) : 0) || a.title.localeCompare(b.title, 'pt-BR'))
+}
+const actorKey = (name: unknown) => norm(name).trim().replace(/\s+/g,' ')
+export function actorOptions(movies: Movie[]) {
+  const names = new Map<string, string>()
+  for (const movie of movies) {
+    for (const name of movie.cast ?? []) {
+      const label = name.trim().replace(/\s+/g,' ')
+      const key = actorKey(label)
+      if (key && !names.has(key)) names.set(key,label)
+    }
+  }
+  return [...names].map(([value,label]) => ({value,label}))
+    .sort((a,b) => a.label.localeCompare(b.label,'pt-BR',{sensitivity:'base'}) || a.label.localeCompare(b.label,'pt-BR'))
+}
+export function searchActors(options: CatalogOptions['actors'], query: string) {
+  const tokens = actorKey(query).split(' ').filter(Boolean)
+  return options.filter(option => tokens.every(token => option.value.includes(token)))
 }
 export function catalogOptions(movies: Movie[]): CatalogOptions {
   const choices = (values: string[]) => [...new Set(values.filter(Boolean))]
     .sort((a,b) => a.localeCompare(b, 'pt-BR')).map(value => ({ value, label: value }))
   return {
     genres: choices(movies.flatMap(movie => movie.genres ?? [])),
-    origins: choices(movies.map(movie => movie.source?.collection ?? '')),
+    actors: actorOptions(movies),
     decades: [...new Set(movies.flatMap(movie => movie.year ? [Math.floor(movie.year / 10) * 10] : []))]
       .sort((a,b) => b-a).map(value => ({ value: String(value), label: value + '–' + (value+9) })),
   }

@@ -46,7 +46,7 @@ export default function CatalogPage() {
         <p role="status" aria-live="polite" className="text-sm text-stone-300">{loading ? 'Carregando catálogo…' : error ? 'Catálogo indisponível' : formatCount(results.length)+' títulos encontrados · '+formatCount(movies.length)+' no catálogo'}</p>
         <CatalogState loading={loading} error={error} favoritesOnly={favoritesOnly} empty={!results.length} onRetry={retry} onClear={clear} />
         {!loading && !error && results.length>0 && <MovieGrid movies={displayed} favorites={favorites} onOpen={openMovie} onToggle={toggleFavorite} />}
-        {!loading && !error && visible<results.length && <div className="text-center"><button type="button" onClick={() => setVisible(value => value+PAGE_SIZE)} className="min-h-12 w-full rounded-xl border border-[#edbd75]/50 px-6 font-semibold text-[#edbd75] sm:w-auto focus-visible:outline-2 focus-visible:outline-[#edbd75]">Mostrar mais filmes</button></div>}
+        {!loading && !error && visible<results.length && <div className="text-center"><button type="button" onClick={() => setVisible(value => value+PAGE_SIZE)} className="min-h-12 w-full rounded-xl border border-[#edbd75]/50 px-6 font-semibold text-[#edbd75] sm:w-auto focus-visible:outline-2 focus-visible:outline-[#edbd75] motion-safe:transition-[scale,background-color,border-color,color,box-shadow] motion-safe:duration-150 motion-safe:ease-out motion-safe:pointer-fine:hover:not-active:not-disabled:scale-[1.025] motion-safe:active:not-disabled:scale-[0.97]">Mostrar mais filmes</button></div>}
       </main>
       <Footer />
       {selected && <MovieDialog key={selected.id} movie={selected} favorite={favorites.has(selected.id)} onToggle={toggleFavorite} onClose={() => setSelected(null)} />}

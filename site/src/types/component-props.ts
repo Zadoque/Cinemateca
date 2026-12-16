@@ -48,3 +48,9 @@ export interface CatalogStateProps {
   onRetry: () => void
   onClear: () => void
 }
+
+export interface ActorFilterProps {
+  value: string
+  options: FilterOption[]
+  onChange: (value: string) => void
+}
