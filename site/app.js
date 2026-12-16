@@ -15,10 +15,11 @@ function languageSummary(m){
 }
 function details(m){
  const box=$('detail-content');box.replaceChildren(el('h2',m.title),el('p',[m.year,m.runtime?m.runtime+' min':null,m.rating!=null?'TMDB '+m.rating.toFixed(1):null].filter(Boolean).join(' · ')));
- for(const [label,value] of [['Sinopse',m.overview],['Direção',m.directors?.join(', ')],['Roteiro',m.writers?.join(', ')],['Elenco',m.cast?.join(', ')],['Gêneros',m.genres?.join(', ')],['Temas',m.keywords?.join(', ')],['País',m.countries?.join(', ')]]){if(value){box.append(el('h3',label),el('p',value));}}
- box.append(el('h3','Idioma da reprodução'),el('p',languageSummary(m)),el('p','Informação do vídeo ou declaração do distribuidor; não equivale a teste das faixas.','meta'));
+ if(m.overview)box.append(el('h3','Sinopse'),el('p',m.overview));
  if(canPlay(m)){box.append(el("h3","Assistir na Cinemateca"));renderPlayer(box,m);}
- 
+ for(const [label,value] of [['Direção',m.directors?.join(', ')],['Roteiro',m.writers?.join(', ')],['Elenco',m.cast?.join(', ')],['Gêneros',m.genres?.join(', ')],['Temas',m.keywords?.join(', ')],['País',m.countries?.join(', ')]]){if(value){box.append(el('h3',label),el('p',value));}}
+ box.append(el('h3','Idioma da reprodução'),el('p',languageSummary(m)),el('p','Informação do vídeo ou declaração do distribuidor; não equivale a teste das faixas.','meta'));
+
  const providers=m.providers||{};
  for(const [key,label] of Object.entries({free:'Gratuito',ads:'Com anúncios',flatrate:'Assinatura',rent:'Aluguel',buy:'Compra'})){if(providers[key]?.length)box.append(el('p',label+': '+providers[key].join(', ')));}
  if(m.where_to_watch){try{const u=new URL(m.where_to_watch);if(u.protocol==='https:'&&(u.hostname==='www.themoviedb.org'||u.hostname==='themoviedb.org')){const a=el('a','Consultar onde assistir');a.href=u.href;a.target='_blank';a.rel='noopener noreferrer';box.append(a);}}catch{}}
