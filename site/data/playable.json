@@ -57,7 +57,7 @@
     "countries": [
       "Sweden"
     ],
-    "rating": 7,
+    "rating": 7.0,
     "vote_count": 88,
     "poster_fallback": "https://i.ytimg.com/vi/S1FwT-9eSS4/hqdefault.jpg",
     "poster_source": "TMDB"
@@ -327,7 +327,7 @@
     "countries": [
       "Germany"
     ],
-    "rating": 9,
+    "rating": 9.0,
     "vote_count": 4,
     "poster": "https://image.tmdb.org/t/p/w342/hmIuXOG1VjzWNYkelXVWHnwixWy.jpg",
     "poster_source": "TMDB"
@@ -1442,7 +1442,7 @@
     "countries": [
       "Brazil"
     ],
-    "rating": 6,
+    "rating": 6.0,
     "vote_count": 5,
     "poster_fallback": "https://i.ytimg.com/vi/kZ53x1pQIjQ/hqdefault.jpg",
     "poster_source": "TMDB"
@@ -1608,7 +1608,7 @@
       "Germany",
       "Netherlands"
     ],
-    "rating": 9,
+    "rating": 9.0,
     "vote_count": 2,
     "poster": "https://image.tmdb.org/t/p/w342/a4Clc5GONdldhLfNSHzegt0qp2H.jpg",
     "poster_source": "TMDB"
