@@ -19,6 +19,7 @@ on:
       - 'pipeline/tmdb_metadata.py'
       - 'pipeline/official-candidates.json'
       - 'pipeline/official-channels.json'
+      - 'pipeline/blocked-videos.json'
       - '.github/workflows/enrich.yml'
 permissions:
   contents: write

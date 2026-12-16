@@ -1,7 +1,7 @@
 import sys,unittest
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'pipeline'))
-from official_catalog import duration, available_video, video_id, clean_video_title, candidate_record
+from official_catalog import duration, available_video, video_id, clean_video_title, candidate_record, blocked_br
 class OfficialCatalogTest(unittest.TestCase):
     def test_video_id(self):
         self.assertEqual(video_id('https://www.youtube.com/watch?v=Q3hBLv-HLEc'),'Q3hBLv-HLEc')
@@ -25,3 +25,14 @@ class OfficialCatalogTest(unittest.TestCase):
         self.assertIsNotNone(candidate_record(c,2400))
         self.assertIsNone(candidate_record(c,2399))
         self.assertIsNone(candidate_record({**c,'year':1964},2400))
+
+    def test_reported_regional_block(self):
+        self.assertTrue(blocked_br('ZihaeT4co74'))
+        c={'video_id':'ZihaeT4co74','title':'Test','year':2013,'runtime':84,'channel':'Filmelier TV BR','evidence':'https://www.filmelier.com/'}
+        self.assertIsNone(candidate_record(c,5040,'YOUTUBE_API_EMBEDDABLE_BR'))
+        v={'id':'ZihaeT4co74','snippet':{'channelId':'x'},'status':{'privacyStatus':'public','embeddable':True},'contentDetails':{'duration':'PT84M'}}
+        self.assertFalse(available_video(v,'x'))
+    def test_candidate_regional_status(self):
+        c={'video_id':'Q3hBLv-HLEc','title':'Test','year':1979,'runtime':162,'channel':'Mosfilm','evidence':'https://www.mosfilm.ru/'}
+        self.assertEqual(candidate_record(c)['source']['region_status'],'UNVERIFIED_BR')
+        self.assertEqual(candidate_record(c,9720,'YOUTUBE_API_EMBEDDABLE_BR')['source']['region_status'],'API_AVAILABLE_BR')

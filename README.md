@@ -25,3 +25,7 @@ Vercel (integração Git com main).
 ## Metadados e deploy
 
 O enriquecimento `pipeline/tmdb_metadata.py` utiliza `TMDB_READ_TOKEN` para todos os filmes publicados, preservando IDs, fontes e duração do vídeo. A ação Expand film catalog executa essa etapa antes de gravar os manifestos. A miniatura original é fallback. Para garantir publicação automática de commits do bot, configure um Deploy Hook de main na Vercel como secret `VERCEL_DEPLOY_HOOK` no GitHub; o workflow o chama após a atualização. Sem hook, pode ser necessário um deploy manual.
+
+### Disponibilidade no Brasil
+
+O oEmbed não garante acesso regional. Novos títulos do YouTube só entram no catálogo após validação pelo YouTube Data API (`status.embeddable`, duração, canal e `contentDetails.regionRestriction` para BR). Títulos já existentes sem essa validação são explicitamente sinalizados como `UNVERIFIED_BR`, não como reprodução confirmada. Vídeos com bloqueio confirmado pelo usuário são excluídos e registrados em `pipeline/blocked-videos.json` para impedir a reimportação. A API também não substitui o teste de reprodução efetiva.

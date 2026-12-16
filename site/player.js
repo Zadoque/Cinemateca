@@ -37,6 +37,7 @@ export function renderPlayer(box,m){
  const evidence=document.createElement('a');try{const u=new URL(s.rights_evidence);if(u.protocol==='https:'){evidence.href=u.href;evidence.target='_blank';evidence.rel='noopener noreferrer';evidence.textContent='Fonte oficial e direitos';}}catch{}
  area.append(frame,credit,evidence);
  if(s.type==='youtube'){
+  if(s.region_status!=='API_AVAILABLE_BR'){const warning=document.createElement('p');warning.textContent='Disponibilidade no Brasil ainda não confirmada. O YouTube pode restringir este vídeo por região.';area.append(warning);}
   const original=document.createElement('a');original.href='https://www.youtube.com/watch?v='+s.video_id;original.target='_blank';original.rel='noopener noreferrer';original.textContent='Abrir na fonte oficial (se o player estiver indisponível)';
   const note=document.createElement('p');note.append(original);area.append(note);
  }

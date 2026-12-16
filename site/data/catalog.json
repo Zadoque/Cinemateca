@@ -26,7 +26,8 @@
       "rights_evidence": "https://www.filmelier.com/br/filmes/16687/438-dias",
       "status": "AUTHORIZED_EMBED",
       "availability_validation": "OFFICIAL_OEMBED",
-      "official_channel": "Filmelier TV BR"
+      "official_channel": "Filmelier TV BR",
+      "region_status": "UNVERIFIED_BR"
     },
     "tmdb_id": 582943,
     "tmdb_metadata_status": "MATCHED",
@@ -56,7 +57,7 @@
     "countries": [
       "Sweden"
     ],
-    "rating": 7.0,
+    "rating": 7,
     "vote_count": 88,
     "poster_fallback": "https://i.ytimg.com/vi/S1FwT-9eSS4/hqdefault.jpg",
     "poster_source": "TMDB"
@@ -88,7 +89,8 @@
       "rights_evidence": "https://www.filmelier.com/br/streamings/filmelier-tv-youtube",
       "status": "AUTHORIZED_EMBED",
       "availability_validation": "OFFICIAL_OEMBED",
-      "official_channel": "Filmelier TV BR"
+      "official_channel": "Filmelier TV BR",
+      "region_status": "UNVERIFIED_BR"
     },
     "tmdb_id": 244761,
     "tmdb_metadata_status": "MATCHED",
@@ -168,7 +170,8 @@
       "rights_evidence": "https://www.filmelier.com/br/filmes/28688/a-ultima-vinganca",
       "status": "AUTHORIZED_EMBED",
       "availability_validation": "OFFICIAL_OEMBED",
-      "official_channel": "Filmelier TV BR"
+      "official_channel": "Filmelier TV BR",
+      "region_status": "UNVERIFIED_BR"
     },
     "tmdb_id": 1190836,
     "tmdb_metadata_status": "MATCHED",
@@ -232,7 +235,8 @@
       "rights_evidence": "https://www.filmelier.com/br/filmes/18334/adeus-idiotas",
       "status": "AUTHORIZED_EMBED",
       "availability_validation": "OFFICIAL_OEMBED",
-      "official_channel": "Filmelier TV BR"
+      "official_channel": "Filmelier TV BR",
+      "region_status": "UNVERIFIED_BR"
     },
     "tmdb_id": 651881,
     "tmdb_metadata_status": "MATCHED",
@@ -323,7 +327,7 @@
     "countries": [
       "Germany"
     ],
-    "rating": 9.0,
+    "rating": 9,
     "vote_count": 4,
     "poster": "https://image.tmdb.org/t/p/w342/hmIuXOG1VjzWNYkelXVWHnwixWy.jpg",
     "poster_source": "TMDB"
@@ -353,7 +357,8 @@
       "rights_evidence": "https://www.filmelier.com/br/filmes/13441/apostando-alto",
       "status": "AUTHORIZED_EMBED",
       "availability_validation": "OFFICIAL_OEMBED",
-      "official_channel": "Filmelier TV BR"
+      "official_channel": "Filmelier TV BR",
+      "region_status": "UNVERIFIED_BR"
     },
     "tmdb_id": 485098,
     "tmdb_metadata_status": "MATCHED",
@@ -413,7 +418,8 @@
       "rights_evidence": "https://www.filmelier.com/br/streamings/filmelier-tv-youtube",
       "status": "AUTHORIZED_EMBED",
       "availability_validation": "OFFICIAL_OEMBED",
-      "official_channel": "Filmelier TV BR"
+      "official_channel": "Filmelier TV BR",
+      "region_status": "UNVERIFIED_BR"
     },
     "tmdb_id": 258480,
     "tmdb_metadata_status": "MATCHED",
@@ -504,7 +510,8 @@
       "rights_evidence": "https://www.filmelier.com/br/streamings/filmelier-tv-youtube",
       "status": "AUTHORIZED_EMBED",
       "availability_validation": "OFFICIAL_OEMBED",
-      "official_channel": "Filmelier TV BR"
+      "official_channel": "Filmelier TV BR",
+      "region_status": "UNVERIFIED_BR"
     },
     "tmdb_id": 369778,
     "tmdb_metadata_status": "MATCHED",
@@ -573,7 +580,8 @@
       "rights_evidence": "https://www.filmelier.com/br/filmes/23212/de-volta-aos-dinossauros",
       "status": "AUTHORIZED_EMBED",
       "availability_validation": "OFFICIAL_OEMBED",
-      "official_channel": "Filmelier TV BR"
+      "official_channel": "Filmelier TV BR",
+      "region_status": "UNVERIFIED_BR"
     },
     "tmdb_id": 948163,
     "tmdb_metadata_status": "MATCHED",
@@ -689,7 +697,8 @@
       "rights_evidence": "https://www.filmelier.com/br/filmes/16881/efeito-flashback",
       "status": "AUTHORIZED_EMBED",
       "availability_validation": "OFFICIAL_OEMBED",
-      "official_channel": "Filmelier TV BR"
+      "official_channel": "Filmelier TV BR",
+      "region_status": "UNVERIFIED_BR"
     },
     "tmdb_metadata_status": "UNMATCHED"
   },
@@ -722,7 +731,8 @@
       "rights_evidence": "https://www.filmelier.com/br/filmes/18791/epa-cade-o-noe-2",
       "status": "AUTHORIZED_EMBED",
       "availability_validation": "OFFICIAL_OEMBED",
-      "official_channel": "Filmelier TV BR"
+      "official_channel": "Filmelier TV BR",
+      "region_status": "UNVERIFIED_BR"
     },
     "tmdb_id": 587562,
     "tmdb_metadata_status": "MATCHED",
@@ -791,7 +801,8 @@
       "rights_evidence": "https://www.filmelier.com/br/filmes/17351/esqueceram-de-nos",
       "status": "AUTHORIZED_EMBED",
       "availability_validation": "OFFICIAL_OEMBED",
-      "official_channel": "Filmelier TV BR"
+      "official_channel": "Filmelier TV BR",
+      "region_status": "UNVERIFIED_BR"
     },
     "tmdb_id": 761548,
     "tmdb_metadata_status": "MATCHED",
@@ -857,7 +868,8 @@
       "rights_evidence": "https://www.filmelier.com/br/filmes/18957/fetiches",
       "status": "AUTHORIZED_EMBED",
       "availability_validation": "OFFICIAL_OEMBED",
-      "official_channel": "Filmelier TV BR"
+      "official_channel": "Filmelier TV BR",
+      "region_status": "UNVERIFIED_BR"
     },
     "tmdb_id": 768127,
     "tmdb_metadata_status": "MATCHED",
@@ -919,7 +931,8 @@
       "rights_evidence": "https://www.filmelier.com/br/filmes/16482/ficaremos-bem",
       "status": "AUTHORIZED_EMBED",
       "availability_validation": "OFFICIAL_OEMBED",
-      "official_channel": "Filmelier TV BR"
+      "official_channel": "Filmelier TV BR",
+      "region_status": "UNVERIFIED_BR"
     },
     "tmdb_id": 616561,
     "tmdb_metadata_status": "MATCHED",
@@ -989,7 +1002,8 @@
       "rights_evidence": "https://www.filmelier.com/br/filmes/19373/graca-e-coragem",
       "status": "AUTHORIZED_EMBED",
       "availability_validation": "OFFICIAL_OEMBED",
-      "official_channel": "Filmelier TV BR"
+      "official_channel": "Filmelier TV BR",
+      "region_status": "UNVERIFIED_BR"
     },
     "tmdb_id": 347616,
     "tmdb_metadata_status": "MATCHED",
@@ -1053,7 +1067,8 @@
       "rights_evidence": "https://www.filmelier.com/br/filmes/17167/instinto-materno",
       "status": "AUTHORIZED_EMBED",
       "availability_validation": "OFFICIAL_OEMBED",
-      "official_channel": "Filmelier TV BR"
+      "official_channel": "Filmelier TV BR",
+      "region_status": "UNVERIFIED_BR"
     },
     "tmdb_id": 768447,
     "tmdb_metadata_status": "MATCHED",
@@ -1119,7 +1134,8 @@
       "rights_evidence": "https://www.museumazzaropi.org.br/filmes/",
       "status": "AUTHORIZED_EMBED",
       "availability_validation": "OFFICIAL_OEMBED",
-      "official_channel": "Museu Mazzaropi"
+      "official_channel": "Museu Mazzaropi",
+      "region_status": "UNVERIFIED_BR"
     },
     "tmdb_id": 147619,
     "tmdb_metadata_status": "MATCHED",
@@ -1160,35 +1176,6 @@
     "poster_source": "TMDB"
   },
   {
-    "id": "yt-ZihaeT4co74",
-    "title": "Minha Mãe É uma Peça",
-    "original_title": "Minha Mãe É uma Peça",
-    "year": 2013,
-    "runtime": 84,
-    "genres": [
-      "Comédia"
-    ],
-    "directors": [
-      "André Pellenz"
-    ],
-    "metadata_status": "matched",
-    "playback_status": "NOT_TESTED",
-    "poster": "https://i.ytimg.com/vi/ZihaeT4co74/hqdefault.jpg",
-    "source": {
-      "type": "youtube",
-      "video_id": "ZihaeT4co74",
-      "authorized": true,
-      "license": "Publicação oficial; direitos reservados",
-      "credit": "Filmelier TV BR",
-      "collection": "Filmelier TV BR",
-      "rights_evidence": "https://www.filmelier.com/br/streamings/filmelier-tv-youtube",
-      "status": "AUTHORIZED_EMBED",
-      "availability_validation": "OFFICIAL_OEMBED",
-      "official_channel": "Filmelier TV BR"
-    },
-    "tmdb_metadata_status": "UNMATCHED"
-  },
-  {
     "id": "yt-NTWA_7-ld_U",
     "title": "Moscou Não Acredita em Lágrimas",
     "original_title": "Moscow Does Not Believe in Tears",
@@ -1215,7 +1202,8 @@
       "rights_evidence": "https://www.mosfilm.ru/about/news/onlayn-resursy-mosfilma-rost-auditorii-v-rossii-i-za-rubezhom/",
       "status": "AUTHORIZED_EMBED",
       "availability_validation": "OFFICIAL_OEMBED",
-      "official_channel": "Mosfilm"
+      "official_channel": "Mosfilm",
+      "region_status": "UNVERIFIED_BR"
     },
     "tmdb_id": 21028,
     "tmdb_metadata_status": "MATCHED",
@@ -1279,7 +1267,8 @@
       "rights_evidence": "https://www.museumazzaropi.org.br/filmes/",
       "status": "AUTHORIZED_EMBED",
       "availability_validation": "OFFICIAL_OEMBED",
-      "official_channel": "Museu Mazzaropi"
+      "official_channel": "Museu Mazzaropi",
+      "region_status": "UNVERIFIED_BR"
     },
     "tmdb_id": 168115,
     "tmdb_metadata_status": "MATCHED",
@@ -1339,7 +1328,8 @@
       "rights_evidence": "https://www.filmelier.com/br/filmes/22945/marguerites-theorem",
       "status": "AUTHORIZED_EMBED",
       "availability_validation": "OFFICIAL_OEMBED",
-      "official_channel": "Filmelier TV BR"
+      "official_channel": "Filmelier TV BR",
+      "region_status": "UNVERIFIED_BR"
     },
     "tmdb_id": 960033,
     "tmdb_metadata_status": "MATCHED",
@@ -1418,7 +1408,8 @@
       "rights_evidence": "https://www.museumazzaropi.org.br/filmes/o-jeca-macumbeiro/",
       "status": "AUTHORIZED_EMBED",
       "availability_validation": "OFFICIAL_OEMBED",
-      "official_channel": "Museu Mazzaropi"
+      "official_channel": "Museu Mazzaropi",
+      "region_status": "UNVERIFIED_BR"
     },
     "tmdb_id": 192918,
     "tmdb_metadata_status": "MATCHED",
@@ -1451,7 +1442,7 @@
     "countries": [
       "Brazil"
     ],
-    "rating": 6.0,
+    "rating": 6,
     "vote_count": 5,
     "poster_fallback": "https://i.ytimg.com/vi/kZ53x1pQIjQ/hqdefault.jpg",
     "poster_source": "TMDB"
@@ -1482,7 +1473,8 @@
       "rights_evidence": "https://www.youtube.com/@europafilmes",
       "status": "AUTHORIZED_EMBED",
       "availability_validation": "OFFICIAL_OEMBED",
-      "official_channel": "Europa Filmes"
+      "official_channel": "Europa Filmes",
+      "region_status": "UNVERIFIED_BR"
     },
     "tmdb_metadata_status": "UNMATCHED"
   },
@@ -1513,7 +1505,8 @@
       "rights_evidence": "https://www.youtube.com/@europafilmes",
       "status": "AUTHORIZED_EMBED",
       "availability_validation": "OFFICIAL_OEMBED",
-      "official_channel": "Europa Filmes"
+      "official_channel": "Europa Filmes",
+      "region_status": "UNVERIFIED_BR"
     },
     "tmdb_id": 21253,
     "tmdb_metadata_status": "MATCHED",
@@ -1615,7 +1608,7 @@
       "Germany",
       "Netherlands"
     ],
-    "rating": 9.0,
+    "rating": 9,
     "vote_count": 2,
     "poster": "https://image.tmdb.org/t/p/w342/a4Clc5GONdldhLfNSHzegt0qp2H.jpg",
     "poster_source": "TMDB"
@@ -1707,7 +1700,8 @@
       "rights_evidence": "https://www.filmelier.com/br/filmes/20687/segredos-de-guerra",
       "status": "AUTHORIZED_EMBED",
       "availability_validation": "OFFICIAL_OEMBED",
-      "official_channel": "Filmelier TV BR"
+      "official_channel": "Filmelier TV BR",
+      "region_status": "UNVERIFIED_BR"
     },
     "tmdb_id": 797838,
     "tmdb_metadata_status": "MATCHED",
@@ -1781,7 +1775,8 @@
       "rights_evidence": "https://www.mosfilm.ru/cinema/films/stalker/",
       "status": "AUTHORIZED_EMBED",
       "availability_validation": "OFFICIAL_OEMBED",
-      "official_channel": "Mosfilm"
+      "official_channel": "Mosfilm",
+      "region_status": "UNVERIFIED_BR"
     },
     "tmdb_id": 1398,
     "tmdb_metadata_status": "MATCHED",
@@ -1876,7 +1871,8 @@
       "rights_evidence": "https://www.filmelier.com/br/filmes/18190/uma-voz-contra-o-poder",
       "status": "AUTHORIZED_EMBED",
       "availability_validation": "OFFICIAL_OEMBED",
-      "official_channel": "Filmelier TV BR"
+      "official_channel": "Filmelier TV BR",
+      "region_status": "UNVERIFIED_BR"
     },
     "tmdb_id": 548755,
     "tmdb_metadata_status": "MATCHED",
@@ -1944,7 +1940,8 @@
       "rights_evidence": "https://www.filmelier.com/br/filmes/26475/viajantes-destemidos",
       "status": "AUTHORIZED_EMBED",
       "availability_validation": "OFFICIAL_PUBLICATION_LINK",
-      "official_channel": "Filmelier TV BR"
+      "official_channel": "Filmelier TV BR",
+      "region_status": "UNVERIFIED_BR"
     },
     "tmdb_id": 986843,
     "tmdb_metadata_status": "MATCHED",

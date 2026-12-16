@@ -11,6 +11,8 @@ DATA=ROOT/'site/data'
 CHANNELS=json.loads((ROOT/'pipeline/official-channels.json').read_text())
 CANDIDATES=json.loads((ROOT/'pipeline/official-candidates.json').read_text())
 BY_NAME={c['name']:c for c in CHANNELS}
+BLOCKED_BR={r['video_id'] for r in json.loads((ROOT/'pipeline/blocked-videos.json').read_text()) if r.get('country')=='BR'}
+def blocked_br(video):return video in BLOCKED_BR
 UA='CinematecaOfficialCatalog/1.0 (https://github.com/Zadoque/Cinemateca)'
 FILMELIER=BY_NAME['Filmelier TV BR']['evidence']
 ID=re.compile(r'^[A-Za-z0-9_-]{11}$')
@@ -39,7 +41,7 @@ def duration(value):
     return sum(int(n or 0)*factor for n,factor in zip(m.groups(),(3600,60,1))) if m else 0
 def available_video(v,channel_id):
     s=v.get('snippet',{}); status=v.get('status',{}); c=v.get('contentDetails',{}); region=c.get('regionRestriction',{})
-    return (s.get('channelId')==channel_id and status.get('privacyStatus')=='public' and status.get('embeddable') is True
+    return (not blocked_br(v.get('id')) and s.get('channelId')==channel_id and status.get('privacyStatus')=='public' and status.get('embeddable') is True
       and s.get('liveBroadcastContent','none')=='none' and c.get('contentRating',{}).get('ytRating')!='ytAgeRestricted'
       and ('allowed' not in region or 'BR' in region['allowed']) and 'BR' not in region.get('blocked',[])
       and duration(c.get('duration'))>=MIN_RUNTIME_SECONDS)
@@ -77,10 +79,11 @@ def oembed(c):
     if EXCLUDE.search(data.get('title','')):return None
     return data
 def candidate_record(c,seconds=None,validation='OFFICIAL_OEMBED',poster=None):
+    if blocked_br(c['video_id']):return None
     m={'id':'yt-'+c['video_id'],'title':c['title'],'original_title':c.get('original_title',c['title']),'year':c['year'],'runtime':round(seconds/60) if seconds is not None else c['runtime'],'genres':c.get('genres',[]),'directors':c.get('directors',[]),'metadata_status':'matched','playback_status':'NOT_TESTED'}
     if seconds is not None:m['duration_seconds']=seconds
     if poster and urlsplit(poster).hostname in ('i.ytimg.com','img.youtube.com','image.tmdb.org'):m['poster']=poster
-    m['source']={'type':'youtube','video_id':c['video_id'],'authorized':True,'license':'Publicação oficial; direitos reservados','credit':c['channel'],'collection':c['channel'],'rights_evidence':c['evidence'],'status':'AUTHORIZED_EMBED','availability_validation':validation,'official_channel':c['channel']}
+    m['source']={'type':'youtube','video_id':c['video_id'],'authorized':True,'license':'Publicação oficial; direitos reservados','credit':c['channel'],'collection':c['channel'],'rights_evidence':c['evidence'],'status':'AUTHORIZED_EMBED','availability_validation':validation,'official_channel':c['channel'],'region_status':'API_AVAILABLE_BR' if validation=='YOUTUBE_API_EMBEDDABLE_BR' else 'UNVERIFIED_BR'}
     return m if eligible_movie(m) else None
 def filmelier_discovery():
     """Discover links only from the distributor's own free YouTube film pages."""
@@ -202,14 +205,23 @@ def main():
     token=os.getenv('TMDB_READ_TOKEN','').strip()
     key=os.getenv('YOUTUBE_API_KEY','').strip() or os.getenv('GOOGLE_DRIVE_API_KEY','').strip()
     existing=json.loads((DATA/'catalog.json').read_text())
-    rows={m['id']:m for m in existing if eligible_movie(m)}
+    rows={m['id']:m for m in existing if eligible_movie(m) and not blocked_br(m.get('source',{}).get('video_id'))}
+    for m in rows.values():
+        s=m.get('source',{})
+        if s.get('type')=='youtube':
+            s['region_status']='API_AVAILABLE_BR' if s.get('availability_validation')=='YOUTUBE_API_EMBEDDABLE_BR' else 'UNVERIFIED_BR'
     report={'before':len(rows),'curated_candidates':len(CANDIDATES),'api':'NOT_CONFIGURED','official_page_discovered':0}
-    curated={c['video_id']:c for c in CANDIDATES}
+    curated={c['video_id']:c for c in CANDIDATES if not blocked_br(c['video_id'])}
+    # Revalidate every already-published YouTube title, not only seed candidates.
+    for m in rows.values():
+        s=m.get('source',{})
+        if s.get('type')=='youtube' and s.get('official_channel') in BY_NAME and s.get('video_id'):
+            curated.setdefault(s['video_id'],{**m,'video_id':s['video_id'],'channel':s['official_channel'],'evidence':s['rights_evidence']})
     try:
         discovered=filmelier_discovery()
         report['official_page_discovered']=len(discovered)
         for c in discovered:
-            if c['video_id'] not in curated:
+            if c['video_id'] not in curated and not blocked_br(c['video_id']):
                 m=tmdb_match(c['title'],c['production_year'],c['runtime'],token,c.get('original_title'))
                 if m:curated[c['video_id']]={**c,**m}
     except Exception as e:
@@ -226,8 +238,9 @@ def main():
         except RuntimeError as e:
             report['api']=str(e)
     count=0
+    pending=0
     for c in curated.values():
-        if not eligible_movie(c):continue
+        if not eligible_movie(c) or blocked_br(c['video_id']):continue
         conf=resolved.get(c['channel'])
         if api_verified and conf:
             v=api_records.get(c['video_id'])
@@ -238,15 +251,17 @@ def main():
                 rows.pop('yt-'+c['video_id'],None);continue
             m=candidate_record(c,seconds,'YOUTUBE_API_EMBEDDABLE_BR',v['snippet'].get('thumbnails',{}).get('high',{}).get('url'))
         else:
-            data=oembed(c)
-            if not data:continue
-            m=candidate_record(c,validation='OFFICIAL_OEMBED',poster=data.get('thumbnail_url'))
+            # oEmbed proves neither regional access nor video duration.
+            # Keep existing unconfirmed titles labeled; do not promote new ones.
+            pending+=1
+            continue
         if m:
             previous=rows.get(m['id'],{})
             if (previous.get('poster') or '').startswith('https://image.tmdb.org/'):
                 m['poster']=previous['poster'];m['poster_source']='TMDB'
             rows[m['id']]={**previous,**m};count+=1
     report['curated_validated']=count
+    report['pending_regional_validation']=pending
     if api_verified and token:
         try:
             additions=discover_api(key,token,resolved)
@@ -256,6 +271,7 @@ def main():
     # Deduplicate across source providers and encodings by canonical identity.
     merged={}
     for m in rows.values():
+        if blocked_br(m.get('source',{}).get('video_id')):continue
         identity=(norm(m.get('original_title') or m['title']),m['year'])
         if identity not in merged or (m.get('source',{}).get('availability_validation')=='YOUTUBE_API_EMBEDDABLE_BR' and merged[identity].get('source',{}).get('availability_validation')!='YOUTUBE_API_EMBEDDABLE_BR'):
             merged[identity]=m
@@ -264,6 +280,9 @@ def main():
     report['catalog']=len(result)
     report['by_source']={name:sum(m['source'].get('collection')==name for m in result) for name in sorted({m['source'].get('collection','') for m in result})}
     report['playback_verified']=0
+    report['blocked_br_excluded']=len(BLOCKED_BR)
+    report['youtube_api_available_br']=sum(m.get('source',{}).get('region_status')=='API_AVAILABLE_BR' for m in result)
+    report['youtube_region_unverified']=sum(m.get('source',{}).get('region_status')=='UNVERIFIED_BR' for m in result)
     for filename,content in [('catalog.json',result),('playable.json',result),('official-report.json',report)]:
         p=DATA/filename;tmp=p.with_suffix('.tmp');tmp.write_text(json.dumps(content,ensure_ascii=False,indent=2)+'\n');tmp.replace(p)
     print(json.dumps(report,ensure_ascii=False,indent=2))

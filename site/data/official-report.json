@@ -4,13 +4,16 @@
   "api": "YouTube Data API HTTP 403",
   "official_page_discovered": 22,
   "curated_validated": 26,
-  "catalog": 34,
+  "catalog": 33,
   "by_source": {
-    "Europa Filmes": 2,
-    "Filmelier TV BR": 20,
-    "Mosfilm": 2,
+    "Filmelier TV BR": 19,
+    "Wikimedia Commons": 7,
     "Museu Mazzaropi": 3,
-    "Wikimedia Commons": 7
+    "Mosfilm": 2,
+    "Europa Filmes": 2
   },
-  "playback_verified": 0
+  "playback_verified": 0,
+  "blocked_br_excluded": 1,
+  "youtube_region_unverified": 26,
+  "youtube_api_available_br": 0
 }

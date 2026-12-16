@@ -31,7 +31,7 @@ function render(){
   if(m.poster&&/^https:\/\/(image\.tmdb\.org|upload\.wikimedia\.org|thumb\.wikimedia\.org|i\.ytimg\.com|img\.youtube\.com)\//.test(m.poster)){const img=el('img');img.src=m.poster;img.alt='';img.loading='lazy';img.onerror=()=>{if(m.poster_fallback&&/^https:\/\/(i\.ytimg\.com|img\.youtube\.com|upload\.wikimedia\.org|thumb\.wikimedia\.org)\//.test(m.poster_fallback)&&img.src!==m.poster_fallback){img.src=m.poster_fallback;}else poster.replaceChildren(el('span',m.title+' · '+(m.year||''),'poster-fallback'));};poster.append(img);}else poster.append(el('span',m.title+' · '+(m.year||''),'poster-fallback'));
   const h=el('h2',m.title),meta=el('p',[m.year,m.runtime?m.runtime+' min':null,m.rating!=null?'★ '+m.rating.toFixed(1):null].filter(Boolean).join(' · ')||'Metadados pendentes','meta');
   const fav=el('button',favorites.has(m.id)?'Na minha lista':'Adicionar à lista','favorite');fav.setAttribute('aria-pressed',String(favorites.has(m.id)));fav.onclick=()=>toggle(m.id);
-  card.append(poster,h,meta);if(canPlay(m)){const watch=el('button','Assistir aqui','watch-button');watch.onclick=()=>details(m);card.append(watch);}else if(free(m))card.append(el('p','Gratuito / anúncios externos','meta free'));card.append(fav);root.append(card);
+  card.append(poster,h,meta);if(canPlay(m)){const watch=el('button','Assistir aqui','watch-button');watch.onclick=()=>details(m);card.append(watch);if(m.source?.type==='youtube'&&m.source.region_status!=='API_AVAILABLE_BR')card.append(el('p','Disponibilidade no Brasil não confirmada','meta'));}else if(free(m))card.append(el('p','Gratuito / anúncios externos','meta free'));card.append(fav);root.append(card);
  }
  $('more').hidden=visible>=results.length;
 }
