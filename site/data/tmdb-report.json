@@ -1,27 +1,27 @@
 {
-  "catalog": 651,
-  "matched": 648,
-  "tmdb_posters": 649,
+  "catalog": 895,
+  "matched": 892,
+  "tmdb_posters": 893,
   "other_posters": 2,
   "without_poster": 0,
   "statuses": {
-    "MATCHED": 648,
+    "MATCHED": 892,
     "UNMATCHED": 3
   },
   "requests": {
-    "network_attempts_this_process": 12,
-    "network_attempts_run": 1835,
-    "cache_hits": 105,
+    "network_attempts_this_process": 0,
+    "network_attempts_run": 2886,
+    "cache_hits": 281,
     "retryable_failures": 0,
     "rate_per_second": 20.0,
     "budget": 10000,
     "max_rate_per_second": 30,
     "http_429": 0,
-    "peak_inflight": 1
+    "peak_inflight": 0
   },
   "queue": {
-    "total": 85,
-    "completed": 85,
+    "total": 249,
+    "completed": 249,
     "bad": [],
     "deferred": [],
     "requeues": 0
