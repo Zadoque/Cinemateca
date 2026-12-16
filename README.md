@@ -49,3 +49,7 @@ TMDB inicia a 20 req/s e aumenta 2 req/s após 10 s de operação sem novo 429, 
 ## Política de idioma (obrigatória)
 
 O catálogo público admite somente versões com áudio ou legenda documentados em português ou espanhol. Outros idiomas sem faixa PT/ES e idioma desconhecido são excluídos; os registros desconhecidos do catálogo anterior ficam em `pipeline/language-review.json` para revalidação. A descoberta filtra idioma antes da identificação TMDB, mantém os critérios de ano, duração, direitos e região BR, e deduplica por ID TMDB e título original/ano. O idioma de título ou sinopse não é prova de áudio. Novas fontes PT/ES recebem prioridade na resolução. O Wikimedia Commons sem evidência de faixa elegível não é publicado.
+
+### Pesquisa direcionada PT/ES
+
+Adicionadas 36 fontes candidatas e corrigidos 3 registros existentes com endereços pesquisados. Prioridade para IDs/handles diretos, evitando consumir cota de busca em nomes antes de resolver fontes identificadas. Fontes especializadas podem escanear até 1.500 uploads; os demais candidatos continuam limitados a 300. A lista não representa aprovação automática: identidade e sinais de distribuição/licenciamento no canal continuam obrigatórios. Declarações em espanhol e português, inclusive Unicode estilizado, são reconhecidas. Evidência de idioma permanece por vídeo.

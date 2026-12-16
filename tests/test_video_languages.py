@@ -21,3 +21,8 @@ class VideoLanguageTests(unittest.TestCase):
         m=video_languages({'snippet':{'defaultLanguage':'pt','title':'Filme completo'},'contentDetails':{'caption':'true'}})
         self.assertEqual(m['language_status'],'UNKNOWN')
         self.assertFalse(preferred_language(m))
+
+    def test_genre_before_full_movie_and_dubbing(self):
+        self.assertEqual(video_languages({'snippet':{'title':'Full Action Movie in Spanish'}})['audio_languages'],['es'])
+        self.assertEqual(video_languages({'snippet':{'title':'Filme Completo Dublado em Português'}})['audio_languages'],['pt'])
+        self.assertEqual(video_languages({'snippet':{'title':'Película de Terror Completa en Español'}})['audio_languages'],['es'])

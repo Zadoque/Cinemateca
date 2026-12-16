@@ -194,7 +194,7 @@ def discover_api(key,token,resolved,known_ids=None,queue_report=None,prior_outco
     cutoff=time.time()-7*86400
     for name,c in resolved.items():
         ids=[]; page=None
-        for _ in range(30 if name in BY_NAME else 6):
+        for _ in range(30 if name in BY_NAME else max(6,min(30,int(c.get('scan_pages',6))))):
             params={'part':'contentDetails','playlistId':c['uploads'],'maxResults':50}
             if page:params['pageToken']=page
             p=yt('playlistItems',key,**params)

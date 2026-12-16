@@ -112,3 +112,10 @@ class ScaleTests(unittest.TestCase):
         self.assertEqual(len(done),30)
         self.assertEqual(dict(done),{i:i*2 for i in range(30)})
         self.assertFalse(report['deferred'])
+
+    def test_iberian_rights_declarations(self):
+        from channel_discovery import rights_signal
+        self.assertTrue(rights_signal('Todas las películas tienen licencia de las principales distribuidoras.'))
+        self.assertTrue(rights_signal('Os conteúdos são completos, 𝗹𝗶𝗰𝗲𝗻𝗰𝗶𝗮𝗱𝗼𝘀, dublados.'))
+        self.assertTrue(rights_signal('Film&Clips Película Completa es un canal de Minerva Pictures.'))
+        self.assertFalse(rights_signal('Películas gratis en español.'))
