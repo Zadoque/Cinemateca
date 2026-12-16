@@ -96,6 +96,7 @@ def browser_smoke():
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('pdf',type=Path)
+    p.add_argument('--control-id',help='ID de um arquivo próprio público para controle positivo')
     p.add_argument('--offline',action='store_true',help='skip Drive API metadata requests')
     p.add_argument('--skip-browser',action='store_true',help='skip Selenium smoke test')
     args=p.parse_args()
@@ -104,6 +105,7 @@ def main():
     print('1/3 Importação e diagnóstico dos identificadores',flush=True)
     cmd=[sys.executable,str(ROOT/'pipeline/import_local_pdf.py'),str(args.pdf)]
     if not args.offline: cmd.append('--check')
+    if args.control_id: cmd.extend(['--control-id',args.control_id])
     subprocess.run(cmd,check=True,cwd=ROOT)
     doc=json.loads((DATA/'catalogo_local.json').read_text(encoding='utf-8'))
     print('2/3 Classificação dos registros',flush=True)
@@ -119,6 +121,10 @@ def main():
     (DATA/'automated-report.json').write_text(json.dumps(output,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     print(json.dumps(output,ensure_ascii=False,indent=2))
     print('Relatório:',DATA/'automated-report.json')
+    preflight=doc['stats'].get('api_preflight',{})
+    if preflight.get('status')=='FAILED' or 'batch_abort' in preflight:
+        print('Diagnóstico da API inconclusivo; consulte import.api_preflight.',file=sys.stderr)
+        raise SystemExit(2)
     if browser.get('error_type') or (not args.skip_browser and not all(browser.get(k) for k in ('catalog_renders','approved_player_iframe','player_removed_on_close','local_import_ui'))):
         raise SystemExit(1)
 if __name__=='__main__':

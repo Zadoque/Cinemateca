@@ -31,3 +31,7 @@ Abra http://127.0.0.1:8765/local-preview.html. O JSON completo fica em `.local/c
 ## Diagnóstico automatizado (NixOS)
 
 `nix-shell` na raiz do clone instala Python com Selenium, Poppler, Chromium, ChromeDriver e Node. Configure a chave local e execute `python3 pipeline/test_local_catalog.py /caminho/arquivo.pdf`. Sem chave, `--offline` executa a auditoria estrutural e o teste do navegador. O relatório `.local/cinemateca/data/automated-report.json` não contém URLs nem chaves. `review-records.json` contém apenas números e motivos de revisão. A consulta é feita uma vez por ID distinto. O navegador verifica o player com fontes aprovadas, abertura/fechamento do modal e renderização dos mil registros locais. Não equivale a confirmar reprodução de cada filme. `--skip-browser` permite diagnóstico sem Chromium.
+
+### Diagnóstico de credenciais antes do lote
+
+`python3 pipeline/import_local_pdf.py --preflight-only` testa uma requisição contra um ID inexistente e apresenta os motivos de erro do Google com dados sensíveis removidos. `--control-id ID_DE_ARQUIVO_PROPRIO` usa um arquivo público próprio conhecido como controle positivo. HTTP 404 do ID fictício verifica a forma da requisição, não o acesso a um arquivo real. O lote é interrompido em falhas sistêmicas; o relatório diferencia registros não consultados e falhas da API. O diagnóstico de API e o smoke test do navegador são independentes.
