@@ -393,6 +393,70 @@
     "poster_source": "TMDB"
   },
   {
+    "id": "yt-qXR8ZyoayWk",
+    "title": "2/11: Día de los Muertos",
+    "original_title": "2/11: Día de los Muertos",
+    "year": 2012,
+    "runtime": 92,
+    "genres": [
+      "Terror"
+    ],
+    "directors": [
+      "Ezio Massa"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 5493,
+    "poster": "https://image.tmdb.org/t/p/w342/wwcaAQdX8UpbM7mEi5fWUJy0mP8.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "qXR8ZyoayWk",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "FFF | Películas",
+      "collection": "FFF | Películas",
+      "rights_evidence": "https://www.youtube.com/channel/UCcSJOBrq2QqYWvburfYirig/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "FFF | Películas",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 554074,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 92,
+    "tmdb_release_year": 2012,
+    "cast": [
+      "Juan Gil Navarro",
+      "Agustina Lecouna",
+      "Carlos Kaspar",
+      "Germán Baudino",
+      "Nicolas Alberti",
+      "Galit Gurovich",
+      "Matías Firenze",
+      "Fernando Roa",
+      "Julio Zarza",
+      "Chucho Fernández"
+    ],
+    "countries": [
+      "Argentina"
+    ],
+    "rating": 3.6,
+    "vote_count": 9,
+    "poster_source": "TMDB"
+  },
+  {
     "id": "yt-63X9MAMqBfI",
     "title": "2012 - O Ano da Profecia",
     "original_title": "2012 Doomsday",
@@ -3785,6 +3849,76 @@
     }
   },
   {
+    "id": "yt-Yr1yqUA6SG0",
+    "title": "A Place In The Heart",
+    "original_title": "A Place In The Heart",
+    "year": 2014,
+    "runtime": 102,
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "directors": [
+      "Spenser Fritz"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 6141,
+    "poster": "https://image.tmdb.org/t/p/w342/hWFBQKV8GH7qthhv33ODU45jwRS.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "Yr1yqUA6SG0",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "FFF | Películas",
+      "collection": "FFF | Películas",
+      "rights_evidence": "https://www.youtube.com/channel/UCcSJOBrq2QqYWvburfYirig/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "FFF | Películas",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 78357,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 110,
+    "tmdb_release_year": 2014,
+    "cast": [
+      "Kevin Sorbo",
+      "Shelley Long",
+      "Jason Burkey",
+      "Payton Christian",
+      "Sam Dalton",
+      "Brooke Ellis",
+      "Taylor Boswell",
+      "Jason K. Allen",
+      "Aubrey H. Diefenthal",
+      "Harry P. Castros",
+      "Jim Bronaugh",
+      "Philipa A. Booyens",
+      "Faith Dianne Baker",
+      "Criss Cheatham",
+      "Hayden Gael Barnes"
+    ],
+    "countries": [
+      "United States"
+    ],
+    "rating": 5.8,
+    "vote_count": 9,
+    "poster_source": "TMDB"
+  },
+  {
     "id": "yt-DPxOzfylm9c",
     "title": "A Possessão de Mary",
     "original_title": "Mary",
@@ -4376,6 +4510,76 @@
     }
   },
   {
+    "id": "yt-gjzbSDYDzSU",
+    "title": "A un paso de mí",
+    "original_title": "A un paso de mí",
+    "year": 2021,
+    "runtime": 113,
+    "genres": [
+      "Aventura",
+      "Comédia",
+      "Drama"
+    ],
+    "directors": [
+      "José Mario Salas Boza"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 6786,
+    "poster": "https://image.tmdb.org/t/p/w342/12qaWw3KntFPoOCEJFSCLAuL7rN.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "gjzbSDYDzSU",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "FFF Películas Plus",
+      "collection": "FFF Películas Plus",
+      "rights_evidence": "https://www.youtube.com/channel/UC8M1uz09mHA1yqgYm6an0bA/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "FFF Películas Plus",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 788905,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 114,
+    "tmdb_release_year": 2021,
+    "cast": [
+      "Johanna Solano",
+      "Esteban Hidalgo",
+      "Gustavo Rojas",
+      "Flor Urbina",
+      "Verónica Suarez",
+      "Will Salazar",
+      "Stefano Rucci",
+      "Juan Carlos Castillo",
+      "Sophia Umaña",
+      "Jose Luis Lopez Valverde",
+      "Jesús Lopez Saenz"
+    ],
+    "writers": [
+      "José Mario Salas Boza"
+    ],
+    "countries": [
+      "Costa Rica"
+    ],
+    "rating": 6.8,
+    "vote_count": 63,
+    "poster_source": "TMDB"
+  },
+  {
     "id": "yt-yCxMo4QkrSI",
     "title": "A Viagem de Fanny",
     "original_title": "Le voyage de Fanny",
@@ -4840,6 +5044,227 @@
     }
   },
   {
+    "id": "yt-YGzbK7q67T4",
+    "title": "Acquitted by Faith",
+    "original_title": "Acquitted by Faith",
+    "year": 2020,
+    "runtime": 85,
+    "genres": [
+      "Drama"
+    ],
+    "directors": [
+      "Daniel Lusko"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 5093,
+    "poster": "https://image.tmdb.org/t/p/w342/wp8tShWPBT7kr8q8JeUX1ci0NXY.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "YGzbK7q67T4",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "FFF | Películas",
+      "collection": "FFF | Películas",
+      "rights_evidence": "https://www.youtube.com/channel/UCcSJOBrq2QqYWvburfYirig/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "FFF | Películas",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 669384,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 84,
+    "tmdb_release_year": 2020,
+    "cast": [
+      "Casper Van Dien",
+      "Catherine Oxenberg",
+      "Tom Schanley",
+      "Jaci Velasquez",
+      "Austin Craig",
+      "Michael Joiner",
+      "Monte Markham",
+      "Brad Stine",
+      "Angela Kerecz",
+      "Kelsey Sanders",
+      "Steven Dady",
+      "Rusty Martin Sr.",
+      "McKenna Sparks",
+      "Jerry Foster",
+      "Claudia Church"
+    ],
+    "writers": [
+      "Brad Allen",
+      "Lauren Damrich",
+      "Chuck Howard"
+    ],
+    "keywords": [
+      "christian film"
+    ],
+    "countries": [
+      "United States"
+    ],
+    "rating": 5.0,
+    "vote_count": 7,
+    "poster_source": "TMDB"
+  },
+  {
+    "id": "yt-5qjW6IneQpI",
+    "title": "Adiós Amigo",
+    "original_title": "Adiós Amigo",
+    "year": 1975,
+    "runtime": 87,
+    "genres": [
+      "Faroeste",
+      "Ação",
+      "Comédia"
+    ],
+    "directors": [
+      "Fred Williamson"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 5215,
+    "poster": "https://image.tmdb.org/t/p/w342/wVgoabbirpJP25SkmxlnB6UQCSv.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "5qjW6IneQpI",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "FFF | Películas",
+      "collection": "FFF | Películas",
+      "rights_evidence": "https://www.youtube.com/channel/UCcSJOBrq2QqYWvburfYirig/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "FFF | Películas",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 88934,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 87,
+    "tmdb_release_year": 1975,
+    "cast": [
+      "Fred Williamson",
+      "Richard Pryor",
+      "Thalmus Rasulala",
+      "Mike Henry",
+      "Robert Phillips",
+      "James Brown"
+    ],
+    "writers": [
+      "Fred Williamson"
+    ],
+    "keywords": [
+      "cowboy",
+      "street shootout"
+    ],
+    "countries": [
+      "United States"
+    ],
+    "rating": 4.6,
+    "vote_count": 7,
+    "poster_source": "TMDB"
+  },
+  {
+    "id": "yt--3XiJbj7RLg",
+    "title": "Adormidera",
+    "original_title": "Adormidera",
+    "year": 2013,
+    "runtime": 94,
+    "genres": [
+      "Aventura",
+      "Ação"
+    ],
+    "directors": [
+      "Raymond Mizzi"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 5613,
+    "poster": "https://image.tmdb.org/t/p/w342/vi04iHkxHU5qJfx0K4Y4FUBgCu3.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "-3XiJbj7RLg",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "Bigtime - Películas Gratis",
+      "collection": "Bigtime - Películas Gratis",
+      "rights_evidence": "https://www.youtube.com/channel/UCyX1EJhUlqNAEQeaOlZs1oQ/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "Bigtime - Películas Gratis",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 297460,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 90,
+    "tmdb_release_year": 2013,
+    "cast": [
+      "Andrei Claude",
+      "Lori MacFadyen",
+      "Henry Zammit Cordina",
+      "Derek DeGaetano",
+      "Joseph Calleja",
+      "Andre Mallia",
+      "Robert Grima",
+      "Daniel Sammut",
+      "Audrey Harrison",
+      "Larissa Bonaci",
+      "Barry Calvert",
+      "Julia Calvert",
+      "Jessica Buttigieg",
+      "Sandra Vella",
+      "Karl Schembri"
+    ],
+    "writers": [
+      "Kevin Mallia",
+      "Andre Mallia",
+      "Rose Abela"
+    ],
+    "countries": [
+      "Malta"
+    ],
+    "rating": 3.3,
+    "vote_count": 15,
+    "poster_source": "TMDB"
+  },
+  {
     "id": "yt-wFhUsdfIg6g",
     "title": "After House - O Filme",
     "original_title": "After House - O Filme",
@@ -5214,6 +5639,190 @@
     ],
     "rating": 6.875,
     "vote_count": 40,
+    "poster_source": "TMDB"
+  },
+  {
+    "id": "yt-1La2KPOsLhU",
+    "title": "Além do Lago Ness",
+    "original_title": "Beyond Loch Ness",
+    "year": 2008,
+    "runtime": 91,
+    "genres": [
+      "Ficção científica",
+      "Terror",
+      "Mistério",
+      "Cinema TV"
+    ],
+    "directors": [
+      "Paul Ziller"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": true,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 5455,
+    "poster": "https://image.tmdb.org/t/p/w342/wJajxleshuF7lYTAJsVHVjemit8.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "1La2KPOsLhU",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "Bigtime - Películas Gratis",
+      "collection": "Bigtime - Películas Gratis",
+      "rights_evidence": "https://www.youtube.com/channel/UCyX1EJhUlqNAEQeaOlZs1oQ/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "Bigtime - Películas Gratis",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 48397,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 91,
+    "tmdb_release_year": 2008,
+    "overview": "Uma criatura horripilante surge de dentro de um lago e assombra toda uma população. Mas ninguém sabe como esta criatura surgiu ou como poderiam detê-la. É quando entra em cena um homem que foi o único que esteve frente a frente com ela e voltou vivo. Assim, este homem, armado com seu desejo de vingança, persegue a terrível criatura e se torna a única pessoa capaz de salvar os moradores locais e dar cabo do monstro.",
+    "cast": [
+      "Brian Krause",
+      "Niall Matter",
+      "Carrie Genzel",
+      "Don S. Davis",
+      "Donnelly Rhodes",
+      "Amber Borycki",
+      "Sebastian Stewart",
+      "Neil Denis",
+      "Serinda Swan",
+      "Paul McGillion",
+      "Sam Laird",
+      "Suzanne Ristic",
+      "David James Lewis",
+      "Bart Anderson"
+    ],
+    "writers": [
+      "Andrew Sands",
+      "Jason Bourque",
+      "Paul Ziller"
+    ],
+    "keywords": [
+      "monster",
+      "fishing",
+      "cryptozoology",
+      "sea monster",
+      "severed leg",
+      "loch ness monster",
+      "loch ness",
+      "canuxploitation",
+      "female sheriff",
+      "lake superior",
+      "plesiosaur",
+      "abandoned mine",
+      "cryptozoologist"
+    ],
+    "countries": [
+      "Canada"
+    ],
+    "rating": 4.9,
+    "vote_count": 65,
+    "poster_source": "TMDB"
+  },
+  {
+    "id": "yt-JvXkkfkcp4E",
+    "title": "Alerta Noturno",
+    "original_title": "Butcher, Baker, Nightmare Maker",
+    "year": 1981,
+    "runtime": 90,
+    "genres": [
+      "Thriller",
+      "Terror"
+    ],
+    "directors": [
+      "William Asher"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 5412,
+    "poster": "https://image.tmdb.org/t/p/w342/jVTbKnsLX5INs6F4TXUyTZDLk37.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "JvXkkfkcp4E",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "FFF | Películas",
+      "collection": "FFF | Películas",
+      "rights_evidence": "https://www.youtube.com/channel/UCcSJOBrq2QqYWvburfYirig/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "FFF | Películas",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 67740,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 96,
+    "tmdb_release_year": 1981,
+    "overview": "Desde a morte dos pais, há 14 anos atrás, Billy Lynch foi criado pela tia superprotetora. Mas ao completar 17 anos, ele planeja seguir sua vida... sem ela. Junto com a namorada, Julie, planeja ir para a faculdade. Nada disso agrada à tia solitária, que faz o possível para garantir que o sobrinho continue com ela para sempre. Mas como seu plano falha, ela é forçada a um ciclo psicótico de violência, fazendo com que Billy seja o principal acusado por um detetive homofóbico.",
+    "cast": [
+      "Jimmy McNichol",
+      "Susan Tyrrell",
+      "Bo Svenson",
+      "Julia Duffy",
+      "Marcia Lewis",
+      "Steve Eastin",
+      "Britt Leach",
+      "Caskey Swaim",
+      "Cooper Neal",
+      "Bill Paxton",
+      "Kay Kimler",
+      "Gary Baxley",
+      "Riley Morgan"
+    ],
+    "writers": [
+      "Alan Jay Glueckman",
+      "Steve Briemer",
+      "Boon Collins"
+    ],
+    "keywords": [
+      "child abuse",
+      "jealousy",
+      "police",
+      "homophobia",
+      "sexuality",
+      "obsession",
+      "detective",
+      "manipulation",
+      "aunt",
+      "coach",
+      "slasher",
+      "orphan",
+      "incest",
+      "mental illness",
+      "video nasty",
+      "psycho-sexual"
+    ],
+    "countries": [
+      "United States"
+    ],
+    "rating": 6.531,
+    "vote_count": 176,
     "poster_source": "TMDB"
   },
   {
@@ -6222,6 +6831,64 @@
     "poster_source": "TMDB"
   },
   {
+    "id": "yt-NvbPkqG7WEI",
+    "title": "Ángel del silencio",
+    "original_title": "Ángel del silencio",
+    "year": 1979,
+    "runtime": 85,
+    "genres": [
+      "Ação",
+      "Drama"
+    ],
+    "directors": [
+      "Gilberto Martínez Solares"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": true,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 5094,
+    "poster": "https://image.tmdb.org/t/p/w342/1YswAsLsZrvo6KvbWELHecwJ1Cw.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "NvbPkqG7WEI",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "Bigtime - Películas Gratis",
+      "collection": "Bigtime - Películas Gratis",
+      "rights_evidence": "https://www.youtube.com/channel/UCyX1EJhUlqNAEQeaOlZs1oQ/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "Bigtime - Películas Gratis",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 441931,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 85,
+    "tmdb_release_year": 1979,
+    "cast": [
+      "Rogelio Guerra",
+      "Guillermo Hernández",
+      "Rosenda Bernal",
+      "Rubén Rodríguez",
+      "José Baviera",
+      "Victoria Ruffo"
+    ],
+    "rating": 6.0,
+    "vote_count": 5,
+    "poster_source": "TMDB"
+  },
+  {
     "id": "yt-36__QgGKcc0",
     "title": "ANOA - A Nova Onda do Apocalipse",
     "original_title": "ANOA - A Nova Onda do Apocalipse",
@@ -7083,6 +7750,86 @@
     "poster_source": "TMDB"
   },
   {
+    "id": "yt-qpbhAiaSNyw",
+    "title": "Areia Sangrenta",
+    "original_title": "Blood Beach",
+    "year": 1980,
+    "runtime": 84,
+    "genres": [
+      "Ficção científica",
+      "Terror"
+    ],
+    "directors": [
+      "Jeffrey Bloom"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 5013,
+    "poster": "https://image.tmdb.org/t/p/w342/3BfSQmwTm8LGv2KZKcDJnFuBbIC.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "qpbhAiaSNyw",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "FFF | Películas",
+      "collection": "FFF | Películas",
+      "rights_evidence": "https://www.youtube.com/channel/UCcSJOBrq2QqYWvburfYirig/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "FFF | Películas",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 37843,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 92,
+    "tmdb_release_year": 1980,
+    "cast": [
+      "David Huffman",
+      "Marianna Hill",
+      "Burt Young",
+      "John Saxon",
+      "Otis Young",
+      "Stefan Gierasch",
+      "Darrell Fetty",
+      "Lynne Marta",
+      "Eleanor Zee",
+      "Lena Pousette",
+      "Pamela McMyler",
+      "Ian Abercrombie",
+      "Mary Jo Catlett",
+      "Harriet Medin",
+      "Laura Burkett"
+    ],
+    "writers": [
+      "Jeffrey Bloom",
+      "Steven Nalevansky"
+    ],
+    "keywords": [
+      "beach",
+      "monster",
+      "sand",
+      "spoof"
+    ],
+    "countries": [
+      "United States"
+    ],
+    "rating": 4.9,
+    "vote_count": 90,
+    "poster_source": "TMDB"
+  },
+  {
     "id": "yt-FNPY8F7NzQM",
     "title": "As Aventuras de uma Super Professora",
     "original_title": "Superjuffie",
@@ -7247,6 +7994,84 @@
     ],
     "rating": 6.2,
     "vote_count": 1306,
+    "poster_source": "TMDB"
+  },
+  {
+    "id": "yt-ilVAa3kdKxo",
+    "title": "Asalto al cine",
+    "original_title": "Asalto al cine",
+    "year": 2011,
+    "runtime": 111,
+    "genres": [
+      "Drama",
+      "Crime"
+    ],
+    "directors": [
+      "Iria Gómez Concheiro"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 6666,
+    "poster": "https://image.tmdb.org/t/p/w342/wpzGQtq9LWpPtrXeIpOYXKaAKCU.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "ilVAa3kdKxo",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "FFF | Películas",
+      "collection": "FFF | Películas",
+      "rights_evidence": "https://www.youtube.com/channel/UCcSJOBrq2QqYWvburfYirig/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "FFF | Películas",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 104117,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 112,
+    "tmdb_release_year": 2011,
+    "cast": [
+      "Gabino Rodríguez",
+      "Juan Pablo de Santiago",
+      "Ángel Sosa",
+      "Paulina Ávalos",
+      "Dolores Heredia",
+      "Roberto de Loera",
+      "Luís Javier Becerril",
+      "María Gelia",
+      "Gabriela Reynoso",
+      "Susana Salazar",
+      "Carlos Valencia",
+      "Harold Torres",
+      "Juan Manuel Bernal",
+      "Gustavo Sánchez Parra",
+      "Javier Oliván"
+    ],
+    "writers": [
+      "Juan Pablo Gómez",
+      "Iria Gómez Concheiro"
+    ],
+    "keywords": [
+      "organized crime",
+      "woman director"
+    ],
+    "countries": [
+      "Mexico"
+    ],
+    "rating": 5.2,
+    "vote_count": 11,
     "poster_source": "TMDB"
   },
   {
@@ -8649,6 +9474,68 @@
     "poster_source": "TMDB"
   },
   {
+    "id": "yt-EixU82hu4zU",
+    "title": "Bellezonismo",
+    "original_title": "Bellezonismo",
+    "year": 2019,
+    "runtime": 95,
+    "genres": [
+      "Comédia"
+    ],
+    "directors": [
+      "Jordi Arencón"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": true,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 5701,
+    "poster": "https://image.tmdb.org/t/p/w342/dBgsoKRBq53dF4udLP1kzFYQUoZ.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "EixU82hu4zU",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "Bigtime - Películas Gratis",
+      "collection": "Bigtime - Películas Gratis",
+      "rights_evidence": "https://www.youtube.com/channel/UCyX1EJhUlqNAEQeaOlZs1oQ/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "Bigtime - Películas Gratis",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 608726,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 98,
+    "tmdb_release_year": 2019,
+    "cast": [
+      "Armando del Río",
+      "Miguel Cazorla",
+      "Yanet Garcia",
+      "Ariadna Cabrol",
+      "Coral González"
+    ],
+    "writers": [
+      "Jordi Arencón"
+    ],
+    "countries": [
+      "Spain"
+    ],
+    "rating": 3.4,
+    "vote_count": 11,
+    "poster_source": "TMDB"
+  },
+  {
     "id": "yt-ndZix0TV2is",
     "title": "Benjamim",
     "original_title": "Benjamim",
@@ -8782,6 +9669,77 @@
     ],
     "rating": 2.8,
     "vote_count": 4,
+    "poster_source": "TMDB"
+  },
+  {
+    "id": "yt-be1QVV3KHw0",
+    "title": "Betrayed",
+    "original_title": "Betrayed",
+    "year": 2018,
+    "runtime": 94,
+    "genres": [
+      "Crime",
+      "Ação",
+      "Thriller"
+    ],
+    "directors": [
+      "Harley Wallen"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 5651,
+    "poster": "https://image.tmdb.org/t/p/w342/33H1AZsgOxs5t5jochXmFyNKEOT.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "be1QVV3KHw0",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "Bigtime - Películas Gratis",
+      "collection": "Bigtime - Películas Gratis",
+      "rights_evidence": "https://www.youtube.com/channel/UCyX1EJhUlqNAEQeaOlZs1oQ/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "Bigtime - Películas Gratis",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 551947,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 97,
+    "tmdb_release_year": 2018,
+    "overview": "Em um esforço para controlar a cidade, o prefeito abre as portas para a máfia russa. Não demora muito até que ele perceba que não seguirá suas regras. Para consertar o problema, ele aceita uma oferta para instalar os russos e abrir as portas para o Cartel. Quando os russos descobrem que eles pegaram a filha do prefeito e aí então os jogos começam.",
+    "cast": [
+      "John Savage",
+      "Richard Tyson",
+      "Billy Wirth",
+      "T.J. Storm",
+      "Blanca Blanco",
+      "Harley Wallen",
+      "Kaiti Wallen",
+      "Jennifer Jelsema",
+      "Calhoun Koenig",
+      "Yan Birch",
+      "Sean Rey",
+      "Jerry Hayes",
+      "Angelina Danielle Cama",
+      "Dervis Lici"
+    ],
+    "writers": [
+      "Harley Wallen"
+    ],
+    "rating": 4.7,
+    "vote_count": 21,
     "poster_source": "TMDB"
   },
   {
@@ -10059,6 +11017,84 @@
     "poster_source": "TMDB"
   },
   {
+    "id": "yt-j4-jdEkuRJA",
+    "title": "Capitão Apache",
+    "original_title": "Captain Apache",
+    "year": 1971,
+    "runtime": 87,
+    "genres": [
+      "Faroeste"
+    ],
+    "directors": [
+      "Alexander Singer"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 5214,
+    "poster": "https://image.tmdb.org/t/p/w342/hIjIPEb06ZivzJYwImj0CJ5QARx.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "j4-jdEkuRJA",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "FFF | Películas",
+      "collection": "FFF | Películas",
+      "rights_evidence": "https://www.youtube.com/channel/UCcSJOBrq2QqYWvburfYirig/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "FFF | Películas",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 104974,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 94,
+    "tmdb_release_year": 1971,
+    "cast": [
+      "Lee Van Cleef",
+      "Carroll Baker",
+      "Stuart Whitman",
+      "Percy Herbert",
+      "Elisa Montés",
+      "Tony Vogel",
+      "Charles Stalmaker",
+      "Charly Bravo",
+      "Faith Clift",
+      "Dee Pollock",
+      "Dan van Husen",
+      "Hugh McDermott",
+      "George Margo",
+      "José Bódalo",
+      "Ricardo Palacios"
+    ],
+    "writers": [
+      "Milton Sperling",
+      "Philip Yordan"
+    ],
+    "keywords": [
+      "native american",
+      "western town"
+    ],
+    "countries": [
+      "Spain",
+      "United Kingdom"
+    ],
+    "rating": 4.7,
+    "vote_count": 36,
+    "poster_source": "TMDB"
+  },
+  {
     "id": "yt-q9B1guvVraY",
     "title": "Carol",
     "original_title": "Carol",
@@ -10162,6 +11198,77 @@
       "captions_available": false,
       "language_status": "DOCUMENTED"
     }
+  },
+  {
+    "id": "yt-vDGE5FV4ccs",
+    "title": "Carrera contra la muerte",
+    "original_title": "Carrera contra la muerte",
+    "year": 1990,
+    "runtime": 82,
+    "genres": [
+      "Ação"
+    ],
+    "directors": [
+      "Gilberto de Anda"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 4906,
+    "poster": "https://image.tmdb.org/t/p/w342/rXvzdJ3mE3ZcexERUsYndq2mhXU.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "vDGE5FV4ccs",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "Bigtime - Películas Gratis",
+      "collection": "Bigtime - Películas Gratis",
+      "rights_evidence": "https://www.youtube.com/channel/UCyX1EJhUlqNAEQeaOlZs1oQ/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "Bigtime - Películas Gratis",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 679499,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 90,
+    "tmdb_release_year": 1990,
+    "cast": [
+      "Gilberto de Anda",
+      "Gilberto Trujillo",
+      "Eduardo Yáñez",
+      "Karen Sentíes",
+      "Raúl Trujillo",
+      "Blanca Torres",
+      "Mario Almada",
+      "Arturo Martínez hijo",
+      "Valentín Trujillo",
+      "Víctor Lozoya",
+      "Patricia María",
+      "Javier García",
+      "Guillermo Inclán",
+      "Jorge Reynoso"
+    ],
+    "writers": [
+      "Gilberto de Anda"
+    ],
+    "countries": [
+      "Mexico"
+    ],
+    "rating": 5.8,
+    "vote_count": 4,
+    "poster_source": "TMDB"
   },
   {
     "id": "yt-RXTs9PE4lss",
@@ -11385,6 +12492,81 @@
     "poster_source": "TMDB"
   },
   {
+    "id": "yt-hqp3bbQKFOo",
+    "title": "Conspiração Atômica",
+    "original_title": "Spontaneous Combustion",
+    "year": 1989,
+    "runtime": 93,
+    "genres": [
+      "Terror",
+      "Ficção científica"
+    ],
+    "directors": [
+      "Tobe Hooper"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 5551,
+    "poster": "https://image.tmdb.org/t/p/w342/44RKxTOBEJggUK9jHzsaIWFb668.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "hqp3bbQKFOo",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "FFF | Películas",
+      "collection": "FFF | Películas",
+      "rights_evidence": "https://www.youtube.com/channel/UCcSJOBrq2QqYWvburfYirig/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "FFF | Películas",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 39195,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 97,
+    "tmdb_release_year": 1989,
+    "overview": "Um jovem descobre que seus pais foram usados em um experimento com armas atômicas pouco antes de ele nascer e que os resultados tiveram alguns efeitos inesperados nele.",
+    "cast": [
+      "Brad Dourif",
+      "Cynthia Bain",
+      "Jon Cypher",
+      "William Prince",
+      "Melinda Dillon",
+      "Dey Young",
+      "Tegan West",
+      "Michael Keys Hall",
+      "Dale Dye",
+      "Dick Butkus",
+      "Joe Mays",
+      "Stacy Edwards",
+      "Brian Bremer",
+      "Frank Whiteman",
+      "Judy Prescott"
+    ],
+    "writers": [
+      "Tobe Hooper",
+      "Howard Goldberg"
+    ],
+    "countries": [
+      "United States"
+    ],
+    "rating": 4.707,
+    "vote_count": 92,
+    "poster_source": "TMDB"
+  },
+  {
     "id": "yt-4Ir4WamcA_I",
     "title": "Construindo um Lar",
     "original_title": "Rebuilding a Dream Christmas",
@@ -11456,6 +12638,80 @@
     ],
     "rating": 5.714,
     "vote_count": 21,
+    "poster_source": "TMDB"
+  },
+  {
+    "id": "yt-aAvi5zMbuwA",
+    "title": "Contenção",
+    "original_title": "Containment",
+    "year": 2015,
+    "runtime": 77,
+    "genres": [
+      "Thriller",
+      "Terror",
+      "Ficção científica"
+    ],
+    "directors": [
+      "Neil Mcenery-West"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 4600,
+    "poster": "https://image.tmdb.org/t/p/w342/4tv0eT41SjcsTdkZfJ1sMBUQpqO.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "aAvi5zMbuwA",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "FFF | Películas",
+      "collection": "FFF | Películas",
+      "rights_evidence": "https://www.youtube.com/channel/UCcSJOBrq2QqYWvburfYirig/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "FFF | Películas",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 347548,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 76,
+    "tmdb_release_year": 2015,
+    "overview": "Mark acorda certa manhã e encontra portas e janelas bloqueadas. Sem energia, sem água, sem telefone. E ele não está sozinho neste confinamento: ele pode ver, do outro lado do pátio, outras pessoas em outro prédio batendo em suas janelas.",
+    "cast": [
+      "Louise Brealey",
+      "Lee Ross",
+      "Sheila Reid",
+      "Pippa Nixon",
+      "Claire Greasley",
+      "Andrew Leung",
+      "Billy Postlethwaite",
+      "Hannah Chalmers",
+      "Christos Lawton",
+      "Dash Buckley",
+      "Gabriel Senior",
+      "Nick Dutton",
+      "Shaz Lancaster"
+    ],
+    "writers": [
+      "David Lemon",
+      "Neil Mcenery-West"
+    ],
+    "countries": [
+      "United Kingdom"
+    ],
+    "rating": 5.853,
+    "vote_count": 228,
     "poster_source": "TMDB"
   },
   {
@@ -11535,6 +12791,96 @@
       "captions_available": false,
       "language_status": "DOCUMENTED"
     }
+  },
+  {
+    "id": "yt-AdDoSd-s1VI",
+    "title": "Coração Louco",
+    "original_title": "Crazy Heart",
+    "year": 2009,
+    "runtime": 104,
+    "genres": [
+      "Drama",
+      "Música",
+      "Romance"
+    ],
+    "directors": [
+      "Scott Cooper"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 6236,
+    "poster": "https://image.tmdb.org/t/p/w342/kaoRBukoA3SxgOzJRXUBfBlew9P.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "AdDoSd-s1VI",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "FFF | Películas",
+      "collection": "FFF | Películas",
+      "rights_evidence": "https://www.youtube.com/channel/UCcSJOBrq2QqYWvburfYirig/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "FFF | Películas",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 25196,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 112,
+    "tmdb_release_year": 2009,
+    "overview": "Um decadente cantor country vê a oportunidade de retomar a sua carreira e a sua vida quando começa a se relacionar com uma repórter.Bad Blake leva uma vida com muitos altos e baixos, demasiados anos na estrada e um caminho com muitas bebidas. E, no entanto, Bad pode alcançar a salvação com a ajuda de Jean, uma jornalista que descobre o verdadeiro homem por trás do músico.",
+    "cast": [
+      "Jeff Bridges",
+      "Maggie Gyllenhaal",
+      "Robert Duvall",
+      "Colin Farrell",
+      "Tom Bower",
+      "Paul Herman",
+      "Beth Grant",
+      "J. Michael Oliva",
+      "Brian Gleason",
+      "James Keane",
+      "Anna Felix",
+      "Ryan Bingham",
+      "Rick Dial",
+      "Debrianna Mansini",
+      "Jerry Handy"
+    ],
+    "writers": [
+      "Scott Cooper"
+    ],
+    "keywords": [
+      "journalist",
+      "taxi",
+      "country music",
+      "guitar",
+      "musician",
+      "alcoholism",
+      "singer",
+      "memory",
+      "texan",
+      "alcoholic",
+      "drink",
+      "guilt",
+      "biscuit"
+    ],
+    "countries": [
+      "United States"
+    ],
+    "rating": 6.913,
+    "vote_count": 1258,
+    "poster_source": "TMDB"
   },
   {
     "id": "yt-Zs-21mly-F4",
@@ -12080,6 +13426,72 @@
     "poster_source": "TMDB"
   },
   {
+    "id": "yt-vFNUPnHnfVE",
+    "title": "Crimes impossíveis",
+    "original_title": "Crímenes imposibles",
+    "year": 2019,
+    "runtime": 90,
+    "genres": [
+      "Thriller",
+      "Terror"
+    ],
+    "directors": [
+      "Hernán Findling"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 5384,
+    "poster": "https://image.tmdb.org/t/p/w342/NRrKkhefiJhzorkGDNxZo12Fbc.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "vFNUPnHnfVE",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "FFF | Películas",
+      "collection": "FFF | Películas",
+      "rights_evidence": "https://www.youtube.com/channel/UCcSJOBrq2QqYWvburfYirig/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "FFF | Películas",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 614195,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 91,
+    "tmdb_release_year": 2019,
+    "overview": "Lorenzo, um experiente detetive de polícia, investiga uma série de assassinatos inexplicáveis. Mas tudo muda quando Caterina, uma jovem freira confinada em um convento, procura o policial para confessar que acredita ser a culpada pelas mortes.",
+    "cast": [
+      "Federico Bal",
+      "Sofía Del Tuffo",
+      "Carla Quevedo",
+      "Daniel Alvaredo",
+      "Guido D'Albo",
+      "Gustavo Pardi",
+      "Marcelo Sein"
+    ],
+    "writers": [
+      "Nora Leticia Sarti"
+    ],
+    "countries": [
+      "Argentina"
+    ],
+    "rating": 6.3,
+    "vote_count": 17,
+    "poster_source": "TMDB"
+  },
+  {
     "id": "yt--ujoj5TVvrQ",
     "title": "Crocodile Swarm",
     "original_title": "Crocodile Swarm",
@@ -12570,6 +13982,80 @@
       "captions_available": false,
       "language_status": "DOCUMENTED"
     }
+  },
+  {
+    "id": "yt-fH35HmpPcws",
+    "title": "Death Rumble",
+    "original_title": "Death Rumble",
+    "year": 2023,
+    "runtime": 85,
+    "genres": [
+      "Ação",
+      "Terror"
+    ],
+    "directors": [
+      "Rusty Nixon"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 5118,
+    "poster": "https://image.tmdb.org/t/p/w342/2c2LbrL6sizqTCSFuKt83VtP2Fa.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "fH35HmpPcws",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "FFF | Películas",
+      "collection": "FFF | Películas",
+      "rights_evidence": "https://www.youtube.com/channel/UCcSJOBrq2QqYWvburfYirig/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "FFF | Películas",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 1200005,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 85,
+    "tmdb_release_year": 2023,
+    "cast": [
+      "Scotty Mac",
+      "Christina Kardooni",
+      "Twan Holliday",
+      "Alice Mao",
+      "Coco Blanco",
+      "Suge Blanco",
+      "Travis Watters",
+      "Brenda Matthews",
+      "Roy Campsall",
+      "Gigi Saul Guerrero",
+      "Jed Weiss",
+      "Zee Salehian",
+      "Brad Robertson",
+      "Kristin Nixon",
+      "Dylan Rhymer"
+    ],
+    "writers": [
+      "Rusty Nixon"
+    ],
+    "keywords": [
+      "kidnapping",
+      "wrestling"
+    ],
+    "rating": 1.0,
+    "vote_count": 1,
+    "poster_source": "TMDB"
   },
   {
     "id": "yt-dzHs284Gcug",
@@ -13241,6 +14727,85 @@
     ],
     "rating": 6.252,
     "vote_count": 147,
+    "poster_source": "TMDB"
+  },
+  {
+    "id": "yt-UcASsoC2dJQ",
+    "title": "Django Desafia Sartana",
+    "original_title": "Django sfida Sartana",
+    "year": 1970,
+    "runtime": 85,
+    "genres": [
+      "Faroeste"
+    ],
+    "directors": [
+      "Pasquale Squitieri"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "pt"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "pt": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 5077,
+    "poster": "https://image.tmdb.org/t/p/w342/AqsbgQ290JbVbljVhe5JCySqiXU.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "UcASsoC2dJQ",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "FFF Português",
+      "collection": "FFF Português",
+      "rights_evidence": "https://www.youtube.com/channel/UCu1QQgFes835OBk8bQifwRg/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "FFF Português",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 148285,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 85,
+    "tmdb_release_year": 1970,
+    "overview": "Após à caçada a um bandido, Django retorna à sua cidade e descobre que seu irmão Steve, acusado de roubar o banco, foi linchado. Django acredita que o verdadeiro culpado é Sartana, o suposto cúmplice de Steve. Apenas com o passar do tempo é que ele descobre que o verdadeiro autor do crime é uma importante figura local. Django e Sartana unem suas forças para puni-lo.",
+    "cast": [
+      "Tony Kendall",
+      "George Ardisson",
+      "José Torres",
+      "Bernard Farber",
+      "Adler Gray",
+      "Salvatore Billa",
+      "Fulvio Mingozzi",
+      "Augusto Pescarini",
+      "Mirella Pamphili",
+      "Claudio Trionfi",
+      "Teodoro Corrà",
+      "John Alvar",
+      "Tania Alvarado",
+      "Fortunato Arena",
+      "Calogero Azzaretto"
+    ],
+    "writers": [
+      "Pasquale Squitieri"
+    ],
+    "keywords": [
+      "bank robbery",
+      "spaghetti western",
+      "django",
+      "sartana"
+    ],
+    "countries": [
+      "Italy"
+    ],
+    "rating": 5.344,
+    "vote_count": 16,
     "poster_source": "TMDB"
   },
   {
@@ -14270,6 +15835,399 @@
     "poster_source": "TMDB"
   },
   {
+    "id": "yt-k9t212bsYmc",
+    "title": "El eco del miedo",
+    "original_title": "El eco del miedo",
+    "year": 2013,
+    "runtime": 77,
+    "genres": [
+      "Terror"
+    ],
+    "directors": [
+      "Sam Reyes"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 4625,
+    "poster": "https://image.tmdb.org/t/p/w342/ecIdypbXspz7jqP9Xeb1WKSjMe6.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "k9t212bsYmc",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "FFF | Películas",
+      "collection": "FFF | Películas",
+      "rights_evidence": "https://www.youtube.com/channel/UCcSJOBrq2QqYWvburfYirig/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "FFF | Películas",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 268871,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 77,
+    "tmdb_release_year": 2013,
+    "cast": [
+      "Sarah Nichols",
+      "Roberto Quijano",
+      "Andrea Baeza",
+      "Sol Pérez Pelayo",
+      "María José Cisneros",
+      "Francisco Saldaña",
+      "Vera Wilson",
+      "Susana Navarrete Gonzalez",
+      "Carlos Hugo Hoeflich"
+    ],
+    "writers": [
+      "Mario Pérez González"
+    ],
+    "keywords": [
+      "haunted house",
+      "haunting",
+      "dog"
+    ],
+    "countries": [
+      "Mexico"
+    ],
+    "rating": 5.5,
+    "vote_count": 6,
+    "poster_source": "TMDB"
+  },
+  {
+    "id": "yt-GDHunP4AnN4",
+    "title": "El manto de hiel",
+    "original_title": "El manto de hiel",
+    "year": 2014,
+    "runtime": 90,
+    "genres": [],
+    "directors": [
+      "Gustavo Corrado"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": true,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 5417,
+    "poster": "https://image.tmdb.org/t/p/w342/4hhccPeE97z7usRtrU6lI44vKBG.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "GDHunP4AnN4",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "Bigtime - Películas Gratis",
+      "collection": "Bigtime - Películas Gratis",
+      "rights_evidence": "https://www.youtube.com/channel/UCyX1EJhUlqNAEQeaOlZs1oQ/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "Bigtime - Películas Gratis",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 716346,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 97,
+    "tmdb_release_year": 2014,
+    "cast": [
+      "Margarita Molfino",
+      "William Prociuk",
+      "Daniel Di Biase",
+      "Gustavo Salgado",
+      "Alberto Suárez",
+      "Eduardo Iáccono"
+    ],
+    "countries": [
+      "Argentina"
+    ],
+    "rating": 3.5,
+    "vote_count": 4,
+    "poster_source": "TMDB"
+  },
+  {
+    "id": "yt-fbsAaQMNVLY",
+    "title": "El precio de la traición",
+    "original_title": "El precio de la traición",
+    "year": 2017,
+    "runtime": 90,
+    "genres": [
+      "Ação"
+    ],
+    "directors": [
+      "Alfredo Arellanos"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 5409,
+    "poster": "https://image.tmdb.org/t/p/w342/kBJgUJ2z6V7B1obaTkazshFa2hU.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "fbsAaQMNVLY",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "FFF | Películas",
+      "collection": "FFF | Películas",
+      "rights_evidence": "https://www.youtube.com/channel/UCcSJOBrq2QqYWvburfYirig/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "FFF | Películas",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 1065370,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 87,
+    "tmdb_release_year": 2017,
+    "cast": [
+      "Valentín Trujillo Jr.",
+      "Salvador Méndez",
+      "Iván Raya",
+      "Ulises Rocha",
+      "Adrián González",
+      "Norma Rodríguez",
+      "Joel Navarro",
+      "July Monrroy",
+      "Gorllet Rodríguez",
+      "Bertha Godoy"
+    ],
+    "writers": [
+      "Alfredo Arellanos"
+    ],
+    "countries": [
+      "Mexico"
+    ],
+    "poster_source": "TMDB"
+  },
+  {
+    "id": "yt-t8njyGiD0bA",
+    "title": "El retrato de ella",
+    "original_title": "El retrato de ella",
+    "year": 2022,
+    "runtime": 78,
+    "genres": [
+      "Thriller",
+      "Drama"
+    ],
+    "directors": [
+      "Fernanda Altamirano"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 4701,
+    "poster": "https://image.tmdb.org/t/p/w342/pilV3dE0O96gRlXj2ZdLFiHMdRH.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "t8njyGiD0bA",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "FFF | Películas",
+      "collection": "FFF | Películas",
+      "rights_evidence": "https://www.youtube.com/channel/UCcSJOBrq2QqYWvburfYirig/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "FFF | Películas",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 1293495,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 86,
+    "tmdb_release_year": 2022,
+    "cast": [
+      "Néstor Cantillana",
+      "Paulina Moreno",
+      "José Soza",
+      "Ana Burgos",
+      "Paula Zúñiga",
+      "Sebastián Salvo"
+    ],
+    "writers": [
+      "Fernanda Altamirano"
+    ],
+    "countries": [
+      "Chile"
+    ],
+    "poster_source": "TMDB"
+  },
+  {
+    "id": "yt--u_xEBCX1zM",
+    "title": "El Ser",
+    "original_title": "El Ser",
+    "year": 1982,
+    "runtime": 81,
+    "genres": [
+      "Terror",
+      "Drama"
+    ],
+    "directors": [
+      "Sebastià d'Arbó"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 4849,
+    "poster": "https://image.tmdb.org/t/p/w342/lnkQUgjBv3Zbc9ZlUdfUmY1GDAj.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "-u_xEBCX1zM",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "FFF | Películas",
+      "collection": "FFF | Películas",
+      "rights_evidence": "https://www.youtube.com/channel/UCcSJOBrq2QqYWvburfYirig/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "FFF | Películas",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 351918,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 77,
+    "tmdb_release_year": 1982,
+    "cast": [
+      "Mercedes Sampietro",
+      "Ramiro Oliveros",
+      "Narciso Ibáñez Menta",
+      "Sebastià d'Arbó",
+      "Asunción Vitoria",
+      "Jordi Serrat",
+      "Alfred Lucchetti",
+      "Víctor Israel",
+      "José Gras"
+    ],
+    "countries": [
+      "Italy",
+      "Spain"
+    ],
+    "rating": 6.3,
+    "vote_count": 3,
+    "poster_source": "TMDB"
+  },
+  {
+    "id": "yt-weoznLDMh40",
+    "title": "El último zombi",
+    "original_title": "El último zombi",
+    "year": 2021,
+    "runtime": 80,
+    "genres": [
+      "Terror"
+    ],
+    "directors": [
+      "Martín Basterretche"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 4801,
+    "poster": "https://image.tmdb.org/t/p/w342/eBpjllx3DfnLl1BhJlGj9foieNA.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "weoznLDMh40",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "FFF Películas Plus",
+      "collection": "FFF Películas Plus",
+      "rights_evidence": "https://www.youtube.com/channel/UC8M1uz09mHA1yqgYm6an0bA/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "FFF Películas Plus",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 708471,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 85,
+    "tmdb_release_year": 2021,
+    "cast": [
+      "Matías Desiderio",
+      "Tony Lestingi",
+      "Adriana Ferrer",
+      "Alexia Moyano",
+      "Clara Kovacic",
+      "Maia Francia",
+      "Francisco González Gil",
+      "Sofía Kali",
+      "Federico Aimetta",
+      "Gabriela Pastor",
+      "Luis Longhi",
+      "Mabel Campos",
+      "Marcelo Demarchi",
+      "Bruno Giacobbe"
+    ],
+    "writers": [
+      "Martín Basterretche",
+      "Melina Cherro"
+    ],
+    "countries": [
+      "Argentina"
+    ],
+    "rating": 6.6,
+    "vote_count": 7,
+    "poster_source": "TMDB"
+  },
+  {
     "id": "yt-ei_-CNsZ5nE",
     "title": "Ela Disse, Ele Disse",
     "original_title": "Ela Disse, Ele Disse",
@@ -14982,6 +16940,75 @@
     ],
     "rating": 4.1,
     "vote_count": 8,
+    "poster_source": "TMDB"
+  },
+  {
+    "id": "yt-Gl3emnQ8v7s",
+    "title": "Encontros Casuais",
+    "original_title": "Random Encounters",
+    "year": 2013,
+    "runtime": 91,
+    "genres": [
+      "Comédia"
+    ],
+    "directors": [
+      "Boris Undorf"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 5442,
+    "poster": "https://image.tmdb.org/t/p/w342/fRDy3pB5i70N3rQvwCKi8tyEJz5.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "Gl3emnQ8v7s",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "FFF Películas Plus",
+      "collection": "FFF Películas Plus",
+      "rights_evidence": "https://www.youtube.com/channel/UC8M1uz09mHA1yqgYm6an0bA/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "FFF Películas Plus",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 254170,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 94,
+    "tmdb_release_year": 2013,
+    "overview": "O que parece ser um encontro casual em um café leva a um romance completo, mas o casal deve lutar por seu relacionamento para sobreviver à loucura que é o show business.",
+    "cast": [
+      "Michael Rady",
+      "Meghan, Duquesa de Sussex",
+      "Abby Wathen",
+      "Sean Young",
+      "Deja Kreutzberg",
+      "Don Stark",
+      "Joshua LeBar",
+      "John Justice",
+      "Kenneth-Michael Glass",
+      "Sno E. Blac",
+      "Nate Barlow"
+    ],
+    "writers": [
+      "Nate Barlow"
+    ],
+    "countries": [
+      "United States"
+    ],
+    "rating": 5.071,
+    "vote_count": 21,
     "poster_source": "TMDB"
   },
   {
@@ -15723,6 +17750,70 @@
       "captions_available": true,
       "language_status": "DOCUMENTED"
     }
+  },
+  {
+    "id": "yt-OCXzpSd7PWc",
+    "title": "Estoy cansado de despertarme contigo",
+    "original_title": "Estoy cansado de despertarme contigo",
+    "year": 2022,
+    "runtime": 91,
+    "genres": [
+      "Romance"
+    ],
+    "directors": [
+      "Jesús Herrera Jaimes"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": true,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 5468,
+    "poster": "https://image.tmdb.org/t/p/w342/dr3HMFTl27KM0NdIrP6JuVAFhAR.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "OCXzpSd7PWc",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "Bigtime - Películas Gratis",
+      "collection": "Bigtime - Películas Gratis",
+      "rights_evidence": "https://www.youtube.com/channel/UCyX1EJhUlqNAEQeaOlZs1oQ/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "Bigtime - Películas Gratis",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 1074980,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 92,
+    "tmdb_release_year": 2022,
+    "cast": [
+      "Natalia Alanis",
+      "Lizzy Auna",
+      "Fernanda Basurto",
+      "Hernán Canto",
+      "Yolanda Corrales",
+      "Ernesto Siller",
+      "José Salof"
+    ],
+    "writers": [
+      "Jesús Herrera Jaimes"
+    ],
+    "countries": [
+      "Mexico"
+    ],
+    "rating": 2.0,
+    "vote_count": 1,
+    "poster_source": "TMDB"
   },
   {
     "id": "yt-bwsWJCjWLlE",
@@ -16917,6 +19008,91 @@
     "poster_source": "TMDB"
   },
   {
+    "id": "yt-orGqiYJxv_8",
+    "title": "Fearless Faith",
+    "original_title": "Fearless Faith",
+    "year": 2020,
+    "runtime": 93,
+    "genres": [
+      "Drama"
+    ],
+    "directors": [
+      "Kevin Rushing"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 5569,
+    "poster": "https://image.tmdb.org/t/p/w342/ce0FZXoRKwKgjEmD7zplemMP63p.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "orGqiYJxv_8",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "FFF | Películas",
+      "collection": "FFF | Películas",
+      "rights_evidence": "https://www.youtube.com/channel/UCcSJOBrq2QqYWvburfYirig/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "FFF | Películas",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 669396,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 92,
+    "tmdb_release_year": 2020,
+    "cast": [
+      "Erin Bethea",
+      "Jason Burkey",
+      "Ben Davies",
+      "Todd Terry",
+      "Deborah Tucker",
+      "Benjy Gaither",
+      "Chance Gibbs",
+      "Chris Alan Evans",
+      "Sean Morehead",
+      "Keith Rushing",
+      "Scott Fulmer",
+      "Ben Graham",
+      "Grace Cummings"
+    ],
+    "keywords": [
+      "post-traumatic stress disorder (ptsd)",
+      "nightmare",
+      "faith",
+      "hostage",
+      "pastor",
+      "trauma",
+      "grief",
+      "tragedy",
+      "foot chase",
+      "police officer",
+      "anger",
+      "rookie cop",
+      "intruder",
+      "christian film",
+      "shooting a police officer",
+      "police dispatch"
+    ],
+    "countries": [
+      "United States"
+    ],
+    "rating": 7.8,
+    "vote_count": 8,
+    "poster_source": "TMDB"
+  },
+  {
     "id": "yt-VYMUdcWgYfY",
     "title": "Federal",
     "original_title": "Federal",
@@ -17559,6 +19735,79 @@
     ],
     "rating": 4.2,
     "vote_count": 6,
+    "poster_source": "TMDB"
+  },
+  {
+    "id": "yt-FxZnMCOOX3s",
+    "title": "Forgiven",
+    "original_title": "Forgiven",
+    "year": 2016,
+    "runtime": 79,
+    "genres": [
+      "Drama",
+      "Thriller",
+      "Crime"
+    ],
+    "directors": [
+      "Kevan Otto"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 4732,
+    "poster": "https://image.tmdb.org/t/p/w342/jQv9bh01gvCVMjel0RWvEG9NIfu.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "FxZnMCOOX3s",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "FFF | Películas",
+      "collection": "FFF | Películas",
+      "rights_evidence": "https://www.youtube.com/channel/UCcSJOBrq2QqYWvburfYirig/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "FFF | Películas",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 680610,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 80,
+    "tmdb_release_year": 2016,
+    "cast": [
+      "Kevin Sorbo",
+      "Jenn Gotzon Chandler",
+      "Kelsey Sanders",
+      "Casey Fuller",
+      "Reegus Flenory",
+      "Maggie Schneider",
+      "Allee Sutton Hethcoat",
+      "Steve Flanigan",
+      "Renee LeeA Marsden",
+      "David G. Baker",
+      "Glenn Cartwright",
+      "Marie A. Garton",
+      "Ben Graham"
+    ],
+    "writers": [
+      "Kevan Otto",
+      "Lloyd S. Wagner"
+    ],
+    "countries": [
+      "United States"
+    ],
+    "rating": 2.8,
+    "vote_count": 9,
     "poster_source": "TMDB"
   },
   {
@@ -19116,6 +21365,130 @@
     "poster_source": "TMDB"
   },
   {
+    "id": "yt-A5EbOUI4jPQ",
+    "title": "Historias de vida",
+    "original_title": "Historias de vida",
+    "year": 1982,
+    "runtime": 74,
+    "genres": [
+      "Drama"
+    ],
+    "directors": [
+      "Adriana Contreras"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 4464,
+    "poster": "https://image.tmdb.org/t/p/w342/dJD8dcYmvyyFzYumrg56vpKoVoQ.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "A5EbOUI4jPQ",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "FFF Películas Plus",
+      "collection": "FFF Películas Plus",
+      "rights_evidence": "https://www.youtube.com/channel/UC8M1uz09mHA1yqgYm6an0bA/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "FFF Películas Plus",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 678044,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 70,
+    "tmdb_release_year": 1982,
+    "overview": "O maior show da Terra é a vida selvagem em ação. Explore algumas espécies animais desconhecidas e outras que são comuns o suficiente para viver entre nós, mas cujos comportamentos ainda podem nos surpreender.",
+    "countries": [
+      "Mexico"
+    ],
+    "rating": 5.7,
+    "vote_count": 3,
+    "poster_source": "TMDB"
+  },
+  {
+    "id": "yt-SUKU5mykXhQ",
+    "title": "Hope Dances",
+    "original_title": "Hope Dances",
+    "year": 2017,
+    "runtime": 90,
+    "genres": [
+      "Família",
+      "Drama"
+    ],
+    "directors": [
+      "Andrew Dillon"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 5398,
+    "poster": "https://image.tmdb.org/t/p/w342/yZB3Q0lim7fSZu8rcBSx2VPvClO.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "SUKU5mykXhQ",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "FFF | Películas",
+      "collection": "FFF | Películas",
+      "rights_evidence": "https://www.youtube.com/channel/UCcSJOBrq2QqYWvburfYirig/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "FFF | Películas",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 460886,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 90,
+    "tmdb_release_year": 2017,
+    "cast": [
+      "Michael Swan",
+      "Michael Cotter",
+      "Avarose Dillon",
+      "Sunny Doench",
+      "Karen Kahn",
+      "Astrid McWilliams",
+      "Sasha Desola",
+      "Gianna Gularte",
+      "Elaina Greenwalt"
+    ],
+    "writers": [
+      "Andrew Dillon"
+    ],
+    "keywords": [
+      "ballet dancer",
+      "softball"
+    ],
+    "countries": [
+      "United States"
+    ],
+    "rating": 7.1,
+    "vote_count": 7,
+    "poster_source": "TMDB"
+  },
+  {
     "id": "yt-lfcWNRJ8K2Y",
     "title": "#Horror",
     "original_title": "#Horror",
@@ -19188,6 +21561,89 @@
     ],
     "rating": 3.555,
     "vote_count": 199,
+    "poster_source": "TMDB"
+  },
+  {
+    "id": "yt-cqNU2plV_dM",
+    "title": "Horror em Alto Mar",
+    "original_title": "Shock Waves",
+    "year": 1977,
+    "runtime": 85,
+    "genres": [
+      "Terror",
+      "Ficção científica",
+      "Guerra"
+    ],
+    "directors": [
+      "Ken Wiederhorn"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 5081,
+    "poster": "https://image.tmdb.org/t/p/w342/ApYarwDS09ll1I1zZV9XFUe6aGe.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "cqNU2plV_dM",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "FFF | Películas",
+      "collection": "FFF | Películas",
+      "rights_evidence": "https://www.youtube.com/channel/UCcSJOBrq2QqYWvburfYirig/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "FFF | Películas",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 26680,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 85,
+    "tmdb_release_year": 1977,
+    "overview": "Um pescador encontra uma moça naufragando em um bote e ao resgatá-la, tenta colher alguma informação de como ela foi parar ali. Aos poucos sua memória vai lembrando os horrores que passou numa ilha, quando num passeio com outras pessoas no mar, sofreram um acidente, batendo o barco numa sucata de navio e tentaram socorro nessa ilha onde encontraram um hotel abandonado. Lá descobriram um comandante da SS que lhes contou sobre uma maldição com seus soldados usados em experiências científicas e que se tornaram zumbis assassinos.",
+    "cast": [
+      "Peter Cushing",
+      "John Carradine",
+      "Brooke Adams",
+      "Fred Buch",
+      "Jack Davidson",
+      "Luke Halpin",
+      "D.J. Sidney",
+      "Don Stott",
+      "Clarence Thomas",
+      "Talmadge Scott",
+      "Robert Miller",
+      "Gary J. Levinson",
+      "Sammy Graham",
+      "Preston White",
+      "Reid Finger"
+    ],
+    "writers": [
+      "Ken Pare",
+      "John Kent Harrison",
+      "Ken Wiederhorn"
+    ],
+    "keywords": [
+      "nazi",
+      "zombie",
+      "campy",
+      "deserted island"
+    ],
+    "countries": [
+      "United States"
+    ],
+    "rating": 4.829,
+    "vote_count": 149,
     "poster_source": "TMDB"
   },
   {
@@ -19268,6 +21724,79 @@
     "poster_source": "TMDB"
   },
   {
+    "id": "yt-STwuT45eabc",
+    "title": "I Accuse",
+    "original_title": "I Accuse",
+    "year": 2003,
+    "runtime": 86,
+    "genres": [
+      "Thriller",
+      "Cinema TV"
+    ],
+    "directors": [
+      "John Ketcham"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 5169,
+    "poster": "https://image.tmdb.org/t/p/w342/mGZPrMGSnoRJd8arXaSHJgLUQpb.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "STwuT45eabc",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "Bigtime - Películas Gratis",
+      "collection": "Bigtime - Películas Gratis",
+      "rights_evidence": "https://www.youtube.com/channel/UCyX1EJhUlqNAEQeaOlZs1oQ/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "Bigtime - Películas Gratis",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 73646,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 86,
+    "tmdb_release_year": 2003,
+    "cast": [
+      "Estella Warren",
+      "John Hannah",
+      "John Kapelos",
+      "Brad Grass",
+      "Andrea Menard",
+      "Aaron Pearl",
+      "Daniel MacDonald",
+      "Velvette Neumann",
+      "Meghan Gabruch",
+      "Chris Scott",
+      "Madison Dewalt",
+      "Ron Anderson",
+      "Trevor Roberts",
+      "Tim Henry",
+      "Lindi Edge"
+    ],
+    "writers": [
+      "Charles Wilkinson"
+    ],
+    "countries": [
+      "Canada"
+    ],
+    "rating": 5.636,
+    "vote_count": 33,
+    "poster_source": "TMDB"
+  },
+  {
     "id": "yt-81qGUaZylw4",
     "title": "Il marchese del Grillo",
     "original_title": "Il marchese del Grillo",
@@ -19343,6 +21872,82 @@
     ],
     "rating": 7.8,
     "vote_count": 509,
+    "poster_source": "TMDB"
+  },
+  {
+    "id": "yt-fcRCMELB6J4",
+    "title": "Il Trono di Fuoco",
+    "original_title": "Il Trono di Fuoco",
+    "year": 1983,
+    "runtime": 84,
+    "genres": [
+      "Ação",
+      "Aventura",
+      "Fantasia"
+    ],
+    "directors": [
+      "Franco Prosperi"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 5042,
+    "poster": "https://image.tmdb.org/t/p/w342/qV8m5h8yu04acTWL4OhdyexB2qQ.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "fcRCMELB6J4",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "FFF | Películas",
+      "collection": "FFF | Películas",
+      "rights_evidence": "https://www.youtube.com/channel/UCcSJOBrq2QqYWvburfYirig/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "FFF | Películas",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 157394,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 89,
+    "tmdb_release_year": 1983,
+    "cast": [
+      "Sabrina Siani",
+      "Pietro Torrisi",
+      "Harrison Muller Jr.",
+      "Beni Cardoso",
+      "Pietro Ceccarelli",
+      "Stefano Abbati",
+      "Roberto Lattanzio",
+      "Isarco Ravaioli",
+      "Rossana Canghiari"
+    ],
+    "writers": [
+      "Giuseppe Buricchi",
+      "Nino Marino"
+    ],
+    "keywords": [
+      "witch",
+      "princess",
+      "satan",
+      "warrior",
+      "sword and sorcery"
+    ],
+    "countries": [
+      "Italy"
+    ],
+    "rating": 4.7,
+    "vote_count": 15,
     "poster_source": "TMDB"
   },
   {
@@ -20878,6 +23483,76 @@
     "poster_source": "TMDB"
   },
   {
+    "id": "yt-9Zlc16Hl1Qc",
+    "title": "Kill Kane",
+    "original_title": "Kill Kane",
+    "year": 2016,
+    "runtime": 78,
+    "genres": [
+      "Thriller",
+      "Crime",
+      "Ação"
+    ],
+    "directors": [
+      "Adam Stephen Kelly"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 4661,
+    "poster": "https://image.tmdb.org/t/p/w342/4elGnq4Za9InwFD1C74BilKvBNg.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "9Zlc16Hl1Qc",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "Bigtime - Películas Gratis",
+      "collection": "Bigtime - Películas Gratis",
+      "rights_evidence": "https://www.youtube.com/channel/UCyX1EJhUlqNAEQeaOlZs1oQ/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "Bigtime - Películas Gratis",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 378092,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 77,
+    "tmdb_release_year": 2016,
+    "overview": "O mundo de um professor é despedaçado quando sua esposa e filhos são brutalmente assassinados nas mãos de uma gangue implacável. Deixado para morrer e sem ninguém a quem recorrer, ele toma as coisas em suas próprias mãos e vai às ruas em busca de justiça.",
+    "cast": [
+      "Vinnie Jones",
+      "Sean Cronin",
+      "Nicole Faraday",
+      "Sarah Alexandra Marks",
+      "Sebastian Street",
+      "Dan Richardson",
+      "Conor Boru",
+      "Benjamin Way"
+    ],
+    "writers": [
+      "Andrew Jones",
+      "Christian Sellers",
+      "Adam Stephen Kelly"
+    ],
+    "countries": [
+      "United Kingdom"
+    ],
+    "rating": 3.9,
+    "vote_count": 18,
+    "poster_source": "TMDB"
+  },
+  {
     "id": "yt-BNVWjnqL2Mg",
     "title": "King Arthur and the Knights of the Round Table",
     "original_title": "King Arthur and the Knights of the Round Table",
@@ -21101,6 +23776,89 @@
     "poster_source": "TMDB"
   },
   {
+    "id": "yt-YzdOt9PyEqg",
+    "title": "Komodo vs. Cobra",
+    "original_title": "Komodo vs. Cobra",
+    "year": 2005,
+    "runtime": 94,
+    "genres": [
+      "Terror",
+      "Ficção científica",
+      "Cinema TV"
+    ],
+    "directors": [
+      "Jim Wynorski"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 5669,
+    "poster": "https://image.tmdb.org/t/p/w342/2dLwpe18MC3nIF5MmkWuB8waba9.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "YzdOt9PyEqg",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "FFF | Películas",
+      "collection": "FFF | Películas",
+      "rights_evidence": "https://www.youtube.com/channel/UCcSJOBrq2QqYWvburfYirig/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "FFF | Películas",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 28509,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 94,
+    "tmdb_release_year": 2005,
+    "cast": [
+      "Michael Paré",
+      "Michelle Borth",
+      "Ryan McTavish",
+      "Renee Talbert",
+      "Jerri Manthey",
+      "Ted Monte",
+      "Glori-Anne Gilbert",
+      "Rene Rivera",
+      "John Henry Richardson",
+      "Rod McCary",
+      "Roark Critchlow",
+      "Paul Logan",
+      "Damian T. Raven",
+      "Chris Neville",
+      "Delpaneaux Wills"
+    ],
+    "writers": [
+      "Jim Wynorski",
+      "William Langlois"
+    ],
+    "keywords": [
+      "island",
+      "giant snake",
+      "scientist",
+      "giant animal",
+      "komodo dragon",
+      "cobra"
+    ],
+    "countries": [
+      "United States"
+    ],
+    "rating": 4.072,
+    "vote_count": 69,
+    "poster_source": "TMDB"
+  },
+  {
     "id": "yt-5_3OkiSnNhY",
     "title": "Krampus 2: O Retorno do Demônio",
     "original_title": "Krampus 2: The Devil Returns",
@@ -21252,6 +24010,74 @@
     ],
     "rating": 5.8,
     "vote_count": 4,
+    "poster_source": "TMDB"
+  },
+  {
+    "id": "yt-Fvlj17vyDL0",
+    "title": "La anunciada muerte de Willy Semler",
+    "original_title": "La anunciada muerte de Willy Semler",
+    "year": 2022,
+    "runtime": 75,
+    "genres": [
+      "Drama",
+      "Comédia"
+    ],
+    "directors": [
+      "Benjamin Rojo"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 4485,
+    "poster": "https://image.tmdb.org/t/p/w342/iqRyHXqJT89V01ks6EvWM7gR04j.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "Fvlj17vyDL0",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "FFF | Películas",
+      "collection": "FFF | Películas",
+      "rights_evidence": "https://www.youtube.com/channel/UCcSJOBrq2QqYWvburfYirig/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "FFF | Películas",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 987447,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 74,
+    "tmdb_release_year": 2022,
+    "cast": [
+      "Willy Semler",
+      "Jaime McManus",
+      "Francisca Rojo",
+      "Cuti Aste",
+      "Patrizio Gecele",
+      "Ale Farinelli"
+    ],
+    "writers": [
+      "Matías Celedón",
+      "Benjamin Rojo"
+    ],
+    "keywords": [
+      "cine chileno"
+    ],
+    "countries": [
+      "Chile"
+    ],
+    "rating": 2.0,
+    "vote_count": 1,
     "poster_source": "TMDB"
   },
   {
@@ -21493,6 +24319,67 @@
     "poster_source": "TMDB"
   },
   {
+    "id": "yt-Fft5L2tRqNA",
+    "title": "La guarida del lobo",
+    "original_title": "La guarida del lobo",
+    "year": 2019,
+    "runtime": 93,
+    "genres": [
+      "Thriller",
+      "Drama"
+    ],
+    "directors": [
+      "Alex Tossenberger"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": true,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 5591,
+    "poster": "https://image.tmdb.org/t/p/w342/F42doCWHjsTpA2mn6YH1tzmZk8.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "Fft5L2tRqNA",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "Bigtime - Películas Gratis",
+      "collection": "Bigtime - Películas Gratis",
+      "rights_evidence": "https://www.youtube.com/channel/UCyX1EJhUlqNAEQeaOlZs1oQ/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "Bigtime - Películas Gratis",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 591637,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 93,
+    "tmdb_release_year": 2019,
+    "cast": [
+      "Gastón Pauls",
+      "José Luis Gioia",
+      "Víctor Laplace"
+    ],
+    "writers": [
+      "Alex Tossenberger"
+    ],
+    "countries": [
+      "Argentina"
+    ],
+    "rating": 7.2,
+    "vote_count": 14,
+    "poster_source": "TMDB"
+  },
+  {
     "id": "yt-3A5dhMAQjII",
     "title": "La isla de la muerte",
     "original_title": "La isla de la muerte",
@@ -21642,6 +24529,79 @@
     "poster_source": "TMDB"
   },
   {
+    "id": "yt-lT_0bNVdL0c",
+    "title": "La mirada incendiada",
+    "original_title": "La mirada incendiada",
+    "year": 2021,
+    "runtime": 96,
+    "genres": [
+      "Drama"
+    ],
+    "directors": [
+      "Tatiana Gaviola"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 5730,
+    "poster": "https://image.tmdb.org/t/p/w342/opEjDQPlU9hwvZkTABdOnAtnaP.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "lT_0bNVdL0c",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "FFF | Películas",
+      "collection": "FFF | Películas",
+      "rights_evidence": "https://www.youtube.com/channel/UCcSJOBrq2QqYWvburfYirig/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "FFF | Películas",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 804239,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 102,
+    "tmdb_release_year": 2021,
+    "cast": [
+      "Juan Carlos Maldonado",
+      "Catalina Saavedra",
+      "Gonzalo Robles",
+      "María Izquierdo",
+      "Constanza Sepúlveda",
+      "Belén Herrera",
+      "Pascal Balart",
+      "Cristina Aburto",
+      "Estrella Ortiz",
+      "Claudio Valenzuela",
+      "Aldo Bernales",
+      "Vilma Verdejo",
+      "Lukas Vergara",
+      "Camilo Martínez Bley",
+      "Germán Diaz"
+    ],
+    "writers": [
+      "Pablo Paredes"
+    ],
+    "keywords": [
+      "pinochet regime"
+    ],
+    "countries": [
+      "Chile"
+    ],
+    "poster_source": "TMDB"
+  },
+  {
     "id": "yt-eiKCueRIJ5s",
     "title": "La noche del hermano",
     "original_title": "La noche del hermano",
@@ -21712,6 +24672,74 @@
     ],
     "rating": 4.4,
     "vote_count": 9,
+    "poster_source": "TMDB"
+  },
+  {
+    "id": "yt-EQh-2sKAPmA",
+    "title": "La noche más fría",
+    "original_title": "La noche más fría",
+    "year": 2017,
+    "runtime": 87,
+    "genres": [
+      "Drama"
+    ],
+    "directors": [
+      "Cristian Tapia Marchiori"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 5242,
+    "poster": "https://image.tmdb.org/t/p/w342/mmlaUzqO7wtoFc0OlqfFvma1xFW.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "EQh-2sKAPmA",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "Bigtime - Películas Gratis",
+      "collection": "Bigtime - Películas Gratis",
+      "rights_evidence": "https://www.youtube.com/channel/UCyX1EJhUlqNAEQeaOlZs1oQ/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "Bigtime - Películas Gratis",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 618095,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 84,
+    "tmdb_release_year": 2017,
+    "cast": [
+      "Juan Palomino",
+      "Esteban Masturini",
+      "Sergio Dioguardi",
+      "Alejandro Fiore",
+      "Sergio Surracco",
+      "Celeste Gerez",
+      "Daniel Valenzuela",
+      "Pablo Pinto",
+      "Mariano Cáceres",
+      "Tomás Baillie",
+      "Sergio Podeley"
+    ],
+    "writers": [
+      "Cristian Tapia Marchiori"
+    ],
+    "countries": [
+      "Argentina"
+    ],
+    "rating": 8.0,
+    "vote_count": 1,
     "poster_source": "TMDB"
   },
   {
@@ -22081,6 +25109,88 @@
     ],
     "rating": 6.136,
     "vote_count": 33,
+    "poster_source": "TMDB"
+  },
+  {
+    "id": "yt-FXlIzrQVmaQ",
+    "title": "Las 7 magnificas",
+    "original_title": "Las 7 magnificas",
+    "year": 1966,
+    "runtime": 100,
+    "genres": [
+      "Faroeste",
+      "Aventura",
+      "Romance",
+      "Drama"
+    ],
+    "directors": [
+      "Gianfranco Parolini",
+      "Sidney W. Pink",
+      "Rudolf Zehetgruber"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 5985,
+    "poster": "https://image.tmdb.org/t/p/w342/617O5BrhVtTIWW5wzMORYQL1dcF.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "FXlIzrQVmaQ",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "FFF | Películas",
+      "collection": "FFF | Películas",
+      "rights_evidence": "https://www.youtube.com/channel/UCcSJOBrq2QqYWvburfYirig/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "FFF | Películas",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 95403,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 104,
+    "tmdb_release_year": 1966,
+    "cast": [
+      "Anne Baxter",
+      "Maria Perschy",
+      "Gustavo Rojo",
+      "Rossella Como",
+      "Christa Linder",
+      "Adriana Ambesi",
+      "Luis Prendes",
+      "Mara Cruz",
+      "Perla Cristal",
+      "María Mahor",
+      "Fernando Hilbeck",
+      "Reginald Gillam",
+      "José Luis Bayonas",
+      "Ben Tatar",
+      "John Clark"
+    ],
+    "keywords": [
+      "apache nation",
+      "desert",
+      "wagon train"
+    ],
+    "countries": [
+      "Spain",
+      "Liechtenstein",
+      "Austria",
+      "Italy"
+    ],
+    "rating": 7.6,
+    "vote_count": 5,
     "poster_source": "TMDB"
   },
   {
@@ -22793,6 +25903,171 @@
     "poster_source": "TMDB"
   },
   {
+    "id": "yt-Lsb2EyKDAQE",
+    "title": "Linha de Frente",
+    "original_title": "Homefront",
+    "year": 2013,
+    "runtime": 93,
+    "genres": [
+      "Ação",
+      "Thriller"
+    ],
+    "directors": [
+      "Gary Fleder"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 5585,
+    "poster": "https://image.tmdb.org/t/p/w342/eDkJozkyJ2izomuyeo0H4tSGpVd.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "Lsb2EyKDAQE",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "FFF Películas Plus",
+      "collection": "FFF Películas Plus",
+      "rights_evidence": "https://www.youtube.com/channel/UC8M1uz09mHA1yqgYm6an0bA/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "FFF Películas Plus",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 204082,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 100,
+    "tmdb_release_year": 2013,
+    "overview": "Phil Broker é um ex-agente do Departamento de Combate a Narcóticos, nos Estados Unidos. Tentando escapar de seu passado, ele se muda para uma tranquila cidade do interior. Com o tempo, percebe que a comunidade não é tão pacata assim e terá que enfrentar um grupo de traficantes liderados por Gator.",
+    "cast": [
+      "Jason Statham",
+      "James Franco",
+      "Izabela Vidovic",
+      "Kate Bosworth",
+      "Marcus Hester",
+      "Clancy Brown",
+      "Winona Ryder",
+      "Omar Benson Miller",
+      "Rachelle Lefevre",
+      "Frank Grillo",
+      "Chuck Zito",
+      "Pruitt Taylor Vince",
+      "Linds Edwards",
+      "Austin Craig",
+      "Owen Harn"
+    ],
+    "writers": [
+      "Sylvester Stallone"
+    ],
+    "keywords": [
+      "drug dealer",
+      "daughter",
+      "based on novel or book",
+      "police",
+      "parent child relationship",
+      "police operation",
+      "ex-cop",
+      "bayou",
+      "rural area",
+      "undercover cop",
+      "drug dealing",
+      "motorcycle gang",
+      "drugs",
+      "revenge motive",
+      "father and daughter"
+    ],
+    "countries": [
+      "United States"
+    ],
+    "rating": 6.936,
+    "vote_count": 4062,
+    "poster_source": "TMDB"
+  },
+  {
+    "id": "yt-loYuCIiawH8",
+    "title": "Lo siniestro",
+    "original_title": "Lo siniestro",
+    "year": 2009,
+    "runtime": 85,
+    "genres": [
+      "Terror",
+      "Mistério"
+    ],
+    "directors": [
+      "Sergio Mazurek"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 5092,
+    "poster": "https://image.tmdb.org/t/p/w342/sXKLBD0tFMAjNuCGLbwBFnRZnkV.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "loYuCIiawH8",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "FFF Películas Plus",
+      "collection": "FFF Películas Plus",
+      "rights_evidence": "https://www.youtube.com/channel/UC8M1uz09mHA1yqgYm6an0bA/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "FFF Películas Plus",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 414145,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 88,
+    "tmdb_release_year": 2009,
+    "cast": [
+      "Paula Siero",
+      "Luis Ziembrowski",
+      "Mario Alarcón",
+      "Laura Bove",
+      "Carlos Echevarría",
+      "Luciana Ligorio",
+      "Camilo Parodi",
+      "Fito Pérez",
+      "Morena Brucoli",
+      "Sergio Mazurek",
+      "Julio Bambill",
+      "Eloisa Tarruella",
+      "Carlos Berraymundo",
+      "Susana Beltrán",
+      "Rubén Vladimisqui"
+    ],
+    "writers": [
+      "Demián Rugna",
+      "Sergio Mazurek"
+    ],
+    "countries": [
+      "Argentina"
+    ],
+    "rating": 4.3,
+    "vote_count": 3,
+    "poster_source": "TMDB"
+  },
+  {
     "id": "yt-4Yljo6shew4",
     "title": "Lola Colt",
     "original_title": "Lola Colt",
@@ -22868,6 +26143,74 @@
     "poster_source": "TMDB"
   },
   {
+    "id": "yt-0SKtNVGRKTg",
+    "title": "Los amores cobardes",
+    "original_title": "Los amores cobardes",
+    "year": 2018,
+    "runtime": 83,
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "directors": [
+      "Carmen Blanco"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 5000,
+    "poster": "https://image.tmdb.org/t/p/w342/3cUXpM4Z5WFPBRw5gj5ZVTzVXUv.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "0SKtNVGRKTg",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "FFF Películas Plus",
+      "collection": "FFF Películas Plus",
+      "rights_evidence": "https://www.youtube.com/channel/UC8M1uz09mHA1yqgYm6an0bA/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "FFF Películas Plus",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 529218,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 92,
+    "tmdb_release_year": 2018,
+    "cast": [
+      "Blanca Parés",
+      "Ignacio Montes",
+      "Anna Coll Miller",
+      "Tusti de las Heras",
+      "Agustín Otón",
+      "David Mora",
+      "Alejandro Vergara"
+    ],
+    "writers": [
+      "Carmen Blanco"
+    ],
+    "keywords": [
+      "romance"
+    ],
+    "countries": [
+      "Spain"
+    ],
+    "rating": 5.5,
+    "vote_count": 27,
+    "poster_source": "TMDB"
+  },
+  {
     "id": "yt-xnhJS4C-w9o",
     "title": "Los Fabulosos Ma' Mejores",
     "original_title": "Los Fabulosos Ma' Mejores",
@@ -22930,6 +26273,79 @@
     ],
     "rating": 5.0,
     "vote_count": 1,
+    "poster_source": "TMDB"
+  },
+  {
+    "id": "yt-OULvXJ1UOas",
+    "title": "Los rebeldes de Arizona",
+    "original_title": "Los rebeldes de Arizona",
+    "year": 1970,
+    "runtime": 86,
+    "genres": [
+      "Faroeste"
+    ],
+    "directors": [
+      "José María Zabalza"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 5181,
+    "poster": "https://image.tmdb.org/t/p/w342/btspfpJWEkBfxZC5ENuLzexCB87.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "OULvXJ1UOas",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "FFF Películas Plus",
+      "collection": "FFF Películas Plus",
+      "rights_evidence": "https://www.youtube.com/channel/UC8M1uz09mHA1yqgYm6an0bA/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "FFF Películas Plus",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 107613,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 90,
+    "tmdb_release_year": 1970,
+    "cast": [
+      "Carlos Quiney",
+      "Claudia Gravy",
+      "Miguel de la Riva",
+      "Dyanik Zurakowska",
+      "José Truchado",
+      "Luis Induni",
+      "Enrique Navarro",
+      "Guillermo Méndez",
+      "César García",
+      "Javier de Rivera",
+      "Pilar Vela",
+      "Manuel Rojas",
+      "Ricardo Costa",
+      "Ramón Lillo",
+      "Carlos Lucas"
+    ],
+    "writers": [
+      "José María Zabalza"
+    ],
+    "countries": [
+      "Spain",
+      "Italy"
+    ],
+    "rating": 4.3,
+    "vote_count": 3,
     "poster_source": "TMDB"
   },
   {
@@ -23248,6 +26664,85 @@
       "captions_available": false,
       "language_status": "DOCUMENTED"
     }
+  },
+  {
+    "id": "yt-YJ2ZTGRmsLk",
+    "title": "Magma: Desastre Vulcânico",
+    "original_title": "Magma: Volcanic Disaster",
+    "year": 2006,
+    "runtime": 88,
+    "genres": [
+      "Ação",
+      "Thriller",
+      "Cinema TV"
+    ],
+    "directors": [
+      "Ian Gilmore"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 5256,
+    "poster": "https://image.tmdb.org/t/p/w342/m5PeIUdO32mqKlfR8VTpCTR7juK.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "YJ2ZTGRmsLk",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "FFF | Películas",
+      "collection": "FFF | Películas",
+      "rights_evidence": "https://www.youtube.com/channel/UCcSJOBrq2QqYWvburfYirig/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "FFF | Películas",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 68446,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 86,
+    "tmdb_release_year": 2006,
+    "overview": "Quando um especialista em vulcões se convence de que um desastre natural cataclísmico está prestes a acontecer, o vulcanologista Professor John Shepherd e seus alunos de pós-graduação acreditam que a recente atividade vulcânica inexplicável, já que todos os vulcões do mundo vão entrar em erupção e matar todos os seres vivos no planeta! Eles tentam convencer o governo de que sua teoria é verdadeira e não uma piada, ao mesmo tempo que tentam descobrir como pará-la antes que o tempo acabe!",
+    "cast": [
+      "Xander Berkeley",
+      "Amy Jo Johnson",
+      "Reiko Aylesworth",
+      "David O'Donnell",
+      "George R. Sheffey",
+      "Michael Durrell",
+      "Vlado Mihailov",
+      "Rushi Vidinliev",
+      "Valentin Ganev",
+      "Асен Блатечки",
+      "Jonas Talkington",
+      "Ryan Spike Dauner",
+      "Dessi Morales",
+      "Doug Dearth",
+      "Ekaterina Petrova"
+    ],
+    "keywords": [
+      "lava",
+      "volcano",
+      "burned alive",
+      "geologist",
+      "disaster movie"
+    ],
+    "countries": [
+      "United States"
+    ],
+    "rating": 6.4,
+    "vote_count": 56,
+    "poster_source": "TMDB"
   },
   {
     "id": "yt-P9x8npAztcI",
@@ -23780,6 +27275,83 @@
     "poster_source": "TMDB"
   },
   {
+    "id": "yt-2OJ0Wo2x-Jw",
+    "title": "Mega Cyclone",
+    "original_title": "Mega Cyclone",
+    "year": 2011,
+    "runtime": 92,
+    "genres": [
+      "Cinema TV",
+      "Ficção científica",
+      "Ação"
+    ],
+    "directors": [
+      "Sheldon Wilson"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 5517,
+    "poster": "https://image.tmdb.org/t/p/w342/zYT1ayJHcS8x0otYHJYZlr27Js.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "2OJ0Wo2x-Jw",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "FFF | Películas",
+      "collection": "FFF | Películas",
+      "rights_evidence": "https://www.youtube.com/channel/UCcSJOBrq2QqYWvburfYirig/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "FFF | Películas",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 105485,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 90,
+    "tmdb_release_year": 2011,
+    "cast": [
+      "David Sutcliffe",
+      "Mitch Pileggi",
+      "Brett Dier",
+      "Leah Cairns",
+      "Luisa d'Oliveira",
+      "Erica Cerra",
+      "Jon Mack",
+      "Cindy Busby",
+      "Reilly Dolman",
+      "Alex Zahara",
+      "Burkely Duffield"
+    ],
+    "writers": [
+      "David Ray",
+      "Sheldon Wilson"
+    ],
+    "keywords": [
+      "jupiter",
+      "hurricane",
+      "disaster",
+      "storm"
+    ],
+    "countries": [
+      "Canada"
+    ],
+    "rating": 5.3,
+    "vote_count": 68,
+    "poster_source": "TMDB"
+  },
+  {
     "id": "yt-bWu7JTobydY",
     "title": "Mega Lightning",
     "original_title": "Mega Lightning",
@@ -23852,6 +27424,83 @@
     ],
     "rating": 4.2,
     "vote_count": 19,
+    "poster_source": "TMDB"
+  },
+  {
+    "id": "yt-qBsAx2SOry0",
+    "title": "Memorial Valley Massacre",
+    "original_title": "Memorial Valley Massacre",
+    "year": 1988,
+    "runtime": 88,
+    "genres": [
+      "Terror",
+      "Thriller"
+    ],
+    "directors": [
+      "Robert C. Hughes"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 5280,
+    "poster": "https://image.tmdb.org/t/p/w342/tYPUNAXPKScLdlrhd0snN7AnBam.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "qBsAx2SOry0",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "FFF | Películas",
+      "collection": "FFF | Películas",
+      "rights_evidence": "https://www.youtube.com/channel/UCcSJOBrq2QqYWvburfYirig/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "FFF | Películas",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 85170,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 93,
+    "tmdb_release_year": 1988,
+    "cast": [
+      "John Kerry",
+      "Mark Mears",
+      "John Caso",
+      "Lesa Lee",
+      "Jimmy Justice",
+      "William Smith",
+      "Cameron Mitchell",
+      "Karen Russell",
+      "Linda Honeyman",
+      "Lyvingston Holmes",
+      "Leon Martell",
+      "Mark Caso",
+      "Charles Douglass",
+      "Christina Sullivan",
+      "Erin O'Leary"
+    ],
+    "writers": [
+      "Robert C. Hughes",
+      "George Frances Skrow"
+    ],
+    "keywords": [
+      "slasher"
+    ],
+    "countries": [
+      "United States"
+    ],
+    "rating": 4.207,
+    "vote_count": 41,
     "poster_source": "TMDB"
   },
   {
@@ -24541,6 +28190,82 @@
     "poster_source": "TMDB"
   },
   {
+    "id": "yt-jFOcOKDgvQ0",
+    "title": "Miracle on Christmas",
+    "original_title": "Miracle on Christmas",
+    "year": 2020,
+    "runtime": 87,
+    "genres": [
+      "Família",
+      "Cinema TV",
+      "Drama"
+    ],
+    "directors": [
+      "Thomas Bonifield"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 5232,
+    "poster": "https://image.tmdb.org/t/p/w342/nrexnuJCY7bpsDYV3zRrqouCUGE.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "jFOcOKDgvQ0",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "FFF | Películas",
+      "collection": "FFF | Películas",
+      "rights_evidence": "https://www.youtube.com/channel/UCcSJOBrq2QqYWvburfYirig/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "FFF | Películas",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 769255,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 87,
+    "tmdb_release_year": 2020,
+    "cast": [
+      "Erin Bethea",
+      "Jason Burkey",
+      "Brett Varvel",
+      "Micah Lynn Hanson",
+      "Kimberly Cruchon Brooks",
+      "James Pilachowski",
+      "Lily Bowen",
+      "Justin Mane",
+      "Ethan Mathias",
+      "Brayden Eaton",
+      "Christy Edwards",
+      "Anthony Gainey Jr.",
+      "Mike McDaniel",
+      "Jacqueline Yunez"
+    ],
+    "writers": [
+      "Thomas Bonifield"
+    ],
+    "keywords": [
+      "christmas"
+    ],
+    "countries": [
+      "United States"
+    ],
+    "rating": 5.2,
+    "vote_count": 5,
+    "poster_source": "TMDB"
+  },
+  {
     "id": "yt-e4LSfuUT4kM",
     "title": "Missing Persons",
     "original_title": "Missing Persons",
@@ -25037,6 +28762,82 @@
     "poster_source": "TMDB"
   },
   {
+    "id": "yt-0md14v2rtpk",
+    "title": "My Father's Will",
+    "original_title": "My Father's Will",
+    "year": 2009,
+    "runtime": 88,
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "directors": [
+      "Fred Manocherian"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 5254,
+    "poster": "https://image.tmdb.org/t/p/w342/a468kzjBqeMcui1NXqTVAoRr7Li.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "0md14v2rtpk",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "FFF Películas Plus",
+      "collection": "FFF Películas Plus",
+      "rights_evidence": "https://www.youtube.com/channel/UC8M1uz09mHA1yqgYm6an0bA/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "FFF Películas Plus",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 90679,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 88,
+    "tmdb_release_year": 2009,
+    "cast": [
+      "Victor Alfieri",
+      "Ione Skye",
+      "Gerry Bamman",
+      "Ivo Velon",
+      "Michael Boatman",
+      "Meredith Patterson",
+      "Ron Silver",
+      "Dierdre Friel",
+      "Sarah Steele",
+      "Talia Shire",
+      "William Wise",
+      "Kelly Sullivan",
+      "María Cellario",
+      "Ed Setrakian",
+      "Shabazz Ray"
+    ],
+    "writers": [
+      "Fred Manocherian"
+    ],
+    "keywords": [
+      "inheritance"
+    ],
+    "countries": [
+      "United States"
+    ],
+    "rating": 4.9,
+    "vote_count": 18,
+    "poster_source": "TMDB"
+  },
+  {
     "id": "yt-T-p2eEEiD1k",
     "title": "My First Movie",
     "original_title": "My First Movie",
@@ -25274,6 +29075,49 @@
     "poster_source": "TMDB"
   },
   {
+    "id": "yt-kMSY1ZVAODc",
+    "title": "Nada é Impossível",
+    "original_title": "Nothing Is Impossible",
+    "year": 2022,
+    "runtime": 93,
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "directors": [],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 5602,
+    "poster": "https://image.tmdb.org/t/p/w342/fGwAcHTqCT54aqcNxW64lCGhQ10.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "kMSY1ZVAODc",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "FFF | Películas",
+      "collection": "FFF | Películas",
+      "rights_evidence": "https://www.youtube.com/channel/UCcSJOBrq2QqYWvburfYirig/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "FFF | Películas",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 1061089,
+    "tmdb_metadata_status": "UNMATCHED"
+  },
+  {
     "id": "yt-CRS8ud0NPEo",
     "title": "Natal Para Cachorro",
     "original_title": "A Doggone Christmas",
@@ -25346,6 +29190,96 @@
     ],
     "rating": 4.4,
     "vote_count": 12,
+    "poster_source": "TMDB"
+  },
+  {
+    "id": "yt-lmGjP_2Mu20",
+    "title": "Navio da Morte",
+    "original_title": "Death Ship",
+    "year": 1980,
+    "runtime": 86,
+    "genres": [
+      "Terror",
+      "Mistério",
+      "Thriller"
+    ],
+    "directors": [
+      "Alvin Rakoff"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 5145,
+    "poster": "https://image.tmdb.org/t/p/w342/w5FDs2a7MLuwDJPQWbVbYrL2NJy.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "lmGjP_2Mu20",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "FFF | Películas",
+      "collection": "FFF | Películas",
+      "rights_evidence": "https://www.youtube.com/channel/UCcSJOBrq2QqYWvburfYirig/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "FFF | Películas",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 31703,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 91,
+    "tmdb_release_year": 1980,
+    "overview": "Nas tranquilas águas do Mar das Caraíbas um cruzeiro de luxo se vê perseguido por um estranho navio, resultando em uma forte colisão. Não existe escapatória para o terrível pesadelo que se forma no meio de um crescente pânico. Não existe lugar algum onde possam se esconder. Enquanto o barco se dirige para um destino desconhecido, os sobreviventes percebem que esse misterioso navio parece destroçar a todos de forma espantosa.",
+    "cast": [
+      "George Kennedy",
+      "Richard Crenna",
+      "Nick Mancuso",
+      "Sally Ann Howes",
+      "Kate Reid",
+      "Victoria Burgoyne",
+      "Jennifer McKinney",
+      "Danny Higham",
+      "Saul Rubinek",
+      "Murray Cruchley",
+      "Doug Smith",
+      "Anthony Sherwood",
+      "Andrew Semple",
+      "Adolf Hitler"
+    ],
+    "writers": [
+      "John Robins",
+      "Jack Hill",
+      "David P. Lewis"
+    ],
+    "keywords": [
+      "rescue",
+      "ship",
+      "nazi",
+      "ocean",
+      "shipwreck",
+      "possession",
+      "ghost ship",
+      "slasher",
+      "demon",
+      "blood shower",
+      "canuxploitation"
+    ],
+    "countries": [
+      "Canada",
+      "United Kingdom"
+    ],
+    "rating": 5.078,
+    "vote_count": 174,
     "poster_source": "TMDB"
   },
   {
@@ -25693,6 +29627,87 @@
     "poster_source": "TMDB"
   },
   {
+    "id": "yt-Wq8ZuSfn-_g",
+    "title": "O Ataque das Cobras",
+    "original_title": "Rattlers",
+    "year": 1976,
+    "runtime": 78,
+    "genres": [
+      "Terror"
+    ],
+    "directors": [
+      "John McCauley"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "pt"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "pt": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 4700,
+    "poster": "https://image.tmdb.org/t/p/w342/uZeOL9ugk7Mo0c6FV0vchTBaxxt.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "Wq8ZuSfn-_g",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "FFF Português",
+      "collection": "FFF Português",
+      "rights_evidence": "https://www.youtube.com/channel/UCu1QQgFes835OBk8bQifwRg/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "FFF Português",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 112481,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 82,
+    "tmdb_release_year": 1976,
+    "overview": "Um grande número de cascavéis quimicamente alteradas são as terríveis assassinas neste filme.  Sam Parkinson, um notável herpetologista, investiga uma série de estranhas mortes em uma cidadezinha próxima ao deserto de Mojave, Estados Unidos. Acaba descobrindo que os répteis foram infectados por um misterioso gás disseminado no deserto pelos militares.",
+    "cast": [
+      "Sam Chew Jr.",
+      "Elisabeth Chauvet",
+      "Dan Priest",
+      "Ronald Gold",
+      "Al Dunlap",
+      "Dan Balentine",
+      "Gary Van Ormand",
+      "Darwin Joston",
+      "Tony Ballen",
+      "Celia Milius",
+      "Scott McCartor",
+      "Eric Lawson",
+      "Richard Lockmiller",
+      "Cary J. Pitts",
+      "Jo Jordan"
+    ],
+    "writers": [
+      "Jerry Golding",
+      "John McCauley"
+    ],
+    "keywords": [
+      "snake",
+      "investigation",
+      "animal attack",
+      "rattlesnake",
+      "nerve gas"
+    ],
+    "countries": [
+      "United States"
+    ],
+    "rating": 4.2,
+    "vote_count": 30,
+    "poster_source": "TMDB"
+  },
+  {
     "id": "yt-v-LQrjhusQ0",
     "title": "O Ataque do Tubarão de 5 Cabeças",
     "original_title": "5-Headed Shark Attack",
@@ -26001,6 +30016,91 @@
       "captions_available": false,
       "language_status": "DOCUMENTED"
     }
+  },
+  {
+    "id": "yt-hSWtfyYLuis",
+    "title": "O Camisa 5",
+    "original_title": "The 5th Quarter",
+    "year": 2010,
+    "runtime": 98,
+    "genres": [
+      "Drama"
+    ],
+    "directors": [
+      "Rick Bieber"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": true,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 5876,
+    "poster": "https://image.tmdb.org/t/p/w342/39ivOW4sMk1n5KQK4F8bXaR1WQa.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "hSWtfyYLuis",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "Bigtime - Películas Cristianas",
+      "collection": "Bigtime - Películas Cristianas",
+      "rights_evidence": "https://www.youtube.com/channel/UC-V30NY-OSlc15Th2aGk2dg/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "Bigtime - Películas Cristianas",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 59728,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 97,
+    "tmdb_release_year": 2010,
+    "overview": "Competindo pela escola Wake Forest, Jon Abbate dedica todas as suas vitórias no futebol americano ao seu irmão falecido, Luke.",
+    "cast": [
+      "Aidan Quinn",
+      "Andie MacDowell",
+      "Ryan Merriman",
+      "Michael Harding",
+      "Stacy Earl",
+      "Matt McGrath",
+      "Jillian Batherson",
+      "Anessa Ramsey",
+      "Sammy Nagi Njuguna",
+      "Stefan Guy",
+      "Micah Andrews",
+      "Mandy Manis",
+      "Josh Smith",
+      "Jason Drago"
+    ],
+    "writers": [
+      "Rick Bieber"
+    ],
+    "keywords": [
+      "sports",
+      "funeral",
+      "prayer",
+      "loss of loved one",
+      "gymnasium",
+      "american football",
+      "biography",
+      "based on true story",
+      "coach",
+      "family relationships",
+      "car accident"
+    ],
+    "countries": [
+      "United States"
+    ],
+    "rating": 5.5,
+    "vote_count": 31,
+    "poster_source": "TMDB"
   },
   {
     "id": "yt-w6Sigi1bKLw",
@@ -27568,6 +31668,94 @@
     "poster_source": "TMDB"
   },
   {
+    "id": "yt-O6TC_Evm9o4",
+    "title": "O Homem do Gelo",
+    "original_title": "Iceman",
+    "year": 1984,
+    "runtime": 91,
+    "genres": [
+      "Ficção científica"
+    ],
+    "directors": [
+      "Fred Schepisi"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 5463,
+    "poster": "https://image.tmdb.org/t/p/w342/dDb71SBRToy3WFDlE8DE1qtFg3J.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "O6TC_Evm9o4",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "FFF Películas Plus",
+      "collection": "FFF Películas Plus",
+      "rights_evidence": "https://www.youtube.com/channel/UC8M1uz09mHA1yqgYm6an0bA/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "FFF Películas Plus",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 24749,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 100,
+    "tmdb_release_year": 1984,
+    "overview": "O antropologo Stanley Shephard (Hutton) é levado ao artico quando pesquisadores descobrem o corpo congelado de um homem das cavernas em um bloco de gelo de 40.000 anos. Os cientistas conseguem reanimar o homem e o colocam em um ambiente artificial, simulado, para o estudar. Shephard trabalha para fazer contato com o homem, e passa a chama-lo de \"Charlie\". Shephard então tera de lutar para proteger seu novo amigo dos cientistas.",
+    "cast": [
+      "Timothy Hutton",
+      "Lindsay Crouse",
+      "John Lone",
+      "Josef Sommer",
+      "David Strathairn",
+      "James Tolkan",
+      "Danny Glover",
+      "Richard Monette",
+      "Amelia Hall",
+      "Philip Akin",
+      "Stephen E. Miller",
+      "David Petersen",
+      "Judith Berlin",
+      "Paul Batten",
+      "Lovie Eli"
+    ],
+    "writers": [
+      "Chip Proser",
+      "John Drimmer"
+    ],
+    "keywords": [
+      "cold",
+      "language barrier",
+      "glacier",
+      "arctic polar circle region",
+      "anthropology",
+      "prehistory",
+      "cavemen",
+      "anthropologist",
+      "frozen alive",
+      "discovery",
+      "neanderthal",
+      "biosphere"
+    ],
+    "countries": [
+      "United States"
+    ],
+    "rating": 6.197,
+    "vote_count": 152,
+    "poster_source": "TMDB"
+  },
+  {
     "id": "yt-qEKEYgPxwyQ",
     "title": "O Homem Mascarado",
     "original_title": "El Mascarado Massacre",
@@ -27780,6 +31968,90 @@
       "captions_available": false,
       "language_status": "DOCUMENTED"
     }
+  },
+  {
+    "id": "yt-OX5Vn2WFgIg",
+    "title": "O Juramento",
+    "original_title": "The Oath",
+    "year": 2018,
+    "runtime": 91,
+    "genres": [
+      "Comédia",
+      "Thriller"
+    ],
+    "directors": [
+      "Ike Barinholtz"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 5451,
+    "poster": "https://image.tmdb.org/t/p/w342/oPkw4LPWCuJSigzUZBvCrEYERDo.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "OX5Vn2WFgIg",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "FFF | Películas",
+      "collection": "FFF | Películas",
+      "rights_evidence": "https://www.youtube.com/channel/UCcSJOBrq2QqYWvburfYirig/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "FFF | Películas",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 520596,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 93,
+    "tmdb_release_year": 2018,
+    "overview": "O governo dos Estados Unidos requer que os cidadãos assinem um juramento patriótico no dia seguinte ao Dia de Ação de Graças. Chris (Ike Barinholtz) e Kai (Tiffany Haddish) são um casal que tem seu jantar de Ação de Graças destruído quando sua família, dividida por conta do juramento, transforma discussão política em violência.",
+    "cast": [
+      "Ike Barinholtz",
+      "Tiffany Haddish",
+      "Billy Magnussen",
+      "John Cho",
+      "Carrie Brownstein",
+      "Jon Barinholtz",
+      "Meredith Hagner",
+      "Chris Ellis",
+      "Nora Dunn",
+      "Priah Ferguson",
+      "Brian Guest",
+      "Henry Kaufman",
+      "Matt Corboy",
+      "Jay Duplass",
+      "Max Greenfield"
+    ],
+    "writers": [
+      "Ike Barinholtz"
+    ],
+    "keywords": [
+      "politics",
+      "holiday",
+      "loyalty",
+      "thanksgiving",
+      "interracial marriage",
+      "family",
+      "race",
+      "black friday"
+    ],
+    "countries": [
+      "United States"
+    ],
+    "rating": 5.638,
+    "vote_count": 112,
+    "poster_source": "TMDB"
   },
   {
     "id": "yt-je-_M9C8Yo4",
@@ -29341,6 +33613,63 @@
     }
   },
   {
+    "id": "yt-c8K2UqVCg9g",
+    "title": "O Reino Perdido do Leão",
+    "original_title": "The Lost Lion Kingdom",
+    "year": 2019,
+    "runtime": 74,
+    "genres": [
+      "Animação"
+    ],
+    "directors": [
+      "Jason Wright"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "pt"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "pt": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 4434,
+    "poster": "https://image.tmdb.org/t/p/w342/eGMDjuLVacNKOi3oaqYr8RBWbJ3.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "c8K2UqVCg9g",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "FFF Português",
+      "collection": "FFF Português",
+      "rights_evidence": "https://www.youtube.com/channel/UCu1QQgFes835OBk8bQifwRg/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "FFF Português",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 893324,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 73,
+    "tmdb_release_year": 2019,
+    "overview": "O Reino do Leão está em perigo! Afas, o Rei dos Leões, envia seu filhote primogênito Samar e seu confidente de infância e companheiro de confiança, Tusha, ao espaço para salvar o reino da malvada tigresa Inala e sua travessa cacatua Bindi, que possuem um antigo poder capaz de destruir todo o Reino do  Leão.",
+    "cast": [
+      "KJ Schrock",
+      "Sarah Taylor"
+    ],
+    "writers": [
+      "BC Fourteen"
+    ],
+    "rating": 3.0,
+    "vote_count": 1,
+    "poster_source": "TMDB"
+  },
+  {
     "id": "yt-BmeJ7uOts7s",
     "title": "O Ritual: Presença Maligna",
     "original_title": "The Banishing",
@@ -29427,6 +33756,102 @@
     "poster_source": "TMDB"
   },
   {
+    "id": "yt-rICoe0VMAXM",
+    "title": "O Segredo da Cabana",
+    "original_title": "The Cabin in the Woods",
+    "year": 2012,
+    "runtime": 84,
+    "genres": [
+      "Terror",
+      "Mistério"
+    ],
+    "directors": [
+      "Drew Goddard"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 5026,
+    "poster": "https://image.tmdb.org/t/p/w342/raOYAZFVpWyL9teEzLDEwtP8lm9.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "rICoe0VMAXM",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "FFF | Películas",
+      "collection": "FFF | Películas",
+      "rights_evidence": "https://www.youtube.com/channel/UCcSJOBrq2QqYWvburfYirig/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "FFF | Películas",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 22970,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 95,
+    "tmdb_release_year": 2012,
+    "overview": "Cinco amigos fazem uma pausa em uma cabana remota, onde conseguem mais do que esperavam, descobrindo a verdade atrás da cabana na floresta.",
+    "cast": [
+      "Kristen Connolly",
+      "Fran Kranz",
+      "Chris Hemsworth",
+      "Jesse Williams",
+      "Anna Hutchison",
+      "Richard Jenkins",
+      "Bradley Whitford",
+      "Amy Acker",
+      "Brian J. White",
+      "Sigourney Weaver",
+      "Tim DeZarn",
+      "Tom Lenk",
+      "Greg Zach",
+      "Dan Payne",
+      "Jodelle Ferland"
+    ],
+    "writers": [
+      "Drew Goddard",
+      "Joss Whedon"
+    ],
+    "keywords": [
+      "halloween",
+      "giant snake",
+      "school party",
+      "motorcycle crash",
+      "abandoned house",
+      "woods",
+      "marijuana",
+      "cabin",
+      "apocalypse",
+      "zombie",
+      "werewolf",
+      "creature",
+      "cabin in the woods",
+      "video wall",
+      "speaker phone",
+      "young adult",
+      "college student",
+      "lovecraftian",
+      "everyone dies"
+    ],
+    "countries": [
+      "United States"
+    ],
+    "rating": 6.673,
+    "vote_count": 9045,
+    "poster_source": "TMDB"
+  },
+  {
     "id": "yt-hNLisRyGGOM",
     "title": "O Sequestro de Vitor",
     "original_title": "O Sequestro de Vitor",
@@ -29496,6 +33921,170 @@
       "captions_available": false,
       "language_status": "DOCUMENTED"
     }
+  },
+  {
+    "id": "yt-Tyh8ECdEGkY",
+    "title": "O Terror Final",
+    "original_title": "The Final Terror",
+    "year": 1983,
+    "runtime": 79,
+    "genres": [
+      "Terror"
+    ],
+    "directors": [
+      "Andrew Davis"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 4767,
+    "poster": "https://image.tmdb.org/t/p/w342/nQaY8o8LtdkSDUYzeyJ1CcHhh1J.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "Tyh8ECdEGkY",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "FFF | Películas",
+      "collection": "FFF | Películas",
+      "rights_evidence": "https://www.youtube.com/channel/UCcSJOBrq2QqYWvburfYirig/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "FFF | Películas",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 4288,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 82,
+    "tmdb_release_year": 1983,
+    "overview": "Sem saber, eles despertaram uma força desconhecida. Será que alguém conseguirá sobreviver?  Um grupo de amigos parte para o que se esperava serem férias com caminhadas, acampamentos e muita diversão, mas quando uma dona de casa do interior os encontra em seu território, a viagem se transforma em tudo, menos em férias.",
+    "cast": [
+      "John Friedrich",
+      "Adrian Zmed",
+      "Daryl Hannah",
+      "Ernest Harden Jr.",
+      "Lewis Smith",
+      "Rachel Ward",
+      "Akosua Busia",
+      "Joe Pantoliano",
+      "Mark Metcalf",
+      "Lori Butler",
+      "Cindy Harrell"
+    ],
+    "writers": [
+      "Ronald Shusett"
+    ],
+    "keywords": [
+      "summer camp",
+      "psychopath",
+      "river",
+      "forest",
+      "stalker",
+      "murder",
+      "camp",
+      "slasher",
+      "group of friends"
+    ],
+    "countries": [
+      "United States"
+    ],
+    "rating": 5.156,
+    "vote_count": 106,
+    "poster_source": "TMDB"
+  },
+  {
+    "id": "yt-VyayfgDiA6Q",
+    "title": "O Terror Pode Esperar",
+    "original_title": "Don't Open Till Christmas",
+    "year": 1984,
+    "runtime": 83,
+    "genres": [
+      "Thriller",
+      "Terror",
+      "Mistério"
+    ],
+    "directors": [
+      "Edmund Purdom"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 4959,
+    "poster": "https://image.tmdb.org/t/p/w342/s5RGuyBCEzcGfodgw2aROFn5a5p.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "VyayfgDiA6Q",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "FFF | Películas",
+      "collection": "FFF | Películas",
+      "rights_evidence": "https://www.youtube.com/channel/UCcSJOBrq2QqYWvburfYirig/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "FFF | Películas",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 84422,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 87,
+    "tmdb_release_year": 1984,
+    "cast": [
+      "Edmund Purdom",
+      "Alan Lake",
+      "Belinda Mayne",
+      "Gerry Sundquist",
+      "Mark Jones",
+      "Kelly Baker",
+      "Caroline Munro",
+      "Kevin Lloyd",
+      "Wendy Danvers",
+      "Nicholas Donnelly",
+      "Pat Astley",
+      "Laurence Harrington",
+      "Ken Halliwell",
+      "Ray Marioni",
+      "Ricky Kennedy"
+    ],
+    "writers": [
+      "Derek Ford"
+    ],
+    "keywords": [
+      "scotland yard",
+      "santa claus",
+      "investigation",
+      "dark comedy",
+      "gore",
+      "murder",
+      "christmas horror",
+      "christmas"
+    ],
+    "countries": [
+      "United Kingdom"
+    ],
+    "rating": 4.9,
+    "vote_count": 77,
+    "poster_source": "TMDB"
   },
   {
     "id": "yt--Bn1zrmWRsM",
@@ -29762,6 +34351,85 @@
     "poster_source": "TMDB"
   },
   {
+    "id": "yt-DjRsM0mo_T8",
+    "title": "O Último Voo",
+    "original_title": "Le Dernier Vol",
+    "year": 2009,
+    "runtime": 93,
+    "genres": [
+      "Aventura",
+      "Drama",
+      "Romance"
+    ],
+    "directors": [
+      "Karim Dridi"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 5553,
+    "poster": "https://image.tmdb.org/t/p/w342/Kdb4OmFsXW4kJ4W2Ls6Nz8gDff.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "DjRsM0mo_T8",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "FFF | Películas",
+      "collection": "FFF | Películas",
+      "rights_evidence": "https://www.youtube.com/channel/UCcSJOBrq2QqYWvburfYirig/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "FFF | Películas",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 37779,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 98,
+    "tmdb_release_year": 2009,
+    "overview": "Saara francês, 1933. Bill Lancaster, famoso piloto inglês, desaparece no deserto durante uma tentativa de record na travessia entre Londres e o Cabo. Sua esposa, a aviadora aventureira Marie Vallières de Beaumont (Marion Cotillard), tem uma única obsessão: encontrá-lo. Ao sobrevoar o deserto, a jovem é obrigada a aterrissar seu avião perto de um posto avançado de legionários franceses. O capitão Vincent Brosseau (Guillaume Marquet) a acolhe, mas se recusa a ajudá-la. Preocupado com as rebeliões tuaregs, o comando de Argel não autoriza o envio de ajuda. Confrontado com a determinação de Marie, o tenente Antoine Chauvet (Guillaume Canet) tenta dissuiadi-la da idéia de continuar sua busca desesperada em um local enorme e hostil como é o deserto. Nada funciona. Para continuar sua busca, ela se une a uma perigosa expedição pelos legionários em território Tuareg.",
+    "cast": [
+      "Marion Cotillard",
+      "Guillaume Canet",
+      "Guillaume Marquet",
+      "Fred Epaud",
+      "Saïdou Abatcha",
+      "Michaël Vander-Meiren",
+      "Nabil Imtital",
+      "Halimata Graille",
+      "Mohamed Kounda",
+      "Mohamed Ixa",
+      "Benaissa El Jirari",
+      "Hassan Foullane",
+      "Swann Arlaud"
+    ],
+    "writers": [
+      "Pascal Arnold",
+      "Karim Dridi"
+    ],
+    "keywords": [
+      "desert",
+      "aviator",
+      "1930s"
+    ],
+    "countries": [
+      "France"
+    ],
+    "rating": 5.0,
+    "vote_count": 58,
+    "poster_source": "TMDB"
+  },
+  {
     "id": "yt-2oPUv0Ur4sI",
     "title": "O Voo do Falcão",
     "original_title": "The Rising Hawk",
@@ -30002,6 +34670,86 @@
     ],
     "rating": 6.169,
     "vote_count": 77,
+    "poster_source": "TMDB"
+  },
+  {
+    "id": "yt-z3O9lrFmU3o",
+    "title": "Olhos Cinzentos",
+    "original_title": "Ojos Grises",
+    "year": 2018,
+    "runtime": 105,
+    "genres": [
+      "Ação",
+      "Ficção científica"
+    ],
+    "directors": [
+      "Santiago Ventura"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 6321,
+    "poster": "https://image.tmdb.org/t/p/w342/y1OkBSJZWCKSrMsT8JoHb31NuP.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "z3O9lrFmU3o",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "FFF | Películas",
+      "collection": "FFF | Películas",
+      "rights_evidence": "https://www.youtube.com/channel/UCcSJOBrq2QqYWvburfYirig/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "FFF | Películas",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 816741,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 100,
+    "tmdb_release_year": 2018,
+    "overview": "Uma garota tem a habilidade de ver em cores em um mundo distópico onde as pessoas só podem ver em preto e branco.",
+    "cast": [
+      "William Prociuk",
+      "Fernando Amaral",
+      "Cecilia Milano",
+      "Christian Zagia",
+      "Rafael Soliwoda",
+      "Fiorella Bottaioli",
+      "Natalia D'Alena",
+      "Néstor Guzzini",
+      "Augusto Mazzarelli",
+      "Germán Palacios",
+      "Adhemar Rubbo",
+      "Roberto Suárez",
+      "Bruno Acevedo"
+    ],
+    "writers": [
+      "Gonzalo Palermo",
+      "Santiago Ventura"
+    ],
+    "keywords": [
+      "drug addiction",
+      "archer",
+      "drug use",
+      "female protagonist",
+      "color blindness"
+    ],
+    "countries": [
+      "Uruguay"
+    ],
+    "rating": 5.8,
+    "vote_count": 66,
     "poster_source": "TMDB"
   },
   {
@@ -31325,6 +36073,108 @@
     "poster_source": "TMDB"
   },
   {
+    "id": "yt-7HBCJ2GeUNc",
+    "title": "Pânico no Lago",
+    "original_title": "Lake Placid",
+    "year": 1999,
+    "runtime": 81,
+    "genres": [
+      "Terror",
+      "Comédia",
+      "Ação",
+      "Ficção científica",
+      "Thriller"
+    ],
+    "directors": [
+      "Steve Miner"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 4874,
+    "poster": "https://image.tmdb.org/t/p/w342/f6RxmeFAENVzko7j2GmXCSwPcCu.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "7HBCJ2GeUNc",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "FFF | Películas",
+      "collection": "FFF | Películas",
+      "rights_evidence": "https://www.youtube.com/channel/UCcSJOBrq2QqYWvburfYirig/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "FFF | Películas",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 9825,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 82,
+    "tmdb_release_year": 1999,
+    "overview": "Depois da morte violenta de um navegador, o xerife de uma cidadezinha pede ajuda de um especialista em pesca e de uma paleontóloga, que têm de lidar com o aparecimento de um crocodilo imenso e extremamente agressivo que faz vítima atrás de vítima.",
+    "cast": [
+      "Bill Pullman",
+      "Bridget Fonda",
+      "Oliver Platt",
+      "Brendan Gleeson",
+      "Betty White",
+      "David James Lewis",
+      "Tim Dixon",
+      "Natassia Malthe",
+      "Mariska Hargitay",
+      "Meredith Salenger",
+      "Jed Rees",
+      "Richard Leacock",
+      "Jake T. Roberts",
+      "Warren Takeuchi",
+      "Ty Olsson"
+    ],
+    "writers": [
+      "David E. Kelley"
+    ],
+    "keywords": [
+      "sheriff",
+      "lake",
+      "diving",
+      "crocodile",
+      "animal attack",
+      "deputy",
+      "paleontologist",
+      "maine",
+      "decapitation",
+      "severed head",
+      "creature",
+      "scientist",
+      "campy",
+      "remote",
+      "tooth",
+      "bear attack",
+      "campfire",
+      "severed toe",
+      "torso cut in half",
+      "giant crocodile",
+      "crocodile attack",
+      "animal horror",
+      "b-horror"
+    ],
+    "countries": [
+      "United States"
+    ],
+    "rating": 5.966,
+    "vote_count": 1348,
+    "poster_source": "TMDB"
+  },
+  {
     "id": "yt-95j5MewcJH4",
     "title": "Pânico no Metrô",
     "original_title": "Метро",
@@ -32036,6 +36886,77 @@
     }
   },
   {
+    "id": "yt-I23JrmCDay0",
+    "title": "Plomo sobre Dallas",
+    "original_title": "Plomo sobre Dallas",
+    "year": 1970,
+    "runtime": 86,
+    "genres": [
+      "Faroeste",
+      "Ação"
+    ],
+    "directors": [
+      "José María Zabalza"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 5140,
+    "poster": "https://image.tmdb.org/t/p/w342/jfgi0Xrgr7k4c1nAEqPBTVYv7md.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "I23JrmCDay0",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "FFF | Películas",
+      "collection": "FFF | Películas",
+      "rights_evidence": "https://www.youtube.com/channel/UCcSJOBrq2QqYWvburfYirig/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "FFF | Películas",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 110694,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 88,
+    "tmdb_release_year": 1970,
+    "cast": [
+      "Carlos Quiney",
+      "Claudia Gravy",
+      "Luis Induni",
+      "José Truchado",
+      "Guillermo Méndez",
+      "Juan Cortés",
+      "Enrique Navarro",
+      "Javier de Rivera",
+      "José Marco",
+      "César García",
+      "Ricardo Costa",
+      "Manuel Rojas",
+      "Carlos Lucas"
+    ],
+    "writers": [
+      "José María Zabalza"
+    ],
+    "countries": [
+      "Spain"
+    ],
+    "rating": 4.5,
+    "vote_count": 2,
+    "poster_source": "TMDB"
+  },
+  {
     "id": "yt-cz7V5ayVx8g",
     "title": "Poder Além da Vida",
     "original_title": "Peaceful Warrior",
@@ -32192,6 +37113,76 @@
     ],
     "rating": 7.0,
     "vote_count": 63,
+    "poster_source": "TMDB"
+  },
+  {
+    "id": "yt-Uoo-g4orCgU",
+    "title": "Portaria 243",
+    "original_title": "Portaria 243",
+    "year": 2017,
+    "runtime": 75,
+    "genres": [
+      "Comédia",
+      "Drama"
+    ],
+    "directors": [
+      "Pablo Loureiros"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "pt"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "pt": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 4529,
+    "poster": "https://image.tmdb.org/t/p/w342/1StfMfRxY94qEwZSL5hSU6vBPdc.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "Uoo-g4orCgU",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "Europa Filmes",
+      "collection": "Europa Filmes",
+      "rights_evidence": "https://www.youtube.com/@europafilmes",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "Europa Filmes",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 490803,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 75,
+    "tmdb_release_year": 2017,
+    "overview": "Paulo é um porteiro que sonha em ser músico e vê a chance de realizar seu desejo quando conhece um cantor famoso. Um assassinato e uma paixão não correspondida, porém, colocam seu sonho e sua honestidade em xeque.",
+    "cast": [
+      "Renan Monteiro",
+      "Júlia Fajardo",
+      "Gabriel Sanches",
+      "Roberto Rowntree",
+      "Daniel Bauerfeldt",
+      "Ana Pérola",
+      "Edson Branco",
+      "Roberto Monzo",
+      "João Lamego",
+      "José Francês"
+    ],
+    "writers": [
+      "André Dias",
+      "Pablo Loureiros"
+    ],
+    "countries": [
+      "Brazil"
+    ],
+    "rating": 6.0,
+    "vote_count": 1,
     "poster_source": "TMDB"
   },
   {
@@ -32417,6 +37408,69 @@
     ],
     "rating": 4.4,
     "vote_count": 28,
+    "poster_source": "TMDB"
+  },
+  {
+    "id": "yt-aHvywvCiqpI",
+    "title": "Primero De Enero",
+    "original_title": "Primero De Enero",
+    "year": 2014,
+    "runtime": 85,
+    "genres": [
+      "Família",
+      "Drama"
+    ],
+    "directors": [
+      "Erika Bagnarello"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 5113,
+    "poster": "https://image.tmdb.org/t/p/w342/aKbCSLjw1Yf0rMIt7v3SVmwaPwf.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "aHvywvCiqpI",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "FFF | Películas",
+      "collection": "FFF | Películas",
+      "rights_evidence": "https://www.youtube.com/channel/UCcSJOBrq2QqYWvburfYirig/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "FFF | Películas",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 440557,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 85,
+    "tmdb_release_year": 2014,
+    "cast": [
+      "Víctor José Pintor",
+      "Paula Sánchez Ferry",
+      "Carlos Emilio Báez",
+      "Dominique Telemaque",
+      "Ximena Duque"
+    ],
+    "writers": [
+      "Erika Bagnarello"
+    ],
+    "countries": [
+      "Dominican Republic"
+    ],
+    "rating": 6.7,
+    "vote_count": 3,
     "poster_source": "TMDB"
   },
   {
@@ -32964,6 +38018,77 @@
     "poster_source": "TMDB"
   },
   {
+    "id": "yt-VXdm0DcNIA4",
+    "title": "Psycho Cop: Ninguém Está em Segurança",
+    "original_title": "Psycho Cop",
+    "year": 1989,
+    "runtime": 84,
+    "genres": [
+      "Terror"
+    ],
+    "directors": [
+      "Wallace Potts"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "pt"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "pt": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 5019,
+    "poster": "https://image.tmdb.org/t/p/w342/rSiPHRIKP6WLS4IGEYw1H7Yt7nC.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "VXdm0DcNIA4",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "FFF Português",
+      "collection": "FFF Português",
+      "rights_evidence": "https://www.youtube.com/channel/UCu1QQgFes835OBk8bQifwRg/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "FFF Português",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 29692,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 87,
+    "tmdb_release_year": 1989,
+    "overview": "Três jovens casais vão curtir um final de semana numa casa de campo afastada da civilização, para comemorar a fortuna que ganharam com investimentos no mercado de ações. Lá, eles se tornarão presa fácil do policial psicopata Joe Vickers, que começa a caçá-los e matá-los um a um sem motivo aparente.",
+    "cast": [
+      "Robert R. Shafer",
+      "Jeff Qualle",
+      "Palmer Lee Todd",
+      "Dan Campbell",
+      "Cindy Guyer",
+      "Linda West",
+      "Greg Joujon-Roche",
+      "Julie Araskog"
+    ],
+    "writers": [
+      "Wallace Potts"
+    ],
+    "keywords": [
+      "cop",
+      "murder",
+      "psycho"
+    ],
+    "countries": [
+      "United States"
+    ],
+    "rating": 4.229,
+    "vote_count": 48,
+    "poster_source": "TMDB"
+  },
+  {
     "id": "yt-Txs69_XT_Qc",
     "title": "Pterodactyl - A Ameaça Jurássica",
     "original_title": "Pterodactyl",
@@ -33045,6 +38170,68 @@
     ],
     "rating": 4.828,
     "vote_count": 87,
+    "poster_source": "TMDB"
+  },
+  {
+    "id": "yt-t8e-PinKq6Y",
+    "title": "Pueblo de Cenizas",
+    "original_title": "Pueblo de Cenizas",
+    "year": 2019,
+    "runtime": 94,
+    "genres": [
+      "Terror",
+      "Thriller"
+    ],
+    "directors": [
+      "Jhon Salazar"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": true,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 5634,
+    "poster": "https://image.tmdb.org/t/p/w342/jU2jRkwo6PGrpwHcAnhvhNhR8rt.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "t8e-PinKq6Y",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "Bigtime - Películas Gratis",
+      "collection": "Bigtime - Películas Gratis",
+      "rights_evidence": "https://www.youtube.com/channel/UCyX1EJhUlqNAEQeaOlZs1oQ/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "Bigtime - Películas Gratis",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 637973,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 100,
+    "tmdb_release_year": 2019,
+    "cast": [
+      "Caterine Escobar",
+      "Alex Adames",
+      "Luis Fernando Hoyos",
+      "Patricia Tamayo",
+      "Jorge Herrera",
+      "Patricia Castaño Valencia",
+      "Isabella Garcia"
+    ],
+    "writers": [
+      "Jhon Salazar"
+    ],
+    "rating": 10.0,
+    "vote_count": 1,
     "poster_source": "TMDB"
   },
   {
@@ -33250,6 +38437,70 @@
     "countries": [
       "Venezuela"
     ],
+    "poster_source": "TMDB"
+  },
+  {
+    "id": "yt-scNITuMfiLw",
+    "title": "Qué pelo más guay",
+    "original_title": "Qué pelo más guay",
+    "year": 2012,
+    "runtime": 82,
+    "genres": [
+      "Comédia"
+    ],
+    "directors": [
+      "Borja Echevarría"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 4921,
+    "poster": "https://image.tmdb.org/t/p/w342/lk54F2ISoBMPCK6b2j1zoUnRM1j.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "scNITuMfiLw",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "Bigtime - Películas Gratis",
+      "collection": "Bigtime - Películas Gratis",
+      "rights_evidence": "https://www.youtube.com/channel/UCyX1EJhUlqNAEQeaOlZs1oQ/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "Bigtime - Películas Gratis",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 410941,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 82,
+    "tmdb_release_year": 2012,
+    "cast": [
+      "Santiago Molero",
+      "Rulo Pardo"
+    ],
+    "writers": [
+      "Rulo Pardo",
+      "Santiago Molero",
+      "Borja Echevarría"
+    ],
+    "keywords": [
+      "comedian"
+    ],
+    "countries": [
+      "Spain"
+    ],
+    "rating": 4.5,
+    "vote_count": 10,
     "poster_source": "TMDB"
   },
   {
@@ -33795,6 +39046,74 @@
       "captions_available": false,
       "language_status": "DOCUMENTED"
     }
+  },
+  {
+    "id": "yt-nwMit0cGi70",
+    "title": "Receta no incluída",
+    "original_title": "Receta no incluída",
+    "year": 2022,
+    "runtime": 84,
+    "genres": [
+      "Drama"
+    ],
+    "directors": [
+      "Juliana Maité Irizarry"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 5018,
+    "poster": "https://image.tmdb.org/t/p/w342/kIa77NcY5Hdkm5PVIsyA7rmGHsS.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "nwMit0cGi70",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "FFF Películas Plus",
+      "collection": "FFF Películas Plus",
+      "rights_evidence": "https://www.youtube.com/channel/UC8M1uz09mHA1yqgYm6an0bA/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "FFF Películas Plus",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 934609,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 83,
+    "tmdb_release_year": 2022,
+    "cast": [
+      "Marietere Vélez",
+      "Gabriela Leyva",
+      "Junior Álvarez",
+      "Carola García",
+      "Mariana Monclova",
+      "Yussef Soto",
+      "Eileen Rivera",
+      "Ángel Manuel",
+      "Edda López",
+      "José Omar Torres"
+    ],
+    "writers": [
+      "Marietere Vélez"
+    ],
+    "countries": [
+      "Puerto Rico",
+      "Spain"
+    ],
+    "rating": 5.0,
+    "vote_count": 2,
+    "poster_source": "TMDB"
   },
   {
     "id": "yt-cpW-ZQYKbEI",
@@ -36830,6 +42149,76 @@
     "poster_source": "TMDB"
   },
   {
+    "id": "yt-uRPmgq6JCNo",
+    "title": "Solar Impact",
+    "original_title": "Solar Impact",
+    "year": 2019,
+    "runtime": 86,
+    "genres": [
+      "Ação",
+      "Fantasia",
+      "Thriller"
+    ],
+    "directors": [
+      "Craig Tudor James"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": true,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 5181,
+    "poster": "https://image.tmdb.org/t/p/w342/wYyoYAAMPWfPkYwLSrEcd5QpSBW.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "uRPmgq6JCNo",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "Bigtime - Películas Gratis",
+      "collection": "Bigtime - Películas Gratis",
+      "rights_evidence": "https://www.youtube.com/channel/UCyX1EJhUlqNAEQeaOlZs1oQ/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "Bigtime - Películas Gratis",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 728767,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 86,
+    "tmdb_release_year": 2019,
+    "cast": [
+      "Oliver Goodwill",
+      "Oliver Park",
+      "Natalie Martins",
+      "Derek Nelson",
+      "Julian Seager",
+      "Polly Kilpatrick",
+      "Peter Knight"
+    ],
+    "writers": [
+      "Simon Park"
+    ],
+    "keywords": [
+      "natural disaster",
+      "solar flare",
+      "disaster",
+      "solar storm",
+      "disaster movie"
+    ],
+    "rating": 4.8,
+    "vote_count": 50,
+    "poster_source": "TMDB"
+  },
+  {
     "id": "yt-8pkT9oq92vQ",
     "title": "Sonhos e Desejos",
     "original_title": "Sonhos e Desejos",
@@ -37216,6 +42605,70 @@
     ],
     "rating": 6.4,
     "vote_count": 4,
+    "poster_source": "TMDB"
+  },
+  {
+    "id": "yt-XYWl0qCJTBk",
+    "title": "Suburbios del alma",
+    "original_title": "Suburbios del alma",
+    "year": 2025,
+    "runtime": 105,
+    "genres": [
+      "Drama"
+    ],
+    "directors": [
+      "Claudio Santorelli"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 6287,
+    "poster": "https://image.tmdb.org/t/p/w342/h0eGm77fOcZ2zdrMgo4Z7OBXK8z.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "XYWl0qCJTBk",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "FFF | Películas",
+      "collection": "FFF | Películas",
+      "rights_evidence": "https://www.youtube.com/channel/UCcSJOBrq2QqYWvburfYirig/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "FFF | Películas",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 1386687,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 104,
+    "tmdb_release_year": 2025,
+    "cast": [
+      "Loren Acuña",
+      "Claudio Santorelli",
+      "Fabián Petroni",
+      "Marijo Galvan",
+      "Taiu Braver Iosovich",
+      "Bárbara Pombo",
+      "Daniela Policicchio"
+    ],
+    "writers": [
+      "Claudio Santorelli"
+    ],
+    "countries": [
+      "Argentina"
+    ],
+    "rating": 6.0,
+    "vote_count": 3,
     "poster_source": "TMDB"
   },
   {
@@ -38740,6 +44193,84 @@
     "poster_source": "TMDB"
   },
   {
+    "id": "yt-Dboq9PNFUG4",
+    "title": "The Unseen",
+    "original_title": "The Unseen",
+    "year": 1980,
+    "runtime": 88,
+    "genres": [
+      "Terror"
+    ],
+    "directors": [
+      "Danny Steinmann"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 5285,
+    "poster": "https://image.tmdb.org/t/p/w342/66BAwSfIef99UztzXgVBt8sNR4W.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "Dboq9PNFUG4",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "FFF | Películas",
+      "collection": "FFF | Películas",
+      "rights_evidence": "https://www.youtube.com/channel/UCcSJOBrq2QqYWvburfYirig/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "FFF | Películas",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 40241,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 94,
+    "tmdb_release_year": 1980,
+    "cast": [
+      "Barbara Bach",
+      "Stephen Furst",
+      "Sydney Lassick",
+      "Karen Lamm",
+      "Lois Young",
+      "Lelia Goldoni",
+      "Douglas Barr",
+      "Maida Severn"
+    ],
+    "writers": [
+      "Kim Henkel",
+      "Danny Steinmann",
+      "Stan Winston",
+      "Thomas R. Burman"
+    ],
+    "keywords": [
+      "psychopath",
+      "museum",
+      "cellar",
+      "basement",
+      "murder",
+      "serial killer",
+      "reporter",
+      "freelance journalist"
+    ],
+    "countries": [
+      "United States"
+    ],
+    "rating": 4.879,
+    "vote_count": 70,
+    "poster_source": "TMDB"
+  },
+  {
     "id": "yt-FL7marNdmj0",
     "title": "Tito e os Pássaros",
     "original_title": "Tito e os Pássaros",
@@ -38823,6 +44354,82 @@
     ],
     "rating": 6.3,
     "vote_count": 35,
+    "poster_source": "TMDB"
+  },
+  {
+    "id": "yt-y5EmPQb6j-Q",
+    "title": "Todos  cambiamos",
+    "original_title": "Todos  cambiamos",
+    "year": 2019,
+    "runtime": 92,
+    "genres": [
+      "Drama"
+    ],
+    "directors": [
+      "Arturo Montenegro"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 5525,
+    "poster": "https://image.tmdb.org/t/p/w342/lULaS7eju4TmHExQncP148T6Li9.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "y5EmPQb6j-Q",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "FFF | Películas",
+      "collection": "FFF | Películas",
+      "rights_evidence": "https://www.youtube.com/channel/UCcSJOBrq2QqYWvburfYirig/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "FFF | Películas",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 624973,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 100,
+    "tmdb_release_year": 2019,
+    "cast": [
+      "Arantxa de Juan",
+      "Gaby Gnazzo",
+      "Jassiel",
+      "Juan José De Abreu",
+      "Gretel Roux",
+      "Gina Faarup Cochez",
+      "Leonte Bordanea",
+      "Cherry Miko",
+      "สหจักร บุญธนกิจ",
+      "Susan Elizabeth Castillo",
+      "Mónica Lola Díaz",
+      "Diana Young",
+      "Juan Manuel Arispe",
+      "Stella Lauri",
+      "Moyra Brunette"
+    ],
+    "writers": [
+      "Henry Corcuera",
+      "Arturo Montenegro"
+    ],
+    "keywords": [
+      "panama"
+    ],
+    "countries": [
+      "Panama"
+    ],
+    "rating": 2.0,
+    "vote_count": 1,
     "poster_source": "TMDB"
   },
   {
@@ -39368,6 +44975,164 @@
     "poster_source": "TMDB"
   },
   {
+    "id": "yt-NYYwKt0ETk0",
+    "title": "Treasure of the Amazon",
+    "original_title": "Treasure of the Amazon",
+    "year": 1985,
+    "runtime": 98,
+    "genres": [
+      "Ação",
+      "Thriller",
+      "Aventura",
+      "Drama",
+      "Guerra"
+    ],
+    "directors": [
+      "René Cardona Jr."
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 5901,
+    "poster": "https://image.tmdb.org/t/p/w342/7XVY1Ke4hRTBw9nc48MSUIKFKfu.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "NYYwKt0ETk0",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "FFF | Películas",
+      "collection": "FFF | Películas",
+      "rights_evidence": "https://www.youtube.com/channel/UCcSJOBrq2QqYWvburfYirig/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "FFF | Películas",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 92469,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 104,
+    "tmdb_release_year": 1985,
+    "cast": [
+      "Stuart Whitman",
+      "John Ireland",
+      "Donald Pleasence",
+      "Bradford Dillman",
+      "Sonia Infante",
+      "Emilio Fernández",
+      "Pedro Armendáriz Jr.",
+      "Jorge Luke",
+      "Ann Sidney",
+      "Clark Jarrett",
+      "Hugo Stiglitz"
+    ],
+    "writers": [
+      "René Cardona Jr.",
+      "Jacques Wilson"
+    ],
+    "keywords": [
+      "nazi",
+      "diamond",
+      "treasure hunt",
+      "amazon rainforest"
+    ],
+    "countries": [
+      "Mexico",
+      "United States",
+      "Italy"
+    ],
+    "rating": 4.5,
+    "vote_count": 38,
+    "poster_source": "TMDB"
+  },
+  {
+    "id": "yt-5ukmaN8yrbw",
+    "title": "Tremendo amanecer",
+    "original_title": "Tremendo amanecer",
+    "year": 2004,
+    "runtime": 77,
+    "genres": [
+      "Terror"
+    ],
+    "directors": [
+      "Gustavo Postiglione"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 4598,
+    "poster": "https://image.tmdb.org/t/p/w342/oc13TnwD7rWVUWJWEl5igoPLwl7.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "5ukmaN8yrbw",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "FFF Películas Plus",
+      "collection": "FFF Películas Plus",
+      "rights_evidence": "https://www.youtube.com/channel/UC8M1uz09mHA1yqgYm6an0bA/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "FFF Películas Plus",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 221245,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 80,
+    "tmdb_release_year": 2004,
+    "cast": [
+      "Coki Debernardi",
+      "Jazmín Stuart",
+      "Gustavo Guirado",
+      "Gabriel Goity",
+      "Francisco Pavanetto",
+      "Héctor Molina",
+      "Gustavo Postiglione",
+      "Raúl Calandra",
+      "Natalia Leggio",
+      "Jacqueline Del Ville",
+      "Paula García Jurado",
+      "Brunella Margutti",
+      "David Edery",
+      "Victoria Meneguzzi",
+      "Roberto Moyano"
+    ],
+    "writers": [
+      "Gustavo Postiglione"
+    ],
+    "keywords": [
+      "vampire",
+      "curse",
+      "dirty cop"
+    ],
+    "countries": [
+      "Argentina"
+    ],
+    "rating": 9.0,
+    "vote_count": 1,
+    "poster_source": "TMDB"
+  },
+  {
     "id": "yt-UaSmcJVnbns",
     "title": "Trust No 1",
     "original_title": "Trust No 1",
@@ -39673,6 +45438,78 @@
     ],
     "rating": 6.0,
     "vote_count": 3,
+    "poster_source": "TMDB"
+  },
+  {
+    "id": "yt-1NGLtsI_rik",
+    "title": "Ultimate Justice",
+    "original_title": "Ultimate Justice",
+    "year": 2018,
+    "runtime": 89,
+    "genres": [
+      "Ação"
+    ],
+    "directors": [
+      "Martin Christopher Bode"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 5336,
+    "poster": "https://image.tmdb.org/t/p/w342/xZ9rLbCawWvm06OuLnr9hJqg5hD.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "1NGLtsI_rik",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "Bigtime - Películas Gratis",
+      "collection": "Bigtime - Películas Gratis",
+      "rights_evidence": "https://www.youtube.com/channel/UCyX1EJhUlqNAEQeaOlZs1oQ/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "Bigtime - Películas Gratis",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 479924,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 93,
+    "tmdb_release_year": 2018,
+    "cast": [
+      "Mark Dacascos",
+      "Brandon Rhea",
+      "Matthias Hues",
+      "Mike Möller",
+      "Mike Leeder",
+      "Wolfgang Riehm",
+      "Martin Baden",
+      "Henry Muller",
+      "Verena Konietschke",
+      "Bartholomäus Kowalski",
+      "Yazmeen Baker",
+      "Gerrit Grass",
+      "Mathis Landwehr",
+      "Sandra Tauro",
+      "Susen Ermich"
+    ],
+    "writers": [
+      "Marco Theiss"
+    ],
+    "countries": [
+      "Germany"
+    ],
+    "rating": 5.1,
+    "vote_count": 20,
     "poster_source": "TMDB"
   },
   {
@@ -43427,6 +49264,75 @@
     "poster_source": "TMDB"
   },
   {
+    "id": "yt-ErvEiRJZNiU",
+    "title": "White Sky",
+    "original_title": "White Sky",
+    "year": 2021,
+    "runtime": 105,
+    "genres": [
+      "Ficção científica",
+      "Terror"
+    ],
+    "directors": [
+      "Adam Wilson"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 6294,
+    "poster": "https://image.tmdb.org/t/p/w342/1lBRq7KQornZMjbOPTatiFp3w8t.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "ErvEiRJZNiU",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "FFF | Películas",
+      "collection": "FFF | Películas",
+      "rights_evidence": "https://www.youtube.com/channel/UCcSJOBrq2QqYWvburfYirig/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "FFF | Películas",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 885683,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 105,
+    "tmdb_release_year": 2021,
+    "cast": [
+      "Makenna Guyler",
+      "Natalie Martins",
+      "Ade Dimberline",
+      "Jordan Mcfarlane"
+    ],
+    "writers": [
+      "Philip Daay"
+    ],
+    "keywords": [
+      "alien invasion",
+      "mysterious",
+      "hopeless",
+      "suspenseful",
+      "foreboding"
+    ],
+    "countries": [
+      "United Kingdom"
+    ],
+    "rating": 3.9,
+    "vote_count": 7,
+    "poster_source": "TMDB"
+  },
+  {
     "id": "yt-alW9l2IDYm0",
     "title": "Witches of Amityville Academy",
     "original_title": "Witches of Amityville",
@@ -43645,6 +49551,54 @@
     "poster_source": "TMDB"
   },
   {
+    "id": "yt--m_FL2BfnC8",
+    "title": "Yo, mi ex y sus secuestradores",
+    "original_title": "Yo, mi ex y sus secuestradores",
+    "year": 2017,
+    "runtime": 95,
+    "genres": [],
+    "directors": [
+      "Javiera Fombona"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": true,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 5703,
+    "poster": "https://image.tmdb.org/t/p/w342/jHa4JJ01eGWAZu0jfJ9acw4sEwR.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "-m_FL2BfnC8",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "Bigtime - Películas Gratis",
+      "collection": "Bigtime - Películas Gratis",
+      "rights_evidence": "https://www.youtube.com/channel/UCyX1EJhUlqNAEQeaOlZs1oQ/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "Bigtime - Películas Gratis",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 646869,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 100,
+    "tmdb_release_year": 2017,
+    "cast": [
+      "Alberto Alifa"
+    ],
+    "poster_source": "TMDB"
+  },
+  {
     "id": "yt-zORvqG2J1t8",
     "title": "Yo soy la salsa",
     "original_title": "Yo soy la salsa",
@@ -43698,6 +49652,70 @@
     "countries": [
       "Dominican Republic"
     ],
+    "poster_source": "TMDB"
+  },
+  {
+    "id": "yt-J_gc1b5Rt_o",
+    "title": "Yo soy otro",
+    "original_title": "Yo soy otro",
+    "year": 2008,
+    "runtime": 78,
+    "genres": [
+      "Thriller",
+      "Drama",
+      "Ficção científica"
+    ],
+    "directors": [
+      "Óscar Campo"
+    ],
+    "metadata_status": "matched",
+    "playback_status": "NOT_TESTED",
+    "languages": {
+      "audio_languages": [
+        "es"
+      ],
+      "subtitle_languages": [],
+      "audio_language_evidence": {
+        "es": "YOUTUBE_DEFAULT_AUDIO"
+      },
+      "subtitle_language_evidence": {},
+      "captions_available": false,
+      "language_status": "DOCUMENTED"
+    },
+    "duration_seconds": 4651,
+    "poster": "https://image.tmdb.org/t/p/w342/63mHB68XpuR3twJk5EK5xv8Lel9.jpg",
+    "source": {
+      "type": "youtube",
+      "video_id": "J_gc1b5Rt_o",
+      "authorized": true,
+      "license": "Publicação oficial; direitos reservados",
+      "credit": "FFF Películas Plus",
+      "collection": "FFF Películas Plus",
+      "rights_evidence": "https://www.youtube.com/channel/UC8M1uz09mHA1yqgYm6an0bA/about",
+      "status": "AUTHORIZED_EMBED",
+      "availability_validation": "YOUTUBE_API_EMBEDDABLE_BR",
+      "official_channel": "FFF Películas Plus",
+      "region_status": "API_AVAILABLE_BR"
+    },
+    "tmdb_id": 424915,
+    "tmdb_metadata_status": "MATCHED",
+    "tmdb_runtime": 83,
+    "tmdb_release_year": 2008,
+    "cast": [
+      "Héctor García",
+      "Jenifer Nava",
+      "Patricia Castañeda",
+      "Ramsés Ramos",
+      "Miguel Ángel Giraldo",
+      "Carlos Ronderos",
+      "Gabriel Uribe",
+      "Fernando Córdoba",
+      "Juan Diego Villegas",
+      "Catalina Lago",
+      "Claudia Caicedo"
+    ],
+    "rating": 2.0,
+    "vote_count": 1,
     "poster_source": "TMDB"
   },
   {
