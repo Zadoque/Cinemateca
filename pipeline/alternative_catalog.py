@@ -30,6 +30,9 @@ def request(url,json_mode=True):
         req=urllib.request.Request(url,headers={'User-Agent':UA,'Accept':'application/json' if json_mode else 'text/html','Referer':'https://cinemateca.vercel.app/'})
         with urllib.request.urlopen(req,timeout=12) as response:
             if not safe_url(response.geturl()):return None,'UNSAFE_REDIRECT'
+            media_type=response.headers.get_content_type()
+            if media_type not in (('application/json','text/json') if json_mode else ('text/html','application/xhtml+xml')):
+                return None,'NON_METADATA_RESPONSE'
             content=response.read(2_000_001)
         if len(content)>2_000_000:return None,'RESPONSE_TOO_LARGE'
         return (json.loads(content) if json_mode else content.decode('utf-8','replace')),None
@@ -166,6 +169,8 @@ def movie(r,s,duration):
         'region_evidence':r['region_evidence'],'metadata_evidence':r['metadata_evidence']}}
 
 def run(registry,reviews,existing,scan=scan_source,vimeo=fetch_vimeo,archive=fetch_archive):
+    if any(s.get('mode') not in ('site','vimeo','archive','collection') for s in registry['sources']):
+        raise ValueError('Catalog-only or restricted sources are not allowed in the registry')
     sources={s['id']:s for s in registry['sources']}
     prior={m['id']:m for m in existing if managed(m)}
     discovered={}; source_report=[]

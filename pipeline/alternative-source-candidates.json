@@ -1,20 +1,8 @@
 {
   "version": 1,
   "research_date": "2026-12-16",
-  "scope": "Non-YouTube/non-Drive sources; discovery candidates, not publication approvals. Restricted services are catalog reference only. Language hints do not establish a film track.",
+  "scope": "Candidatas a reprodução integrada fora de YouTube/Drive. Nenhuma fonte conhecida como apenas consulta, assinatura, login ou acesso restrito. Candidatas sem comprovação por obra não entram no catálogo público.",
   "sources": [
-    {
-      "id": "ALT-001",
-      "name": "Tela Brasil",
-      "url": "https://www.gov.br/pt-br/servicos/assistir-a-obras-audiovisuais-brasileiras-na-plataforma-tela-brasil",
-      "country": "BR",
-      "language_hint": "pt",
-      "mode": "restricted",
-      "evidence": "https://www.gov.br/cultura/pt-br/assuntos/noticias/tela-brasil-confira-como-acessar-a-plataforma-publica-de-streaming",
-      "note": "Gov.br login; official catalog only",
-      "status": "DISCOVERY_ONLY",
-      "priority": 2
-    },
     {
       "id": "ALT-002",
       "name": "Cinemateca Pernambucana",
@@ -24,7 +12,7 @@
       "mode": "site",
       "evidence": "https://www.gov.br/pt-br/servicos/visitar-a-cinemateca-pernambucana-da-fundacao-joaquim-nabuco",
       "note": "320+ audiovisual titles; own server, embedding rights unknown",
-      "status": "DISCOVERY_ONLY",
+      "status": "REPRODUCTION_CANDIDATE",
       "priority": 0
     },
     {
@@ -36,20 +24,8 @@
       "mode": "site",
       "evidence": "https://www.fiafnet.org/filmsonline",
       "note": "Public archive; historical material and rights per work",
-      "status": "DISCOVERY_ONLY",
+      "status": "REPRODUCTION_CANDIDATE",
       "priority": 0
-    },
-    {
-      "id": "ALT-004",
-      "name": "Spcine Play",
-      "url": "https://www.spcineplay.com.br/",
-      "country": "BR",
-      "language_hint": "pt",
-      "mode": "restricted",
-      "evidence": "https://prefeitura.sp.gov.br/web/cultura/w/streaming-gratuito-e-p%C3%BAblico-spcine-play-amplia-acesso-com-atualiza%C3%A7%C3%A3o-do-aplicativo-para-smart-tvs-samsung-e-lg",
-      "note": "Account; no external player assumption",
-      "status": "DISCOVERY_ONLY",
-      "priority": 2
     },
     {
       "id": "ALT-005",
@@ -60,7 +36,7 @@
       "mode": "site",
       "evidence": "https://gamarevista.uol.com.br/semana/cinema-brasileiro-nova-paixao-nacional/plataformas/",
       "note": "Free Ceará cinema; rights per work",
-      "status": "DISCOVERY_ONLY",
+      "status": "REPRODUCTION_CANDIDATE",
       "priority": 0
     },
     {
@@ -72,7 +48,7 @@
       "mode": "site",
       "evidence": "https://gamarevista.uol.com.br/semana/cinema-brasileiro-nova-paixao-nacional/plataformas/",
       "note": "Rotating official program",
-      "status": "DISCOVERY_ONLY",
+      "status": "REPRODUCTION_CANDIDATE",
       "priority": 0
     },
     {
@@ -84,7 +60,7 @@
       "mode": "site",
       "evidence": "https://gamarevista.uol.com.br/semana/cinema-brasileiro-nova-paixao-nacional/plataformas/",
       "note": "Rotating programs; external embed permission unknown",
-      "status": "DISCOVERY_ONLY",
+      "status": "REPRODUCTION_CANDIDATE",
       "priority": 0
     },
     {
@@ -96,20 +72,8 @@
       "mode": "site",
       "evidence": "https://gamarevista.uol.com.br/semana/cinema-brasileiro-nova-paixao-nacional/plataformas/",
       "note": "Festival and educational catalog; windows",
-      "status": "DISCOVERY_ONLY",
+      "status": "REPRODUCTION_CANDIDATE",
       "priority": 0
-    },
-    {
-      "id": "ALT-009",
-      "name": "Itaú Cultural Play",
-      "url": "https://feito-itau.cloud.itau.com.br/cinema-brasileiro-gratis/",
-      "country": "BR",
-      "language_hint": "pt",
-      "mode": "restricted",
-      "evidence": "https://feito-itau.cloud.itau.com.br/cinema-brasileiro-gratis/",
-      "note": "Brazil residents 18+; official catalog, no bypass",
-      "status": "DISCOVERY_ONLY",
-      "priority": 2
     },
     {
       "id": "ALT-010",
@@ -120,20 +84,8 @@
       "mode": "site",
       "evidence": "https://libreflix.org/",
       "note": "Collaborative catalog; review source and license for each film",
-      "status": "DISCOVERY_ONLY",
+      "status": "REPRODUCTION_CANDIDATE",
       "priority": 0
-    },
-    {
-      "id": "ALT-011",
-      "name": "UBUplay",
-      "url": "https://www.ubuplay.com/",
-      "country": "BR",
-      "language_hint": "pt",
-      "mode": "restricted",
-      "evidence": "https://www.ubuplay.com/",
-      "note": "Free account; no independent embed established",
-      "status": "DISCOVERY_ONLY",
-      "priority": 2
     },
     {
       "id": "ALT-012",
@@ -144,7 +96,7 @@
       "mode": "site",
       "evidence": "https://memoriaaudiovisual.org/junho2013/vozerio/",
       "note": "Links to creator video; not permission by itself",
-      "status": "DISCOVERY_ONLY",
+      "status": "REPRODUCTION_CANDIDATE",
       "priority": 0
     },
     {
@@ -156,7 +108,7 @@
       "mode": "vimeo",
       "evidence": "https://intervozes.org.br/videos/freenet-e-um-convite-a-reflexao-sobre-o-que-esta-em-jogo-quando-a-internet-deixa-de-ser-livre/",
       "note": "Freenet CC BY 4.0; exact version has PT subtitles",
-      "status": "DISCOVERY_ONLY",
+      "status": "REPRODUCTION_CANDIDATE",
       "priority": 0
     },
     {
@@ -168,7 +120,7 @@
       "mode": "vimeo",
       "evidence": "https://vimeo.com/41565761",
       "note": "Director/producer upload, Portuguese subtitles and duration stated",
-      "status": "DISCOVERY_ONLY",
+      "status": "REPRODUCTION_CANDIDATE",
       "priority": 0
     },
     {
@@ -180,7 +132,7 @@
       "mode": "vimeo",
       "evidence": "https://www.fenope.com.br/documentario-lei-da-agua/",
       "note": "Producer upload; PT version and duration documented",
-      "status": "DISCOVERY_ONLY",
+      "status": "REPRODUCTION_CANDIDATE",
       "priority": 0
     },
     {
@@ -192,7 +144,7 @@
       "mode": "vimeo",
       "evidence": "https://memoriaaudiovisual.org/junho2013/vozerio/",
       "note": "Producer upload; documentary catalog and language documented",
-      "status": "DISCOVERY_ONLY",
+      "status": "REPRODUCTION_CANDIDATE",
       "priority": 0
     },
     {
@@ -204,7 +156,7 @@
       "mode": "vimeo",
       "evidence": "https://vimeo.com/399622455",
       "note": "Producer upload, free full film; duration and language to confirm",
-      "status": "DISCOVERY_ONLY",
+      "status": "REPRODUCTION_CANDIDATE",
       "priority": 0
     },
     {
@@ -216,7 +168,7 @@
       "mode": "vimeo",
       "evidence": "https://vimeo.com/498786584",
       "note": "Director's film; version language and actual duration to confirm",
-      "status": "DISCOVERY_ONLY",
+      "status": "REPRODUCTION_CANDIDATE",
       "priority": 0
     },
     {
@@ -228,20 +180,8 @@
       "mode": "site",
       "evidence": "https://www.fiafnet.org/filmsonline",
       "note": "Historical works; many short or pre-1965",
-      "status": "DISCOVERY_ONLY",
+      "status": "REPRODUCTION_CANDIDATE",
       "priority": 0
-    },
-    {
-      "id": "ALT-020",
-      "name": "RTP Play",
-      "url": "https://www.rtp.pt/play/",
-      "country": "PT",
-      "language_hint": "pt",
-      "mode": "restricted",
-      "evidence": "https://media.rtp.pt/ajuda/",
-      "note": "Territorial restrictions; no player circumvention",
-      "status": "DISCOVERY_ONLY",
-      "priority": 2
     },
     {
       "id": "ALT-021",
@@ -252,20 +192,8 @@
       "mode": "site",
       "evidence": "https://www.retinalatina.org/nosotros/acerca-de-retina-latina/",
       "note": "Worldwide selection; validate rights and player per title",
-      "status": "DISCOVERY_ONLY",
+      "status": "REPRODUCTION_CANDIDATE",
       "priority": 0
-    },
-    {
-      "id": "ALT-022",
-      "name": "CINE.AR Play",
-      "url": "https://play.cine.ar/",
-      "country": "AR",
-      "language_hint": "es",
-      "mode": "restricted",
-      "evidence": "https://biblio.iteso.mx/colecciones/electronicas/recursos-abiertos",
-      "note": "Account/region; not external embed",
-      "status": "DISCOVERY_ONLY",
-      "priority": 2
     },
     {
       "id": "ALT-023",
@@ -276,7 +204,7 @@
       "mode": "site",
       "evidence": "https://www.cinemargentino.com/us",
       "note": "Free films; terms must allow specific use",
-      "status": "DISCOVERY_ONLY",
+      "status": "REPRODUCTION_CANDIDATE",
       "priority": 0
     },
     {
@@ -288,7 +216,7 @@
       "mode": "site",
       "evidence": "https://institutocultural.gba.gob.ar/articulo-noticia/destacados/bafilma-plataforma-audiovisual-bonaerense",
       "note": "500+ mixed titles; public source",
-      "status": "DISCOVERY_ONLY",
+      "status": "REPRODUCTION_CANDIDATE",
       "priority": 0
     },
     {
@@ -300,7 +228,7 @@
       "mode": "site",
       "evidence": "https://lumiton.ar/",
       "note": "Cine online, rotating and archive",
-      "status": "DISCOVERY_ONLY",
+      "status": "REPRODUCTION_CANDIDATE",
       "priority": 0
     },
     {
@@ -312,7 +240,7 @@
       "mode": "site",
       "evidence": "https://cinetecanacional.gob.cl/cineteca-online/",
       "note": "Official archive; complete works vs fragments",
-      "status": "DISCOVERY_ONLY",
+      "status": "REPRODUCTION_CANDIDATE",
       "priority": 0
     },
     {
@@ -324,20 +252,8 @@
       "mode": "site",
       "evidence": "https://biblio.iteso.mx/colecciones/electronicas/recursos-abiertos",
       "note": "Academic public archive; permission scope per title",
-      "status": "DISCOVERY_ONLY",
+      "status": "REPRODUCTION_CANDIDATE",
       "priority": 0
-    },
-    {
-      "id": "ALT-028",
-      "name": "OndaMedia",
-      "url": "https://ondamedia.cl/",
-      "country": "CL",
-      "language_hint": "es",
-      "mode": "restricted",
-      "evidence": "https://cinemundi.org/watch",
-      "note": "Geography/account check required",
-      "status": "DISCOVERY_ONLY",
-      "priority": 2
     },
     {
       "id": "ALT-029",
@@ -348,7 +264,7 @@
       "mode": "site",
       "evidence": "https://em-empire.net/mejores-plataformas-ver-cine-latinoamericano-gratis",
       "note": "Broadcast programs and films; availability unknown",
-      "status": "DISCOVERY_ONLY",
+      "status": "REPRODUCTION_CANDIDATE",
       "priority": 0
     },
     {
@@ -360,20 +276,8 @@
       "mode": "site",
       "evidence": "https://em-empire.net/mejores-plataformas-ver-cine-latinoamericano-gratis",
       "note": "Public broadcaster; external embed not assumed",
-      "status": "DISCOVERY_ONLY",
+      "status": "REPRODUCTION_CANDIDATE",
       "priority": 0
-    },
-    {
-      "id": "ALT-031",
-      "name": "Nuestro Cine MX / FilminLatino",
-      "url": "https://www.filminlatino.mx/",
-      "country": "MX",
-      "language_hint": "es",
-      "mode": "restricted",
-      "evidence": "https://biblio.iteso.mx/colecciones/electronicas/recursos-abiertos",
-      "note": "Free section; Mexico rights and account restrictions",
-      "status": "DISCOVERY_ONLY",
-      "priority": 2
     },
     {
       "id": "ALT-032",
@@ -384,20 +288,8 @@
       "mode": "site",
       "evidence": "https://www.filmoteca.unam.mx/cine-en-linea/",
       "note": "100+ films and records; not all eligible",
-      "status": "DISCOVERY_ONLY",
+      "status": "REPRODUCTION_CANDIDATE",
       "priority": 0
-    },
-    {
-      "id": "ALT-033",
-      "name": "Docs en línea",
-      "url": "https://home.docs-enlinea.com/",
-      "country": "MX",
-      "language_hint": "es",
-      "mode": "restricted",
-      "evidence": "https://home.docs-enlinea.com/",
-      "note": "Subscription/possible free windows; no paywall bypass",
-      "status": "DISCOVERY_ONLY",
-      "priority": 2
     },
     {
       "id": "ALT-034",
@@ -408,7 +300,7 @@
       "mode": "site",
       "evidence": "https://www.videobabel.net/about",
       "note": "Permanent freely shared works; much short animation",
-      "status": "DISCOVERY_ONLY",
+      "status": "REPRODUCTION_CANDIDATE",
       "priority": 0
     },
     {
@@ -420,7 +312,7 @@
       "mode": "site",
       "evidence": "https://www.atlas-plus.com/cine-independiente-online/",
       "note": "Free and rental catalog; only free eligible works",
-      "status": "DISCOVERY_ONLY",
+      "status": "REPRODUCTION_CANDIDATE",
       "priority": 0
     },
     {
@@ -432,7 +324,7 @@
       "mode": "site",
       "evidence": "https://www.margenes.org/es/faqs.html",
       "note": "Free and paid selections; time windows",
-      "status": "DISCOVERY_ONLY",
+      "status": "REPRODUCTION_CANDIDATE",
       "priority": 0
     },
     {
@@ -444,7 +336,7 @@
       "mode": "site",
       "evidence": "https://www.fiafnet.org/filmsonline",
       "note": "Official Vimeo collection; region dependent",
-      "status": "DISCOVERY_ONLY",
+      "status": "REPRODUCTION_CANDIDATE",
       "priority": 0
     },
     {
@@ -456,7 +348,7 @@
       "mode": "site",
       "evidence": "https://www.fiafnet.org/filmsonline",
       "note": "Official Vimeo channel; Basque and Spanish language review",
-      "status": "DISCOVERY_ONLY",
+      "status": "REPRODUCTION_CANDIDATE",
       "priority": 0
     },
     {
@@ -468,31 +360,7 @@
       "mode": "site",
       "evidence": "https://www.fiafnet.org/filmsonline",
       "note": "Restored films; year, duration and language per title",
-      "status": "DISCOVERY_ONLY",
-      "priority": 0
-    },
-    {
-      "id": "ALT-040",
-      "name": "RTVE Play",
-      "url": "https://www.rtve.es/play/documentales/",
-      "country": "ES",
-      "language_hint": "es",
-      "mode": "restricted",
-      "evidence": "https://www.rtve.es/play/documentales/",
-      "note": "Free regional programming; no external embed assumption",
-      "status": "DISCOVERY_ONLY",
-      "priority": 2
-    },
-    {
-      "id": "ALT-041",
-      "name": "PLATFO",
-      "url": "https://www.cultura.gob.es/actualidad/2025/03/250326-platfo.html",
-      "country": "ES",
-      "language_hint": "es",
-      "mode": "site",
-      "evidence": "https://www.cultura.gob.es/actualidad/2025/03/250326-platfo.html",
-      "note": "Public beta; find official PLAY catalog and permissions",
-      "status": "DISCOVERY_ONLY",
+      "status": "REPRODUCTION_CANDIDATE",
       "priority": 0
     },
     {
@@ -504,7 +372,7 @@
       "mode": "site",
       "evidence": "https://festival.creativecommons.uy/category/peliculas/",
       "note": "Film-specific CC license and links; festival dates not current rights",
-      "status": "DISCOVERY_ONLY",
+      "status": "REPRODUCTION_CANDIDATE",
       "priority": 0
     },
     {
@@ -516,7 +384,7 @@
       "mode": "site",
       "evidence": "https://www.pressenza.com/es/catalogo-de-documentales/",
       "note": "Producer catalogue with licenses; many trailers only",
-      "status": "DISCOVERY_ONLY",
+      "status": "REPRODUCTION_CANDIDATE",
       "priority": 0
     },
     {
@@ -528,7 +396,7 @@
       "mode": "site",
       "evidence": "https://www.rtve.es/play/videos/el-documental/copiad-copiad-malditos-codecmaster-web-169/1075737/",
       "note": "Co-producer explicitly links its Archive upload; CC BY-NC 3.0",
-      "status": "DISCOVERY_ONLY",
+      "status": "REPRODUCTION_CANDIDATE",
       "priority": 0
     },
     {
@@ -540,7 +408,7 @@
       "mode": "archive",
       "evidence": "https://commons.wikimedia.org/wiki/File:15M-ExcelenteRevulsivoImportanteH264-bien-6000-v1.6.ogv",
       "note": "Specific version documented by Commons; CC BY-SA",
-      "status": "DISCOVERY_ONLY",
+      "status": "REPRODUCTION_CANDIDATE",
       "priority": 0
     },
     {
@@ -552,7 +420,7 @@
       "mode": "archive",
       "evidence": "https://enriquemuriel.prof.ufsc.br/o-menino-da-internet-a-historia-de-aaron-swartz-filme-completo/",
       "note": "PT subtitles reported; upload chain and license require review",
-      "status": "DISCOVERY_ONLY",
+      "status": "REPRODUCTION_CANDIDATE",
       "priority": 0
     },
     {
@@ -564,7 +432,7 @@
       "mode": "site",
       "evidence": "https://cinearchive.es/cinema",
       "note": "Curated open cinema directory; verify original source",
-      "status": "DISCOVERY_ONLY",
+      "status": "REPRODUCTION_CANDIDATE",
       "priority": 0
     },
     {
@@ -576,7 +444,7 @@
       "mode": "collection",
       "evidence": "https://archivesupport.zendesk.com/hc/en-us/articles/360004715031-Prelinger-Archive",
       "note": "Official collection; predominantly pre-1965 and English",
-      "status": "DISCOVERY_ONLY",
+      "status": "REPRODUCTION_CANDIDATE",
       "priority": 3
     },
     {
@@ -588,19 +456,7 @@
       "mode": "site",
       "evidence": "https://cinemundi.org/watch",
       "note": "Free films and own player; PT/ES version required",
-      "status": "DISCOVERY_ONLY",
-      "priority": 3
-    },
-    {
-      "id": "ALT-050",
-      "name": "TV5MONDEplus",
-      "url": "https://www.tv5mondeplus.com/",
-      "country": "FR",
-      "language_hint": "unknown",
-      "mode": "restricted",
-      "evidence": "https://biblio.iteso.mx/colecciones/electronicas/recursos-abiertos",
-      "note": "Check actual PT/ES subtitles and territorial access",
-      "status": "DISCOVERY_ONLY",
+      "status": "REPRODUCTION_CANDIDATE",
       "priority": 3
     },
     {
@@ -612,7 +468,7 @@
       "mode": "site",
       "evidence": "https://www.fiafnet.org/filmsonline",
       "note": "Rare films; subtitles and rights uncertain",
-      "status": "DISCOVERY_ONLY",
+      "status": "REPRODUCTION_CANDIDATE",
       "priority": 3
     },
     {
@@ -624,7 +480,7 @@
       "mode": "site",
       "evidence": "https://www.fiafnet.org/filmsonline",
       "note": "Public archive; often regional/historical",
-      "status": "DISCOVERY_ONLY",
+      "status": "REPRODUCTION_CANDIDATE",
       "priority": 3
     },
     {
@@ -636,7 +492,7 @@
       "mode": "site",
       "evidence": "https://www.fiafnet.org/filmsonline",
       "note": "Archive; language and duration unknown",
-      "status": "DISCOVERY_ONLY",
+      "status": "REPRODUCTION_CANDIDATE",
       "priority": 3
     },
     {
@@ -648,7 +504,7 @@
       "mode": "site",
       "evidence": "https://www.fiafnet.org/filmsonline",
       "note": "Film archive; no language assumed",
-      "status": "DISCOVERY_ONLY",
+      "status": "REPRODUCTION_CANDIDATE",
       "priority": 3
     },
     {
@@ -660,7 +516,7 @@
       "mode": "site",
       "evidence": "https://www.fiafnet.org/filmsonline",
       "note": "Official restoration showcase; check language/version",
-      "status": "DISCOVERY_ONLY",
+      "status": "REPRODUCTION_CANDIDATE",
       "priority": 3
     },
     {
@@ -672,7 +528,7 @@
       "mode": "site",
       "evidence": "https://www.fiafnet.org/filmsonline",
       "note": "Free films; language and territorial checks",
-      "status": "DISCOVERY_ONLY",
+      "status": "REPRODUCTION_CANDIDATE",
       "priority": 3
     },
     {
@@ -684,19 +540,7 @@
       "mode": "site",
       "evidence": "https://www.fiafnet.org/filmsonline",
       "note": "Historical archive; low language priority",
-      "status": "DISCOVERY_ONLY",
-      "priority": 3
-    },
-    {
-      "id": "ALT-058",
-      "name": "DFF / European Film Gateway",
-      "url": "https://www.europeanfilmgateway.eu/",
-      "country": "EU",
-      "language_hint": "unknown",
-      "mode": "site",
-      "evidence": "https://www.dff.film/en/erkunden/digital-international/european-film-gateway/",
-      "note": "Cross-archive portal, verify individual source",
-      "status": "DISCOVERY_ONLY",
+      "status": "REPRODUCTION_CANDIDATE",
       "priority": 3
     },
     {
@@ -708,7 +552,7 @@
       "mode": "site",
       "evidence": "https://www.fiafnet.org/filmsonline",
       "note": "Film school archive; 1965+ possible, language unknown",
-      "status": "DISCOVERY_ONLY",
+      "status": "REPRODUCTION_CANDIDATE",
       "priority": 3
     },
     {
@@ -720,7 +564,7 @@
       "mode": "site",
       "evidence": "https://www.fiafnet.org/filmsonline",
       "note": "Historical material; rights and duration review",
-      "status": "DISCOVERY_ONLY",
+      "status": "REPRODUCTION_CANDIDATE",
       "priority": 3
     },
     {
@@ -732,7 +576,7 @@
       "mode": "site",
       "evidence": "https://www.fiafnet.org/filmsonline",
       "note": "Institutional audiovisual archive",
-      "status": "DISCOVERY_ONLY",
+      "status": "REPRODUCTION_CANDIDATE",
       "priority": 3
     },
     {
@@ -744,7 +588,7 @@
       "mode": "site",
       "evidence": "https://www.fiafnet.org/filmsonline",
       "note": "Film archive; geographic and language checks",
-      "status": "DISCOVERY_ONLY",
+      "status": "REPRODUCTION_CANDIDATE",
       "priority": 3
     },
     {
@@ -756,31 +600,7 @@
       "mode": "site",
       "evidence": "https://www.fiafnet.org/filmsonline",
       "note": "Digital repository; work-specific permissions",
-      "status": "DISCOVERY_ONLY",
-      "priority": 3
-    },
-    {
-      "id": "ALT-064",
-      "name": "Cineteca di Bologna",
-      "url": "https://cinestore.cinetecadibologna.it/",
-      "country": "IT",
-      "language_hint": "unknown",
-      "mode": "restricted",
-      "evidence": "https://www.fiafnet.org/filmsonline",
-      "note": "Free/pay windows and language check",
-      "status": "DISCOVERY_ONLY",
-      "priority": 3
-    },
-    {
-      "id": "ALT-065",
-      "name": "Cineteca Italiana",
-      "url": "https://www.cinetecamilano.it/",
-      "country": "IT",
-      "language_hint": "unknown",
-      "mode": "restricted",
-      "evidence": "https://www.fiafnet.org/filmsonline",
-      "note": "Registration required",
-      "status": "DISCOVERY_ONLY",
+      "status": "REPRODUCTION_CANDIDATE",
       "priority": 3
     },
     {
@@ -792,7 +612,7 @@
       "mode": "site",
       "evidence": "https://www.fiafnet.org/filmsonline",
       "note": "Digitized films; historical and language limits",
-      "status": "DISCOVERY_ONLY",
+      "status": "REPRODUCTION_CANDIDATE",
       "priority": 3
     },
     {
@@ -804,7 +624,7 @@
       "mode": "site",
       "evidence": "https://www.fiafnet.org/filmsonline",
       "note": "Official Vimeo channel; language not assumed",
-      "status": "DISCOVERY_ONLY",
+      "status": "REPRODUCTION_CANDIDATE",
       "priority": 3
     },
     {
@@ -816,7 +636,7 @@
       "mode": "site",
       "evidence": "https://www.fiafnet.org/filmsonline",
       "note": "Institutional archive; likely short footage",
-      "status": "DISCOVERY_ONLY",
+      "status": "REPRODUCTION_CANDIDATE",
       "priority": 3
     },
     {
@@ -828,7 +648,7 @@
       "mode": "site",
       "evidence": "https://www.fiafnet.org/filmsonline",
       "note": "Institutional collections, rights per item",
-      "status": "DISCOVERY_ONLY",
+      "status": "REPRODUCTION_CANDIDATE",
       "priority": 3
     },
     {
@@ -840,19 +660,7 @@
       "mode": "site",
       "evidence": "https://www.fiafnet.org/filmsonline",
       "note": "Free archive; PT/ES required",
-      "status": "DISCOVERY_ONLY",
-      "priority": 3
-    },
-    {
-      "id": "ALT-071",
-      "name": "Jerusalem Cinematheque",
-      "url": "https://jfc.org.il/",
-      "country": "IL",
-      "language_hint": "unknown",
-      "mode": "restricted",
-      "evidence": "https://www.fiafnet.org/filmsonline",
-      "note": "Limited free content; rights and region per item",
-      "status": "DISCOVERY_ONLY",
+      "status": "REPRODUCTION_CANDIDATE",
       "priority": 3
     },
     {
@@ -864,7 +672,7 @@
       "mode": "site",
       "evidence": "https://www.fiafnet.org/filmsonline",
       "note": "Official online film collection",
-      "status": "DISCOVERY_ONLY",
+      "status": "REPRODUCTION_CANDIDATE",
       "priority": 3
     },
     {
@@ -876,7 +684,7 @@
       "mode": "site",
       "evidence": "https://www.fiafnet.org/filmsonline",
       "note": "Individual rights, not all public domain",
-      "status": "DISCOVERY_ONLY",
+      "status": "REPRODUCTION_CANDIDATE",
       "priority": 3
     },
     {
@@ -888,7 +696,7 @@
       "mode": "site",
       "evidence": "https://www.fiafnet.org/filmsonline",
       "note": "Official Vimeo archive; version checks",
-      "status": "DISCOVERY_ONLY",
+      "status": "REPRODUCTION_CANDIDATE",
       "priority": 3
     },
     {
@@ -900,7 +708,7 @@
       "mode": "site",
       "evidence": "https://www.fiafnet.org/filmsonline",
       "note": "Institutional digitized media",
-      "status": "DISCOVERY_ONLY",
+      "status": "REPRODUCTION_CANDIDATE",
       "priority": 3
     },
     {
@@ -912,7 +720,7 @@
       "mode": "site",
       "evidence": "https://www.fiafnet.org/filmsonline",
       "note": "Historical audiovisual material",
-      "status": "DISCOVERY_ONLY",
+      "status": "REPRODUCTION_CANDIDATE",
       "priority": 3
     },
     {
@@ -924,7 +732,7 @@
       "mode": "site",
       "evidence": "https://www.fiafnet.org/filmsonline",
       "note": "Official Vimeo channel",
-      "status": "DISCOVERY_ONLY",
+      "status": "REPRODUCTION_CANDIDATE",
       "priority": 3
     },
     {
@@ -936,19 +744,7 @@
       "mode": "site",
       "evidence": "https://www.fiafnet.org/filmsonline",
       "note": "CC non-fiction collections; language review",
-      "status": "DISCOVERY_ONLY",
-      "priority": 3
-    },
-    {
-      "id": "ALT-079",
-      "name": "National Library of Norway",
-      "url": "https://www.nb.no/",
-      "country": "NO",
-      "language_hint": "unknown",
-      "mode": "site",
-      "evidence": "https://www.fiafnet.org/filmsonline",
-      "note": "Online collections; region restrictions",
-      "status": "DISCOVERY_ONLY",
+      "status": "REPRODUCTION_CANDIDATE",
       "priority": 3
     },
     {
@@ -960,7 +756,7 @@
       "mode": "site",
       "evidence": "https://www.fiafnet.org/filmsonline",
       "note": "Australian Screen audiovisual archive; often clips",
-      "status": "DISCOVERY_ONLY",
+      "status": "REPRODUCTION_CANDIDATE",
       "priority": 3
     },
     {
@@ -972,7 +768,7 @@
       "mode": "site",
       "evidence": "https://www.fiafnet.org/filmsonline",
       "note": "Archive; language and duration unknown",
-      "status": "DISCOVERY_ONLY",
+      "status": "REPRODUCTION_CANDIDATE",
       "priority": 3
     },
     {
@@ -984,80 +780,128 @@
       "mode": "site",
       "evidence": "https://cinemundi.org/watch",
       "note": "Official heritage screen collection; language review",
-      "status": "DISCOVERY_ONLY",
+      "status": "REPRODUCTION_CANDIDATE",
       "priority": 3
     },
     {
-      "id": "ALT-083",
-      "name": "ARTE",
-      "url": "https://www.arte.tv/",
-      "country": "FR-DE",
+      "id": "ALT-089",
+      "name": "B7 Films",
+      "url": "https://vimeo.com/694185333",
+      "country": "BR",
+      "language_hint": "pt",
+      "mode": "vimeo",
+      "evidence": "https://vimeo.com/694185333",
+      "note": "Por quê Florianópolis? — publicação integral pela produtora; 52 min, 2021.",
+      "status": "REPRODUCTION_CANDIDATE",
+      "priority": 0
+    },
+    {
+      "id": "ALT-090",
+      "name": "Kinera Audiovisual",
+      "url": "https://vimeo.com/91798395",
+      "country": "BR",
+      "language_hint": "pt",
+      "mode": "vimeo",
+      "evidence": "https://vimeo.com/91798395",
+      "note": "Um dia especial — documentário completo, 80 min, 2013; publicado pela produtora.",
+      "status": "REPRODUCTION_CANDIDATE",
+      "priority": 0
+    },
+    {
+      "id": "ALT-091",
+      "name": "Vagaluzes Filmes",
+      "url": "https://vimeo.com/240542466",
+      "country": "BR",
+      "language_hint": "pt",
+      "mode": "vimeo",
+      "evidence": "https://vimeo.com/240542466",
+      "note": "Cultura de Engenho — filme integral de 49 min, 2017, conta da realizadora.",
+      "status": "REPRODUCTION_CANDIDATE",
+      "priority": 0
+    },
+    {
+      "id": "ALT-092",
+      "name": "Shaalo Films",
+      "url": "https://vimeo.com/195980806",
+      "country": "AR",
       "language_hint": "es",
-      "mode": "restricted",
-      "evidence": "https://cinemundi.org/watch",
-      "note": "Some Spanish subtitles, rights and regions vary",
-      "status": "DISCOVERY_ONLY",
-      "priority": 2
+      "mode": "vimeo",
+      "evidence": "https://vimeo.com/195980806",
+      "note": "Comandos Indestructibles — longa de ficção completo, 90 min, 2014, publicado pela produtora.",
+      "status": "REPRODUCTION_CANDIDATE",
+      "priority": 0
     },
     {
-      "id": "ALT-084",
-      "name": "Plex",
-      "url": "https://www.plex.tv/",
-      "country": "GLOBAL",
-      "language_hint": "pt/es",
-      "mode": "restricted",
-      "evidence": "https://estamosdecine.com/donde-ver-peliculas-online-gratis-en-espanol/",
-      "note": "AVOD; no extraction of licensed player",
-      "status": "DISCOVERY_ONLY",
-      "priority": 2
-    },
-    {
-      "id": "ALT-085",
-      "name": "Pluto TV",
-      "url": "https://pluto.tv/",
-      "country": "GLOBAL",
-      "language_hint": "pt/es",
-      "mode": "restricted",
-      "evidence": "https://estamosdecine.com/donde-ver-peliculas-online-gratis-en-espanol/",
-      "note": "AVOD; no extraction of licensed player",
-      "status": "DISCOVERY_ONLY",
-      "priority": 2
-    },
-    {
-      "id": "ALT-086",
-      "name": "Tubi",
-      "url": "https://tubitv.com/",
-      "country": "GLOBAL",
+      "id": "ALT-093",
+      "name": "Lavorágine Films",
+      "url": "https://vimeo.com/371043245",
+      "country": "UY",
       "language_hint": "es",
-      "mode": "restricted",
-      "evidence": "https://estamosdecine.com/donde-ver-peliculas-online-gratis-en-espanol/",
-      "note": "Regional AVOD; no embed assumption",
-      "status": "DISCOVERY_ONLY",
-      "priority": 2
+      "mode": "vimeo",
+      "evidence": "https://vimeo.com/371043245",
+      "note": "El viaje hacia el mar — longa completo, 80 min, publicado pela produtora identificada na ficha.",
+      "status": "REPRODUCTION_CANDIDATE",
+      "priority": 0
     },
     {
-      "id": "ALT-087",
-      "name": "Rakuten TV",
-      "url": "https://www.rakuten.tv/",
-      "country": "EU",
+      "id": "ALT-094",
+      "name": "Vendetta Producciones",
+      "url": "https://vimeo.com/61881416",
+      "country": "AR",
       "language_hint": "es",
-      "mode": "restricted",
-      "evidence": "https://estamosdecine.com/donde-ver-peliculas-online-gratis-en-espanol/",
-      "note": "Free/paid and region specific",
-      "status": "DISCOVERY_ONLY",
-      "priority": 2
+      "mode": "vimeo",
+      "evidence": "https://vimeo.com/61881416",
+      "note": "Cámara 4: Director's Slash — longa completo, versão do realizador de 2013, obra original de 2011.",
+      "status": "REPRODUCTION_CANDIDATE",
+      "priority": 0
     },
     {
-      "id": "ALT-088",
-      "name": "ViX",
-      "url": "https://vix.com/",
-      "country": "LATAM",
+      "id": "ALT-095",
+      "name": "Mansa Productora",
+      "url": "https://vimeo.com/70249804",
+      "country": "PA",
       "language_hint": "es",
-      "mode": "restricted",
-      "evidence": "https://estamosdecine.com/donde-ver-peliculas-online-gratis-en-espanol/",
-      "note": "Free/paid and region specific",
-      "status": "DISCOVERY_ONLY",
-      "priority": 2
+      "mode": "vimeo",
+      "evidence": "https://vimeo.com/70249804",
+      "note": "Reinas — documentário completo publicado pela produtora; duração e idioma da versão ainda precisam confirmação.",
+      "status": "REPRODUCTION_CANDIDATE",
+      "priority": 0
+    },
+    {
+      "id": "ALT-096",
+      "name": "Feliz7Play",
+      "url": "https://vimeo.com/325691289",
+      "country": "BR",
+      "language_hint": "pt",
+      "mode": "vimeo",
+      "evidence": "https://vimeo.com/325691289",
+      "note": "A última batalha — longa brasileiro disponibilizado integralmente pelo canal; verificar titularidade e condições de incorporação.",
+      "status": "REPRODUCTION_CANDIDATE",
+      "priority": 0
+    },
+    {
+      "id": "ALT-097",
+      "name": "Caio Tozzi",
+      "url": "https://vimeo.com/102929772",
+      "country": "BR",
+      "language_hint": "pt",
+      "mode": "vimeo",
+      "evidence": "https://vimeo.com/102929772",
+      "note": "Ele era um menino feliz — filme completo publicado pelo próprio diretor; duração a confirmar.",
+      "status": "REPRODUCTION_CANDIDATE",
+      "priority": 0
+    },
+    {
+      "id": "ALT-098",
+      "name": "Lucas Bambozzi",
+      "url": "https://vimeo.com/169642027",
+      "country": "BR",
+      "language_hint": "pt",
+      "mode": "vimeo",
+      "evidence": "https://vimeo.com/169642027",
+      "note": "O fim do sem fim — longa documental publicado pelo codiretor e produtor executivo; verificar se a versão é integral.",
+      "status": "REPRODUCTION_CANDIDATE",
+      "priority": 0
     }
   ]
 }

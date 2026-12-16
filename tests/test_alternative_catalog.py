@@ -12,6 +12,8 @@ class AlternativeCatalogTests(unittest.TestCase):
     def test_registry(self):
         src=self.registry['sources']
         self.assertGreaterEqual(len(src),70)
+        self.assertTrue(all(s['mode'] in ('site','vimeo','archive','collection') for s in src))
+        self.assertTrue(all(s['status']=='REPRODUCTION_CANDIDATE' for s in src))
         self.assertEqual(len(src),len({s['id'] for s in src}))
         self.assertEqual(len(src),len({s['url'] for s in src}))
         self.assertTrue(all('youtube.com' not in s['url'] and 'drive.google.com' not in s['url'] for s in src))
